@@ -1,6 +1,46 @@
 {
- "updated": "2026-11-29T20:28:53.120696+00:00",
+ "updated": "2026-11-30T08:14:42.687714+00:00",
  "papers": [
+  {
+   "id": "arxiv:2611.36952",
+   "title": "Towards Decentralized Trust and Governance for SSI-Compliant EUDI Wallets using Trusted Execution Environments and Zero-Knowledge Proofs",
+   "authors": "Nacereddine Sitouah, Francesco Bruschi",
+   "abstract": "The European Digital Identity Wallet (EUDI Wallet), and its Italian implementation, the IT-Wallet, introduced under eIDAS 2.0, enables citizens to store and manage their digital identity and personal attributes through a mobile application. Italy is among the leading European countries in the adoption and implementation of eIDAS, initially through the Carta d'Identit\u00e0 Elettronica (CIE) and Sistema Pubblico di Identita Digitale (SPID) identity schemes, and currently through the development of the IT-Wallet. Decentralized Identity, also referred to as Self-Sovereign Identity (SSI), is an Identity Management System (IDMS) that leverages Distributed Ledger Technologies (DLTs) to provide individuals with greater control and sovereignty over their digital identities. The EUDI Wallet is required to ensure privacy, liability, and interoperability in accordance with eIDAS 2.0. To achieve these objectives, the IT-Wallet adopts a centralized trust federation architecture in which credential verification relies on the validation of a trust chain rooted in centralized trust anchors. While this approach prioritizes security, legal accountability, and personal data protection, it does so at the expense of self-sovereignty. This paper proposes a confidential verifier for IT-Wallet credentials that operates within a Trusted Execution Environment (TEE) and is assisted by smart contracts. The proposed architecture enables the integration of IT-Wallet credentials and services into an SSI-compliant ecosystem while introducing a decentralized governance layer based on Shamir's Secret Sharing (SSS) and enforced through publicly auditable smart contracts.",
+   "url": "http://arxiv.org/abs/2611.36952v1",
+   "pdf": "http://arxiv.org/pdf/2611.36952v1",
+   "source": "arXiv",
+   "date": "2026-11-27T06:07:20Z"
+  },
+  {
+   "id": "arxiv:2611.36609",
+   "title": "Natural-Language Zero-Knowledge Verification via Skeptical MCP Tools",
+   "authors": "Md Nazrul Huda Shanto, Paritosh Ramanan",
+   "abstract": "Zero-knowledge proofs enable verifying computation without revealing the underlying datasets. Recent studies have demonstrated the practicality of such frameworks for critical application domains such as healthcare. However, analyzing large scale chained proof artifacts introduces challenges in interpretability and usability barriers for non-expert stakeholders which can potentially be resolved using LLM based tools. On the other hand, using MCP tools with LLM integrations introduces a new risk pertaining to correctness of parameters supplied during the proof generation and verification lifecycle. In this paper, we present a natural-language interface to zero-knowledge verifiable computation that is based on the Model Context Protocol (MCP). We introduce a skeptical tools approach that does not place implicit trust in model inputs, but leverages server-side state estimates for checks, validations and completions pertaining to user queries. Using large-scale experimental evaluations across three open-weight model families involving 6000 queries, we demonstrate that our skeptical approach raises task completion rates by up to 23% over conventional methods settling at 93% across for Qwen family of models. Our results ultimately yield concrete, quantified insights into the occurrence of correctness failures, fabrication, and privacy exposures at the interface between LLM agents and zero-knowledge proof systems.",
+   "url": "http://arxiv.org/abs/2611.36609v1",
+   "pdf": "http://arxiv.org/pdf/2611.36609v1",
+   "source": "arXiv",
+   "date": "2026-11-26T19:54:21Z"
+  },
+  {
+   "id": "arxiv:2611.35549",
+   "title": "Private, Outsourced Client Input Validation for Web Services Using Zero-Knowledge Proofs",
+   "authors": "Sabrina Tabassum, Hassan Jameel Asghar",
+   "abstract": "Input validation is a fundamental component of the security of web services to ensure that the system remains protected against malformed inputs. Many real-world web service providers lack the technical resources to implement such security checks, and therefore outsource security enforcement to a third party. In this paper, we focus on the scenario when the client inputs to be validated by the outsourced third party are potentially sensitive. Handing over inputs in the clear to the third party is thus undesirable from a privacy point-of-view. We develop a protocol using zero-knowledge proofs and polynomial commitment schemes which allows the third party to check the inputs for both conformity to public formatting rules and whether they satisfy system constraints, such as membership in a private database, without revealing their content. A key innovation in our protocol is to combine the two disparate checks in one protocol which requires a single message from the user to the third party, and the service provider itself has minimal involvement. We implement a proof-of-concept of our protocol and show that proof generation and verification can be done in around 2 seconds, thus incurring only slight overhead compared to the non-private setting.",
+   "url": "http://arxiv.org/abs/2611.35549v1",
+   "pdf": "http://arxiv.org/pdf/2611.35549v1",
+   "source": "arXiv",
+   "date": "2026-11-26T04:56:10Z"
+  },
+  {
+   "id": "arxiv:2611.35448",
+   "title": "Tailor: Accelerating Heterogeneous Multi-Scalar Multiplications in Zero-Knowledge Proof Systems",
+   "authors": "Gaurav Kuwar, Alhad Daftardar, Jianqiao Mo, Brandon Reagen",
+   "abstract": "Zero-knowledge proof generation is computationally expensive, with multi-scalar multiplication (MSM) often dominating prover runtime. Existing MSM accelerators primarily target long vectors of full-width scalars using Pippenger's algorithm. However, our characterization of six ZKP protocols reveals significantly heterogeneous MSMs: matrix MSMs that reuse points across rows, small-valued scalars, and sequences of short MSMs. Pippenger's bucket and window reductions are well amortized for long vector MSMs, but become disproportionately expensive for short MSMs and when repeated across matrix rows. Alternative MSM algorithms can reduce or eliminate these reductions, with precomputation-based methods further benefiting from point reuse. These observations expose a mismatch between the diversity of MSMs and architectures built around a fixed algorithm and configuration. We present Tailor, a programmable MSM architecture that adapts its algorithm, window size, and effective scalar width to each MSM at runtime. Tailor unifies multiple MSM algorithms on a shared accumulation datapath through configurable scalar decoding and accumulator partitioning. Its matrix dataflow reuses points across rows and interleaves independent reductions to improve utilization. Under a common area budget, Tailor achieves geometric-mean speedups of $3.1\\times$ on dense matrix MSMs, $17.3\\times$ on 16-bit matrix MSMs, and $1.25\\times$ on dense vector MSMs over a matrix-adapted state-of-the-art accelerator. Integrated into a full-prover accelerator, Tailor achieves up to $13.16\\times$ end-to-end speedup over a baseline system, with only the MSM unit replaced.",
+   "url": "http://arxiv.org/abs/2611.35448v1",
+   "pdf": "http://arxiv.org/pdf/2611.35448v1",
+   "source": "arXiv",
+   "date": "2026-11-26T02:59:36Z"
+  },
   {
    "id": "eprint:2026/3053",
    "title": "DEEP Revisited: Proximity Gaps up to List-Decoding Radius via Out-of-Domain Samples",
@@ -2073,11 +2113,11 @@
   },
   {
    "id": "arxiv:2607.07371",
-   "title": "zk-ScalHard: Scalable and Hardware-Rooted Privacy-Preserving Authentication for Secure OTA Updates in Zonal SDVs",
+   "title": "zk-ScalHard: Scalable and Hardware-Rooted Proactive Attestation for Secure Pull-based OTA Updates in Zonal SDVs",
    "authors": "Shrikant Tangade, Bansi Pambhar, Valeria Loscri, Mauro Conti",
-   "abstract": "The automotive industry is transitioning to Zonal-oriented Architectures (ZoA) for Software-Defined Vehicles (SDVs), enabling frequent over-the-air (OTA) updates for 100+ Electronic Control Units (ECUs). While OTA updates improve efficiency, they introduce safety-critical security risks. Current standards like Uptane and AUTOSAR Adaptive rely on Public-Key Infrastructure (PKI). However, PKI-based authentication creates bandwidth bottlenecks in in-vehicle and vehicle-to-cloud (V2I) communication as ECU density increases. It also risks exposing sensitive vehicle configurations and passenger privacy due to centralized architectures. Next-generation Zonal SDVs require decentralized, scalable authentication with data privacy. To address this, we propose zk-ScalHard, a hardware-rooted, privacy-preserving authentication protocol. We introduce a decentralized, hierarchical trust-promotion model utilizing Silicon Physical Unclonable Functions (PUFs) and two novel Zero-Knowledge Proof (ZKP) circuits: (1) Zonal Identity and Integrity (ZIDI) and (2) High-Performance Computing Aggregation (HPCA). These circuits employ multi-party computation (MPC) and recursive aggregation to achieve decentralization and scalability. The integration of ZKPs and PUFs ensures 100% vehicle-level data sovereignty. Benchmarked against Uptane, zk-ScalHard achieves constant O(1) communication and verification complexity, improving upon the linear O(n) complexity of current systems. Evaluation shows a 99.2% reduction in authentication bandwidth and a 99.9% reduction in the temporal attack surface. Our results demonstrate that zk-ScalHard provides a scalable, secure, and GDPR-compliant architecture for future Zonal SDVs.",
-   "url": "http://arxiv.org/abs/2607.07371v2",
-   "pdf": "http://arxiv.org/pdf/2607.07371v2",
+   "abstract": "The shift to Zonal Software-Defined Vehicles (SDVs) and the collapse of the zero-day vulnerability window to under 60 minutes necessitate a move from reactive 'push-based' to proactive 'pull-based' Over-the-Air (OTA) updates. Proactive security requires frequent attestation of 100+ ECUs, creating a scalability crisis for PKI-based standards like Uptane and AUTOSAR, which exhibit unsustainable linear O(n) overhead and metadata privacy leaks. We propose zk-ScalHard, a scalable, privacy-preserving silicon-to-cloud authentication protocol designed for the attestation handshake in pull-based OTA updates. zk-ScalHard utilizes hardware-rooted Silicon Physical Unclonable Functions (PUFs) with BCH-based fuzzy extractors to ensure stable witnesses without persistent key storage. We implement two Zero-Knowledge Proof (ZKP) circuits: Zonal Identity and Integrity (ZIDI) and HPC Aggregation (HPCA). By employing in-situ Zonal Multi-Party Computation (MPC) and recursive aggregation, we decentralize trust and enable constant-size vehicle-to-cloud (V2I) proofs. Benchmarks against Uptane demonstrate that zk-ScalHard achieves constant O(1) communication and verification complexity. Evaluation results show a 99.2% reduction in V2I bandwidth and a 99.9% reduction in the temporal attack surface for key extraction. zk-ScalHard provides the deterministic scalability and 100% vehicle data sovereignty required for secure, GDPR-compliant proactive SDV fleets.",
+   "url": "http://arxiv.org/abs/2607.07371v3",
+   "pdf": "http://arxiv.org/pdf/2607.07371v3",
    "source": "arXiv",
    "date": "2026-07-08T13:05:19Z"
   },

@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-01T01:57:13.480090+00:00",
+ "updated": "2026-12-02T02:19:48.192474+00:00",
  "papers": [
+  {
+   "id": "eprint:2026/3112",
+   "title": "Fixed-Point Antrag Signatures and Their Application to Compact Identity-Based Signatures",
+   "authors": "Zhaohui Cheng, Bo Dan, Kaixin Xiong",
+   "abstract": "We give concrete security bounds and a complete fixed-point implementation of Antrag [ENS+23], a compact NTRU signature scheme with annular trapdoors. The implementation covers key generation, key preparation, and randomized ordinary and message-recovery signing at degrees 512, 768, and 1024. We prove unforgeability in the classical random-oracle model under a multi-target short-preimage assumption for the accepted-key distribution. Certified transfers to the finite implementations account for preparation errors, finite sampling, observable retries, and failures at $2^{64}$ signing queries. We provide two signers sharing the key structure, parameters, and signature formats. The Cholesky signer adapts the exact-center construction of concurrent work by Zhang et al. [ZKLY26], extending it to degree 768 with certified interval preparation; the Crown signer realizes Prest's Hybrid-Sampler with continuous perturbations. For the benchmark configurations on Apple M5 and Intel Core i7-13700, Cholesky achieves 1.68--2.06 times the ordinary prepared-signing throughput of the measured $Q_{64.64}$ Falcon baseline at degrees 512 and 1024, although core preparation and key generation take longer. On these processors, Crown prepares a key 3.0--4.5 times as fast as Cholesky. On Cortex-M4 with shared SHAKE256 and lazy acceptance, Cholesky uses 5.5\\% fewer signing cycles than FN-DSA fx32.64 at degree 512 and 9.1\\% fewer at degree 1024, with 4--5\\% less signing SRAM. Across the three degrees, Crown requires about one tenth of Cholesky's key-preparation cycles. At degrees 512 and 1024 its prepared key uses 60--63\\% less flash than FN-DSA's. Finally, message recovery in the private-key generator's certificate yields a certificate-based identity-based signature scheme with complete signatures of 1,951, 2,973, and 3,900 bytes at the three degrees, respectively.",
+   "url": "https://eprint.iacr.org/2026/3112",
+   "pdf": "https://eprint.iacr.org/2026/3112.pdf",
+   "source": "ePrint",
+   "date": "2026-11-29T14:10:04+00:00"
+  },
+  {
+   "id": "eprint:2026/3103",
+   "title": "Generic Post-Quantum Anamorphic Signatures: Private, Broadcast, and Threshold Channels from Multi-Round Proofs",
+   "authors": "Dung Bui, Francesco Migliaro",
+   "abstract": "An anamorphic signature scheme lets a signer embed a secret payload inside a signature on an ordinary message, so that a receiver holding a double key recovers the hidden data while a central authority (henceforth the dictator) holding the signing key cannot detect it. No existing construction is at once generic and able to carry the anamorphic message in a single signature: those that embed in one signature are tailored to a specific scheme, while the generic one spreads the message over several. We give a generic private anamorphic signature from $(2k + 1)$-message public-coin proof systems satisfying a small set of structural and zero-knowledge properties, all of which we show are preserved by Fiat\u2013Shamir. We obtain it using keyed erasure encoding: a keyed relative of pseudorandom error-correcting codes built from one-way functions, that we introduce in this work, which may be of independent interest. We instantiate the framework with MPC-in-the-Head, taking the cut-and-choose variant of the Katz\u2013Kolesnikov\u2013Wang framework as the concrete target. The instantiation relies only on one-way functions in the random oracle model, hence is plausibly post-quantum, and its channel is close to optimal: the ratio between the anamorphic message and the signature carrying it tends to 1 with a verification key of constant size. We then lift the framework to two multi-recipient settings: \u2013 We introduce multi-channel broadcast anamorphic signatures, the signature counterpart of anamorphic broadcast encryption, in which one signature allows for $\\ell$ disjoint covert channels at once. \u2013 We construct anamorphic secret sharing signatures in which a single signature carries all N shares of a $t$-out-of-$N$ secret, instead of one signature per share as in prior work.",
+   "url": "https://eprint.iacr.org/2026/3103",
+   "pdf": "https://eprint.iacr.org/2026/3103.pdf",
+   "source": "ePrint",
+   "date": "2026-11-28T16:54:46+00:00"
+  },
   {
    "id": "arxiv:2611.36952",
    "title": "Towards Decentralized Trust and Governance for SSI-Compliant EUDI Wallets using Trusted Execution Environments and Zero-Knowledge Proofs",
@@ -384,7 +404,7 @@
   {
    "id": "eprint:2026/2894",
    "title": "BMuSig-L: Blind Multi-Signature from Lattice",
-   "authors": "Anirban Chakraborty, Mriganka Dey, Nikita Dey, Avijit Dutta, Subhabrata Samajder",
+   "authors": "Anirban Chakrabarti, Mriganka Dey, Nikita Dey, Avijit Dutta, Subhabrata Samajder",
    "abstract": "Blind signatures and multi-signatures are two fundamental cryptographic primitives for privacy-preserving decentralized protocols. A blind signature enables a user to obtain a signature on a message from a signer while keeping the message hidden from the signer. Moreover, the signer cannot subsequently link the resulting signature to the corresponding signing session. In contrast, a multi-signature scheme allows a group of signers to jointly generate a single signature on a message. Blind multi-signatures, a primitive recently introduced by Karantaidou et al. (AsiaCCS 2024), combine the advantages of both techniques. They enable a user to obtain a joint signature from a group of signers while ensuring that the message remains hidden from every signer and that colluding signers cannot later link the final signature to the corresponding signing session. Recently, Bisht et al. proposed $\\textsf{BMuSig2}$ (AsiaCCS 2026), a Schnorr-compatible blind multi-signature scheme whose security is based on the hardness of the discrete logarithm problem. In this paper, we present $\\textsf{BMuSig-L}$, a lattice-based, two-round, concurrently secure blind multi-signature scheme. Our construction builds upon the lattice-based multi-signature scheme $\\textsf{MuSig-L}$ (CRYPTO 2022), the concurrently secure blind signature scheme of Fuchsbauer and Wolf (CRYPTO 2024), which employs non-interactive zero-knowledge arguments and public-key encryption, and a knowledge-sound non-interactive argument system. We prove that $\\textsf{BMuSig-L}$ is one-more unforgeable under the assumptions of the unforgeability of $\\textsf{MuSig-L}$, the computational soundness of the underlying non-interactive zero-knowledge proof system, and the knowledge soundness of the employed non-interactive argument of knowledge. Finally, we present a prototype implementation of $\\textsf{BMuSig-L}$ and evaluate its performance in terms of signature size and verification time.",
    "url": "https://eprint.iacr.org/2026/2894",
    "pdf": "https://eprint.iacr.org/2026/2894.pdf",
@@ -3680,16 +3700,6 @@
    "pdf": "http://arxiv.org/pdf/2510.25477v1",
    "source": "arXiv",
    "date": "2025-10-29T12:56:02Z"
-  },
-  {
-   "id": "arxiv:2510.23060",
-   "title": "zkSTAR: A zero knowledge system for time series attack detection enforcing regulatory compliance in critical infrastructure networks",
-   "authors": "Paritosh Ramanan, Sathwik Yamana, H. M. Mohaimanul Islam, Abhiram Reddy Alugula",
-   "abstract": "Industrial control systems (ICS) form the operational backbone of critical infrastructure networks (CIN) such as power grids, water supply systems, and gas pipelines. As cyber threats to these systems escalate, regulatory agencies are imposing stricter compliance requirements to ensure system-wide security and reliability. A central challenge, however, is enabling regulators to verify the effectiveness of detection mechanisms without requiring utilities to disclose sensitive operational data. In this paper, we introduce zkSTAR, a zero-knowledge based cyberattack detection framework that leverages zk-SNARKs to enable regulatory compliance while delivering provable detection guarantees with complete data privacy. Our approach builds on established residual-based statistical hypothesis testing methods applied to state-space detection models. Specifically, we design a two-pronged zk-SNARK architecture that enforces (i) temporal consistency of the state-space dynamics and (ii) statistical consistency of the detection tests, enabling regulators to verify correctness and prevent suppression of alarms without visibility into utility-level data. We formally analyze the soundness and zero-knowledge properties of our framework and validate its practical feasibility through computational experiments on real-world ICS datasets. Our work demonstrates that zkSNARKs can provide a compliant, scalable, privacy-preserving alternative for detecting data-driven cyberattacks on ICS driven critical infrastructure networks.",
-   "url": "http://arxiv.org/abs/2510.23060v4",
-   "pdf": "http://arxiv.org/pdf/2510.23060v4",
-   "source": "arXiv",
-   "date": "2025-10-27T06:45:11Z"
   }
  ]
 }

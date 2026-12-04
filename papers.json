@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-04T07:53:21.781430+00:00",
+ "updated": "2026-12-04T20:46:38.555387+00:00",
  "papers": [
+  {
+   "id": "eprint:2026/3158",
+   "title": "Exact multiplicative complexity of multi-operand addition and bit heaps",
+   "authors": "Ido Rosenbaum",
+   "abstract": "The multiplicative complexity of a Boolean function is the minimum number of AND gates in a circuit over $\\{\\wedge,\\oplus,1\\}$. It measures the cost of evaluating the function in secure multi-party computation with free-XOR garbling, in several families of zero-knowledge proofs, and in masked implementations. We determine the exact multiplicative complexity of adding $k$ words of $n$ bits and a fixed constant $K$ modulo $2^n$: it equals the number of AND gates in the classical full-adder network, and the most significant output bit alone already requires that many. For $K=0$ the value is $\\sum_{i=1}^{n-1}(k-\\lceil k/2^i\\rceil)$, which can also be derived from known results. For $K\\ne0$ and $k\\ge2$ the value is new, and a constant can increase the cost substantially: $x+y \\bmod 2^{32}$ needs 31 AND gates, but $x+y+2 \\bmod 2^{32}$ needs 60. The lower bound comes from an exact evaluation of one Walsh coefficient of the top output bit, combined with the 2-adic divisibility of the Walsh coefficients of functions with few AND gates. The result for addition has been formally verified in Lean 4. We extend it to arbitrary bit heaps, where input bits have arbitrary power-of-two weights; as a consequence, the upper bound of Boyar and Peralta on the low-order bits of the Hamming weight is tight. Finally, we give the exact cost of each addition in the SHA-256 compression function, taken in isolation.",
+   "url": "https://eprint.iacr.org/2026/3158",
+   "pdf": "https://eprint.iacr.org/2026/3158.pdf",
+   "source": "ePrint",
+   "date": "2026-12-01T15:57:42+00:00"
+  },
   {
    "id": "arxiv:2612.01392",
    "title": "zk-Sable: Per-Client Zero-Knowledge Proofs of Batched, Bit-Exact LLM Inference with Open Weights",
@@ -10,6 +20,26 @@
    "pdf": "http://arxiv.org/pdf/2612.01392v1",
    "source": "arXiv",
    "date": "2026-12-01T09:38:04Z"
+  },
+  {
+   "id": "eprint:2026/3142",
+   "title": "Counterexamples to Hardness Amplification of Inefficiently Verifiable Puzzles and NIZK Soundness",
+   "authors": "Manu Kondapaneni, George Lu, LaKyah Tyner, Daniel Wichs",
+   "abstract": "Is solving many problems harder than solving a single one? We consider efficiently generated puzzles with a potentially inefficient verification procedure that checks whether a candidate solution is valid. If a single random puzzle is \"weakly hard\", meaning no polynomial-time algorithm can find a valid solution with (say) probability 2/3, is it the case that sufficiently many puzzles will become \"strongly hard\", meaning that no polynomial-time algorithm can solve all of them simultaneously except with negligible probability? Starting with the work of Yao (FOCS '82), it is known that such hardness amplification indeed holds for efficiently verifiable puzzles (e.g., inverting a one-way function). On the other hand, Canetti, Halevi and Steiner (TCC '05) gave a counterexample showing that hardness amplification fails for inefficiently verifiable puzzles, assuming non-malleable commitments. But their puzzles crucially need to allow for solutions of a priori unbounded size. What if we only consider the more natural case of puzzles with some fixed polynomial bound on the solution size? We give new counterexamples to hardness amplification for such inefficiently verifiable puzzles. - We give a counterexample assuming the existence of seedless multi-collision resistant hash functions with strong security, which holds in the auxiliary input random oracle model. The puzzles are uniformly random strings and potential solutions have a fixed polynomial size. We show that no polynomial-time adversary can solve a single random puzzle with probability above 1/2 plus negligible, yet a polynomial-time adversary can solve arbitrarily many random puzzles simultaneously with probability 1/2. - We give a specialized counterexample to the hardness amplification of adaptive soundness for non-interactive zero-knowledge arguments (NIZKs) in the common reference string (CRS) model. This is a special case of inefficiently verifiable puzzles since checking whether an adversary breaks soundness requires inefficiently determining whether an NP statement is false. We construct a NIZK where, for a single random CRS, no polynomial-time adversary can break soundness with probability above 1/2 plus negligible, yet given arbitrarily many CRS strings, a polynomial-time adversary can find a false statement along with valid proofs of it under each CRS simultaneously with probability 1/2 minus negligible. Our counterexample relies on the use of special-purpose obfuscation for a concrete class of circuits (plus standard cryptographic assumptions).",
+   "url": "https://eprint.iacr.org/2026/3142",
+   "pdf": "https://eprint.iacr.org/2026/3142.pdf",
+   "source": "ePrint",
+   "date": "2026-12-01T06:22:47+00:00"
+  },
+  {
+   "id": "eprint:2026/3136",
+   "title": "HatTrick: Efficient Dishonest-Majority MPC with Half-Authenticated Triples",
+   "authors": "Sebastian Hasler",
+   "abstract": "Secure multiparty computation (MPC) with malicious security against a dishonest majority is classically achieved using authenticated multiplication triples (AMTs), which for three or more parties are far costlier to produce than semi-honest triples. A recent line of work instead evaluates the circuit semi-honestly and verifies all multiplications at once with a distributed zero-knowledge (DZK) proof. We present HatTrick, a new protocol in this line: As in the protocol of Li and Song (Asiacrypt 2026), the parties locally emulate the prover of the DZK proof, using a function-independent correlation of half-authenticated tensor products of length $k$ from pairwise pseudorandom correlation generators (PCGs). For a circuit with $|C|$ multiplication gates, this correlation consists of $\\mathcal O(|C| \\cdot k)$ field elements. Given this correlation, the verification of Li and Song needs $\\mathcal O(|C|/k \\cdot \\log k)$ communication in $\\mathcal O(\\log k)$ rounds (or more communication in fewer rounds). In contrast, the verification of HatTrick needs $\\mathcal O(|C|/k)$ communication in constant rounds. Moreover, HatTrick works for circuits over any finite field (or Galois ring), e.g., for Boolean circuits, whereas the protocol of Li and Song requires a large field. Compared to the recent protocol based on PIR-authenticated triples (Boyle et al., Crypto 2026), our verification is information-theoretic and thus orders of magnitude faster, at the cost of a larger correlation. Our verification also needs less communication than theirs, except for very large circuits. Nevertheless, by exploiting the tensor products in the evaluation, HatTrick requires less total online communication than their protocol whatever the size of the circuit, and actually less than the semi-honest Beaver protocol, namely 2.7\u20134.5 instead of 8.2 bits per AND gate in our three-party benchmark. For the preprocessing, we construct a new programmable PCG for half-authenticated tensor products, based on quasi-abelian syndrome decoding (QA-SD). At loglinear expansion, our PCG has key size $\\mathcal O(\\log|C|)$, compared to $\\mathcal O(\\min(|C|/k, k^2 \\log|C|))$ in prior work. We also improve the maliciously secure key generation for distributed point functions (DPFs) and DPF-based PCGs (Boyle et al., Crypto 2020): With our key generation, the key size and the expansion time are the same as with a trusted dealer. We prove the security of HatTrick via a new definition of fully linear interactive oracle proofs (FLIOPs) for a distributed prover. This is because the strong honest-verifier zero-knowledge (HVZK) property, on which prior FLIOP-based compilers rely for privacy, makes no promise once the adversary renders the statement false or tampers with the proof.",
+   "url": "https://eprint.iacr.org/2026/3136",
+   "pdf": "https://eprint.iacr.org/2026/3136.pdf",
+   "source": "ePrint",
+   "date": "2026-12-01T01:39:01+00:00"
   },
   {
    "id": "arxiv:2612.00649",
@@ -2105,7 +2135,7 @@
    "id": "eprint:2026/1508",
    "title": "ZKPoSP: Post-Quantum Zero-Knowledge Proofs for Hierarchical Deterministic Wallets",
    "authors": "Vincenzo Botta, Michal Pospieszalski, Emanuele Ragnoli, Justus Ranvier",
-   "abstract": "In the blockchain setting, where key derivation standards such as BIP32, BIP44, and SLIP-10 are the dominant infrastructure for wallet management, a quantum computer running Shor's algorithm can recover any elliptic-curve private key from the corresponding public key, threatening every wallet in production today. Migrating to post-quantum signature schemes requires changing the public key format and forcing address migration across all participating networks. We present an orthogonal approach: keep the existing address format unchanged and replace the classical signing step with a NIZK proof of knowledge of the seed underlying the address (or of the private data of a hardened ancestor), where no step of the security argument relies on the discrete logarithm problem. We prove security against quantum adversaries in the quantum random oracle model, under an explicit assumption on the zero-knowledge and simulation extractability of the NIZK. We build on the observation of Baldimtsi et al.\\ that EdDSA's deterministic seed-to-key mapping makes the seed a valid zero-knowledge witness for the public key, and extend their result to hierarchical deterministic wallets. Our main contribution is ZKPoSP (Zero-Knowledge Proof of Seed Provenance), a signature scheme that splits the proof into a derivation proof generated once per key pair and a signing proof generated once per message, so that the per-message proving cost does not depend on the derivation depth. We also introduce QBIP32, a key derivation scheme based on a keyed function HASH768 (instantiated with KMAC256) that produces the signing scalar, an explicit witness, and the chain code in a single call at hardened steps, for any elliptic curve group of prime order. As last contributioun we notice that after Q-day, once networks reject all non-post-quantum signatures, the signing scalars can be moved to the public statement reducing derivation proving time.",
+   "abstract": "Hierarchical deterministic wallets (HDWs) derive multiple cryptographic keys from a single seed, but their elliptic-curve signatures are vulnerable to quantum adversaries. We present ZKPoSP (Zero-Knowledge Proof of Seed Provenance), a proof-based signature construction that preserves existing wallet public keys. ZKPoSP separates authentication into a reusable derivation proof and a message-dependent signing proof, making the per-signature proving cost independent of the derivation depth. We instantiate ZKPoSP for BIP32-secp256k1, BIP32-Ed25519, and SLIP-10/Ed25519, and identify conditions under which derivation proofs need only cover the last hardened step and its subsequent non-hardened steps. We also introduce QBIP32, a new hierarchical derivation scheme that explicitly maintains a secret witness for proof-based signing. We prove hierarchical unforgeability in the quantum random oracle model under zero-knowledge and simulation-extractability assumptions on the underlying proof system, and under conditions on key exposure that we state for each scheme. Our Rust implementation on the Binius64 zk-SNARK proves a derivation certificate for a full BIP44 path in 0.20\u20130.28 seconds (0.11\u20130.12 seconds in the post-Q-day variant), with 0.20\u20130.34-second verification and 0.50\u20130.55MB proofs. The signing proof takes about 60 milliseconds to prove and 78 milliseconds to verify, and is 0.35MB. An alternative implementation on RISC Zero produces 219KB proofs with 10-millisecond verification, at 95\u2013580 times the proving time.",
    "url": "https://eprint.iacr.org/2026/1508",
    "pdf": "https://eprint.iacr.org/2026/1508.pdf",
    "source": "ePrint",
@@ -3740,16 +3770,6 @@
    "pdf": "http://arxiv.org/pdf/2511.00415v1",
    "source": "arXiv",
    "date": "2025-11-01T05:58:13Z"
-  },
-  {
-   "id": "arxiv:2510.26274",
-   "title": "PVMark: Enabling Public Verifiability for LLM Watermarking Schemes",
-   "authors": "Haohua Duan, Liyao Xiang, Xin Zhang",
-   "abstract": "Watermarking schemes for large language models (LLMs) have been proposed to identify the source of the generated text, mitigating the potential threats emerged from model theft. However, current watermarking solutions hardly resolve the trust issue: the non-public watermark detection cannot prove itself faithfully conducting the detection. We observe that it is attributed to the secret key mostly used in the watermark detection -- it cannot be public, or the adversary may launch removal attacks provided the key; nor can it be private, or the watermarking detection is opaque to the public. To resolve the dilemma, we propose PVMark, a plugin based on zero-knowledge proof (ZKP), enabling the watermark detection process to be publicly verifiable by third parties without disclosing any secret key. PVMark hinges upon the proof of `correct execution' of watermark detection on which a set of ZKP constraints are built, including mapping, random number generation, comparison, and summation. We implement multiple variants of PVMark in Python, Rust and Circom, covering combinations of three watermarking schemes, three hash functions, and four ZKP protocols, to show our approach effectively works under a variety of circumstances. By experimental results, PVMark efficiently enables public verifiability on the state-of-the-art LLM watermarking schemes yet without compromising the watermarking performance, promising to be deployed in practice.",
-   "url": "http://arxiv.org/abs/2510.26274v1",
-   "pdf": "http://arxiv.org/pdf/2510.26274v1",
-   "source": "arXiv",
-   "date": "2025-10-30T08:58:44Z"
   }
  ]
 }

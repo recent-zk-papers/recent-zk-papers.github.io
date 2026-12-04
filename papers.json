@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:11:54.200553+00:00",
+ "updated": "2026-12-04T07:53:21.781430+00:00",
  "papers": [
   {
    "id": "arxiv:2612.01392",
@@ -545,7 +545,7 @@
    "id": "eprint:2026/2858",
    "title": "Revisiting Fiat-Shamir NIZKPs and Signatures from Seed-Friendly Sigma Protocols",
    "authors": "Andrea Flamini, Federico Pintore, Edoardo Signorini",
-   "abstract": "Seed-friendly sigma protocols have a small challenge space, and when compiled into NIZKP, they require parallel repetition to reduce extraction error. Fiat-Shamir proofs obtained from seed-friendly Sigma protocols can be made more compact with fixed-weight parallel repetitions, and seed-tree compression. So far, these have been presented as compression techniques for the proof size, but standard analysis of the extraction property of NIZKP still relies on the Forking Lemma and rewinding. In this work, we show that not only fixed-weight parallel repetition and seed-tree compression improve the compactness of the proofs, but also improve their security. Interestingly, when the prover randomness is generated from a salted seed tree, interacting with a random oracle, the standard Fiat-Shamir compilation is straight-line extractable in the classical random-oracle model, without any additional proof field or proof-of-work. We further show that the Fiat-Shamir NIZKP from seed-friendly Sigma protocols satisfies multi-proof zero knowledge, and that its straight-line extractability does not require the underlying seed-friendly Sigma protocol to have unique responses.",
+   "abstract": "Seed-friendly sigma protocols have a small challenge space, and when compiled into NIZKP, they require parallel repetition to reduce extraction error. Fiat-Shamir proofs obtained from seed-friendly Sigma protocols can be made more compact with fixed-weight parallel repetitions, and seed-tree compression. So far, these have been presented as compression techniques for the proof size, but standard analysis of the extraction property of NIZKP still relies on the Forking Lemma and rewinding. In this work, we show that fixed-weight parallel repetition and the use of seeds not only improve the compactness of the proofs, but also their security. Interestingly, when the randomness of each repetition is derived from a seed with a random oracle, the standard Fiat-Shamir compilation is straight-line extractable in the classical random-oracle model, without any additional proof field or proof-of-work. The extractor only needs these random-oracle queries, so the way the seeds are generated plays no role in the extraction. We work with salted seed trees because this is how the seeds are generated in practice. We expand our analysis of the Fiat-Shamir NIZKP from seed-friendly Sigma protocols proving advanced properties, namely multi-proof zero knowledge. Combining multi-proof zero knowledge with straight-line extraction, we prove the tight EUF-CMA security of the derived Fiat-Shamir signature schemes, without requiring unique responses, and their strong EUF-CMA security when the underlying seed-friendly Sigma protocol has unique responses.",
    "url": "https://eprint.iacr.org/2026/2858",
    "pdf": "https://eprint.iacr.org/2026/2858.pdf",
    "source": "ePrint",
@@ -1352,6 +1352,16 @@
    "date": "2026-09-28T02:47:59+00:00"
   },
   {
+   "id": "eprint:2026/2212",
+   "title": "Hidden-Bits Generators with Succinct CRS and Openings",
+   "authors": "Pedro Branco, Nico D\u00f6ttling, Yao-Ching Hsieh, Abhishek Jain, Akshayaram Srinivasan, Brent Waters",
+   "abstract": "Feige, Lapidot, and Shamir [FOCS'90] presented a generic approach for building non-interactive zero-knowledge proofs via the notion of hidden-bits generators (HBGs). At a high level, an HBG allows a prover to statistically commit to a $k$-bit pseudorandom string in the CRS model with a succinct commitment. Later, the prover can open this pseudorandom string at an arbitrary subset $S \\subseteq [k]$ of positions by providing a proof $\\pi_S$. The hiding property requires that unopened positions remain pseudorandom. In this work, we study the efficiency of HBGs, focusing on direct constructions that make black-box use of cryptography. We obtain the following results: Succinct CRS: Assuming learning with errors (LWE), we construct an HBG with {\\em succinct} CRS of size $\\mathsf{poly}(\\lambda,\\log k)$ for generating $k$ hidden bits. This achieves an exponential improvement over a recent sequence of works by Waters [STOC'24], Branco et al.~[EUROCRYPT'25], and Waters, Wee, Wu~[EUROCRYPT'25] that required a CRS of size at least $k \\cdot \\mathsf{poly}(\\lambda)$. Batch opening: Using pairings, we construct an HBG with batch opening, where the proof size for any subset is $ \\mathsf{poly}(\\lambda)$. Previously, this was only known from the Naccache-Stern public-key cryptosystem [Groth, ASIACRYPT'10]. Succinct CRS and Batch opening: Assuming the hardness of RSA, we construct an HBG where both the CRS and the opening proof for any subset are of size $ \\mathsf{poly}(\\lambda,\\log k)$. No black-box constructions achieving this efficiency were previously known.",
+   "url": "https://eprint.iacr.org/2026/2212",
+   "pdf": "https://eprint.iacr.org/2026/2212.pdf",
+   "source": "ePrint",
+   "date": "2026-09-25T12:38:07+00:00"
+  },
+  {
    "id": "eprint:2026/2210",
    "title": "Skyhook: Trustless Cross-Chain Value Transfer with a Fully Scriptless Pool",
    "authors": "Abhinav Vishnu",
@@ -1470,6 +1480,16 @@
    "pdf": "http://arxiv.org/pdf/2609.27100v1",
    "source": "arXiv",
    "date": "2026-09-22T21:54:53Z"
+  },
+  {
+   "id": "eprint:2026/2160",
+   "title": "Accordion: Efficient Batch Proving via Algebraic Folding",
+   "authors": "David Balb\u00e1s, Anca Nitulescu, Maxime Plan\u00e7on",
+   "abstract": "We present $\\mathsf{Accordion}$, a new proof system that works in two steps: - $\\textit{Accumulate}$: The first building block is a multi-folding scheme that efficiently accumulates $k$ different instances of a degree-$d$ polynomial relation into a single accumulated instance, without using recursion. Our scheme builds on the Protostar [B\u00fcnz & Chen, ASIACRYPT '23] and Protogalaxy [Eagen & Gabizon, ePrint 2023/1106] line of work, improving further the verifier efficiency. It supports the same expressive class of relations, arbitrary-degree polynomial constraints, enabling efficient folding for CCS, Plonkish constraints, and even custom gates. - $\\textit{Decide}$: The second block is a SNARK decider for the folding scheme, which efficiently proves the validity of the resulting accumulated instance using off-the-shelf optimized building blocks. We give a concrete instantiation consisting of a Plonk-based proof plus an additional KZG polynomial commitment opening. This design is especially attractive in batch-aggregation settings where a prover collects many independent witnesses, folds them into a single accumulator, and then runs one succinct decider to certify the entire batch. Our scheme avoids costly recursion overheads and the large CRS required for monolithic proofs. We implement Accordion and evaluate it against a highly optimized Plonk proving pipeline (midnight-zk). We benchmark it on both batch proving of SHA-256 preimages and batch verification of threshold ECDSA signatures, showing that Accordion is up to $3\\times$ faster than computing $k=64$ Plonk proofs separately and one to two orders of magnitude faster than IVC.",
+   "url": "https://eprint.iacr.org/2026/2160",
+   "pdf": "https://eprint.iacr.org/2026/2160.pdf",
+   "source": "ePrint",
+   "date": "2026-09-22T14:39:00+00:00"
   },
   {
    "id": "arxiv:2609.25819",
@@ -3202,6 +3222,16 @@
    "date": "2026-02-17T17:41:59Z"
   },
   {
+   "id": "eprint:2026/289",
+   "title": "Zero-Knowledge Proof-Carrying Data from Accumulation Schemes",
+   "authors": "Tianyu Zheng, Shang Gao, Xun Liu",
+   "abstract": "Proof-carrying data (PCD) is a powerful cryptographic primitive for ensuring computational integrity in distributed settings. State-of-the-art PCD constructions based on accumulation schemes achieve practical prover efficiency and support a wide range of applications. However, realizing zero-knowledge for accumulation-based PCD remains challenging, particularly for high-degree relations. Existing solutions often incur substantial overhead due to the need for zero-knowledge in both the underlying non-interactive arguments of knowledge (NARKs) and accumulation schemes. In this work, we present new theoretical and practical improvements for zero-knowledge PCD. First, we propose a novel construction that eliminates the need for zero-knowledge NARKs by separating the compliance predicate and accumulation verification, thereby reducing proof size and improving efficiency. Second, we design an efficient zero-knowledge accumulation scheme for special sound protocols, introducing techniques such as masking vectors and zero-knowledge sum-check protocols to ensure privacy with minimal overhead. The theoretical analysis demonstrates that our construction achieves logarithmic proof size and verification time for d-degree NP relations, and outperforms existing solutions in both asymptotic and concrete complexity.",
+   "url": "https://eprint.iacr.org/2026/289",
+   "pdf": "https://eprint.iacr.org/2026/289.pdf",
+   "source": "ePrint",
+   "date": "2026-02-17T14:04:49+00:00"
+  },
+  {
    "id": "eprint:2026/284",
    "title": "Knowledge Soundness of Polynomial Commitments in the Algebraic Group Model Does Not Guarantee Extractability",
    "authors": "Petr Chmel, Pavel Hub\u00e1\u010dek, Dominik Stejskal",
@@ -3720,26 +3750,6 @@
    "pdf": "http://arxiv.org/pdf/2510.26274v1",
    "source": "arXiv",
    "date": "2025-10-30T08:58:44Z"
-  },
-  {
-   "id": "arxiv:2510.25677",
-   "title": "ZK-SenseLM: Verifiable Large-Model Wireless Sensing with Selective Abstention and Zero-Knowledge Attestation",
-   "authors": "Hasan Akgul, Mari Eplik, Javier Rojas, Aina Binti Abdullah, Pieter van der Merwe",
-   "abstract": "ZK-SenseLM is a secure and auditable wireless sensing framework that pairs a large-model encoder for Wi-Fi channel state information (and optionally mmWave radar or RFID) with a policy-grounded decision layer and end-to-end zero-knowledge proofs of inference. The encoder uses masked spectral pretraining with phase-consistency regularization, plus a light cross-modal alignment that ties RF features to compact, human-interpretable policy tokens. To reduce unsafe actions under distribution shift, we add a calibrated selective-abstention head; the chosen risk-coverage operating point is registered and bound into the proof. We implement a four-stage proving pipeline: (C1) feature sanity and commitment, (C2) threshold and version binding, (C3) time-window binding, and (C4) PLONK-style proofs that the quantized network, given the committed window, produced the logged action and confidence. Micro-batched proving amortizes cost across adjacent windows, and a gateway option offloads proofs from low-power devices. The system integrates with differentially private federated learning and on-device personalization without weakening verifiability: model hashes and the registered threshold are part of each public statement. Across activity, presence or intrusion, respiratory proxy, and RF fingerprinting tasks, ZK-SenseLM improves macro-F1 and calibration, yields favorable coverage-risk curves under perturbations, and rejects tamper and replay with compact proofs and fast verification.",
-   "url": "http://arxiv.org/abs/2510.25677v3",
-   "pdf": "http://arxiv.org/pdf/2510.25677v3",
-   "source": "arXiv",
-   "date": "2025-10-29T16:43:07Z"
-  },
-  {
-   "id": "arxiv:2510.25477",
-   "title": "A Study on Privacy-Preserving Scholarship Evaluation Based on Decentralized Identity and Zero-Knowledge Proofs",
-   "authors": "Yi Chen, Bin Chen, Peichang Zhang, Da Che",
-   "abstract": "Traditional centralized scholarship evaluation processes typically require students to submit detailed academic records and qualification information, which exposes them to risks of data leakage and misuse, making it difficult to simultaneously ensure privacy protection and transparent auditability. To address these challenges, this paper proposes a scholarship evaluation system based on Decentralized Identity (DID) and Zero-Knowledge Proofs (ZKP). The system aggregates multidimensional ZKPs off-chain, and smart contracts verify compliance with evaluation criteria without revealing raw scores or computational details. Experimental results demonstrate that the proposed solution not only automates the evaluation efficiently but also maximally preserves student privacy and data integrity, offering a practical and trustworthy technical paradigm for higher education scholarship programs.",
-   "url": "http://arxiv.org/abs/2510.25477v1",
-   "pdf": "http://arxiv.org/pdf/2510.25477v1",
-   "source": "arXiv",
-   "date": "2025-10-29T12:56:02Z"
   }
  ]
 }

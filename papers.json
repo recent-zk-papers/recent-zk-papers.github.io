@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-05T07:40:57.777225+00:00",
+ "updated": "2026-12-05T20:26:46.703655+00:00",
  "papers": [
+  {
+   "id": "eprint:2026/3160",
+   "title": "Loki: Updatable Anonymous Credentials from Dynamic zkSNARKs",
+   "authors": "Zhongjing Wei, Charalampos Papamanthou, Alin Tomescu, Yupeng Zhang",
+   "abstract": "Anonymous credentials enable privacy-preserving authentication by allowing users to prove possession of valid credentials without revealing their sensitive attributes. This area has attracted growing interest in recent years, with schemes building on existing identity infrastructure such as OpenID Connect (OIDC). For example, Aptos Keyless and Sui\u2019s zkLogin use zkSNARKs to prove that JSON Web Tokens (JWTs) are valid and satisfy authentication predicates, enabling blockchain transaction authorization without revealing users\u2019 identities. However, in most existing schemes, updating a JWT or modifying an authorization policy requires regenerating the zkSNARK proof from scratch, imposing substantial computational overhead on users. To address this issue, in this paper we introduce Loki, a scheme for efficiently updating anonymous credential proofs using dynamic zkSNARKs, which support sublinear update time for small witness changes. Our construction makes two technical contributions. First, we design a randomness-free JWT parsing scheme based on finite automata that preserves most witness values for unchanged or slightly modified payloads. This replaces randomized substring tests in existing schemes, whose Fiat\u2013Shamir challenges cause widespread witness changes. Second, we accelerate the update algorithm of Dynark, a dynamic zkSNARK built on Groth16, by exploiting fixed update positions and the fact that most updates change witness values by 1. We have fully implemented Loki and evaluated it in two application scenarios. For a fixed JWT, updating the proof for a new authentication policy takes only 0.8--1.3 ms, achieving a 1,273--2,041x speedup over proof generation from scratch. For a JWT reissuance with unchanged user attributes but updated issuance and expiration times and a new digital signature, updating the proof takes 205 ms. This yields a 8.2x speedup over proof generation from scratch and a 239x speedup over proof updates using Dynark's reference implementation.",
+   "url": "https://eprint.iacr.org/2026/3160",
+   "pdf": "https://eprint.iacr.org/2026/3160.pdf",
+   "source": "ePrint",
+   "date": "2026-12-01T19:10:15+00:00"
+  },
   {
    "id": "eprint:2026/3158",
    "title": "Exact multiplicative complexity of multi-operand addition and bit heaps",
@@ -1612,6 +1622,16 @@
    "date": "2026-09-17T15:06:30Z"
   },
   {
+   "id": "eprint:2026/2067",
+   "title": "Maltese: Succinct Polynomial Commitment from Lattices",
+   "authors": "Katarina Cheng, Wilson Nguyen, Nirvan Tyagi",
+   "abstract": "Succinct polynomial commitment schemes are a key building block in succinct non-interactive arguments of knowledge (SNARKs). Existing succinct lattice-based polynomial commitment schemes take a \"split-and-fold\" strategy making use of homomorphism to compress proof size to $O(\\text{polylog} N)$ for polynomials of size $N$. Prior works either (1) incur superlogarithmic verifier work (e.g., $O(\\sqrt{N})$), (2) incur concretely large proof sizes and verifier work (e.g., hundreds of MB), or (3) rely on non-standard lattice assumptions. We proprose a new succinct polynomial commitment scheme Maltese that operates over a Merkle tree commitment of the lattice-based Ajtai hash function. We employ a folding strategy and propose new sum-check-based reductions for managing norm growth of the tree commitment over folding rounds. Maltese is secure under the standard Module-SIS assumption and produces opening proofs of $335$KB for multilinear polynomials of size $N=2^{30}$; proofs are around $300\\times$ smaller than prior work with polylogarithmic verifier complexity but between $2$-$6\\times$ larger than prior work with larger verifier complexity or stronger structured assumptions.",
+   "url": "https://eprint.iacr.org/2026/2067",
+   "pdf": "https://eprint.iacr.org/2026/2067.pdf",
+   "source": "ePrint",
+   "date": "2026-09-17T02:35:24+00:00"
+  },
+  {
    "id": "arxiv:2609.19353",
    "title": "Scaling Zero Knowledge UNSAT Verification via Normalized Chaining",
    "authors": "Ashwin Karthikeyan, Ethan Kharitonov, Kuldeep S. Meel, Anwar Hithnawi",
@@ -1920,6 +1940,16 @@
    "pdf": "http://arxiv.org/pdf/2608.17070v3",
    "source": "arXiv",
    "date": "2026-08-17T19:19:19Z"
+  },
+  {
+   "id": "eprint:2026/1717",
+   "title": "Verifiable Compression of Images",
+   "authors": "Yue Zhang, Mingxun Zhou, Benedikt B\u00fcnz",
+   "abstract": "AI image generation has made image misinformation a serious concern. To address this issue, the Coalition for Content Provenance and Authenticity (C2PA) standard adopts digital signatures to attest that an image originates from an authorized source, such as an attested camera or authorized AI provider. In practice, however, raw images are rarely published directly: photos are typically compressed before publication, which invalidates any C2PA signature. Recent works have proposed the use of zero-knowledge proofs (zk-SNARKs) to prove that only allowed edits were applied to a C2PA-signed original image. Unfortunately, prior works only support simple edits (e.g. cropping, blurring, and resizing) and do not support lossy image compression like JPEG, which is ubiquitous. The purpose of compression is to save communication. Therefore, unlike other edits, it cannot be verified directly, requires small proof sizes, and is unsuitable to outsourcing. To address these limitations, we present SPEG, the first practical proof system that supports the full image-transmission pipeline on personal devices. We present two protocols that support JPEG compression, while proving validity of the C2PA signature on the original image. The two modes are incomparable: the first is compatible with an arbitrary hashing algorithm (we use Poseidon for efficiency), whereas the second is significantly faster but requires the C2PA to use a polynomial commitment (e.g., KZH) instead of a conventional hash. Our key optimizations are handling the non-algebraic JPEG Encoding outside the proving circuit, and avoiding range checks in our floating-point arithmetic. We can prove the JPEG compression of an FHD(1080p) image in 47s in the Poseidon mode and in 2s in the fast mode. The fastest prior work (VerITAS) which only handles simple resizing, requires 227s on the same consumer hardware. Additionally, we prove that we can securely use the popular powers-of-tau SRS with the polynomial commitment scheme KZH.",
+   "url": "https://eprint.iacr.org/2026/1717",
+   "pdf": "https://eprint.iacr.org/2026/1717.pdf",
+   "source": "ePrint",
+   "date": "2026-08-17T18:25:50+00:00"
   },
   {
    "id": "arxiv:2608.15276",

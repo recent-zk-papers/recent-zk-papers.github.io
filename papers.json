@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:26:46.703655+00:00",
+ "updated": "2026-12-06T07:27:28.888338+00:00",
  "papers": [
   {
    "id": "eprint:2026/3160",
@@ -75,7 +75,7 @@
    "id": "eprint:2026/3112",
    "title": "Fixed-Point Antrag Signatures and Their Application to Compact Identity-Based Signatures",
    "authors": "Zhaohui Cheng, Bo Dan, Kaixin Xiong",
-   "abstract": "We give concrete security bounds and a complete fixed-point implementation of Antrag [ENS+23], a compact NTRU signature scheme with annular trapdoors. The implementation covers key generation, key preparation, and randomized ordinary and message-recovery signing at degrees 512, 768, and 1024. We prove unforgeability in the classical random-oracle model under a multi-target short-preimage assumption for the accepted-key distribution. Certified transfers to the finite implementations account for preparation errors, finite sampling, observable retries, and failures at $2^{64}$ signing queries. We provide two signers sharing the key structure, parameters, and signature formats. The Cholesky signer adapts the exact-center construction of concurrent work by Zhang et al. [ZKLY26], extending it to degree 768 with certified interval preparation; the Crown signer realizes Prest's Hybrid-Sampler with continuous perturbations. For the benchmark configurations on Apple M5 and Intel Core i7-13700, Cholesky achieves 1.68--2.06 times the ordinary prepared-signing throughput of the measured $Q_{64.64}$ Falcon baseline at degrees 512 and 1024, although core preparation and key generation take longer. On these processors, Crown prepares a key 3.0--4.5 times as fast as Cholesky. On Cortex-M4 with shared SHAKE256 and lazy acceptance, Cholesky uses 5.5\\% fewer signing cycles than FN-DSA fx32.64 at degree 512 and 9.1\\% fewer at degree 1024, with 4--5\\% less signing SRAM. Across the three degrees, Crown requires about one tenth of Cholesky's key-preparation cycles. At degrees 512 and 1024 its prepared key uses 60--63\\% less flash than FN-DSA's. Finally, message recovery in the private-key generator's certificate yields a certificate-based identity-based signature scheme with complete signatures of 1,951, 2,973, and 3,900 bytes at the three degrees, respectively.",
+   "abstract": "We give concrete security bounds and a complete fixed-point implementation of Antrag [ENS+23], a compact NTRU signature scheme with annular trapdoors. The implementation covers key generation, key preparation, and randomized ordinary and message-recovery signing at degrees 512, 768, and 1024. We prove unforgeability in the classical random-oracle model under a multi-target short-preimage assumption for the accepted-key distribution. Certified transfers to the finite implementations account for preparation errors, finite sampling, observable retries, and failures at $2^{64}$ signing queries. We provide two signers sharing the key structure, parameters, and signature formats. The Cholesky signer adapts the exact-center construction of concurrent work by Zhang et al. [ZKLY26], extending it to degree 768 with certified interval preparation; the Crown signer implements a fixed-point approximation of Prest's Hybrid-Sampler. For the benchmark configurations on Apple M5 and Intel Core i7-13700, Cholesky achieves 1.68--2.06 times the ordinary prepared-signing throughput of the measured $Q_{64.64}$ Falcon baseline at degrees 512 and 1024, although core preparation and key generation take longer. On these processors, Crown prepares a key 3.0--4.5 times as fast as Cholesky. On Cortex-M4 with shared SHAKE256 and lazy acceptance, Cholesky uses 5.5\\% fewer signing cycles than the Falcon baseline at degree 512 and 9.1\\% fewer at degree 1024, with 4--5\\% less signing SRAM. Across the three degrees, Crown requires about one tenth of Cholesky's key-preparation cycles. At degrees 512 and 1024 its prepared key uses 60--63\\% less flash than the Falcon baseline's. Finally, message recovery in the private-key generator's certificate yields a certificate-based identity-based signature scheme with complete signatures of 1,951, 2,973, and 3,900 bytes at the three degrees, respectively.",
    "url": "https://eprint.iacr.org/2026/3112",
    "pdf": "https://eprint.iacr.org/2026/3112.pdf",
    "source": "ePrint",
@@ -3790,16 +3790,6 @@
    "pdf": "http://arxiv.org/pdf/2511.03341v1",
    "source": "arXiv",
    "date": "2025-11-05T10:20:26Z"
-  },
-  {
-   "id": "arxiv:2511.00415",
-   "title": "Zero-Knowledge Extensions on Solana: A Theory of ZK Architecture",
-   "authors": "Jotaro Yano",
-   "abstract": "This paper reconstructs zero-knowledge extensions on Solana as an architecture theory. Drawing on the existing ecosystem and on the author's prior papers and implementations as reference material, we propose a two-axis model that normalizes zero-knowledge (ZK) use by purpose (scalability vs. privacy) and by placement (on-chain vs. off-chain). On this grid we define five layer-crossing invariants: origin authenticity, replay-safety, finality alignment, parameter binding, and private consumption, which serve as a common vocabulary for reasoning about correctness across modules and chains. The framework covers the Solana Foundation's three pillars (ZK Compression, Confidential Transfer, light clients/bridges) together with surrounding components (Light Protocol/Helius, Succinct SP1, RISC Zero, Wormhole, Tinydancer, Arcium). From the theory we derive two design abstractions - Proof-Carrying Message (PCM) and a Verifier Router Interface - and a cross-chain counterpart, Proof-Carrying Interchain Message (PCIM), indicating concrete avenues for extending the three pillars.",
-   "url": "http://arxiv.org/abs/2511.00415v1",
-   "pdf": "http://arxiv.org/pdf/2511.00415v1",
-   "source": "arXiv",
-   "date": "2025-11-01T05:58:13Z"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T07:27:28.888338+00:00",
+ "updated": "2026-12-06T20:28:04.994219+00:00",
  "papers": [
   {
    "id": "eprint:2026/3160",
@@ -2720,6 +2720,16 @@
    "pdf": "http://arxiv.org/pdf/2605.00076v1",
    "source": "arXiv",
    "date": "2026-04-30T13:54:38Z"
+  },
+  {
+   "id": "eprint:2026/847",
+   "title": "Lattice Group Signatures, Revisited",
+   "authors": "Paul Delhom, Pierre-Alain Fouque, Corentin Jeudy, Olivier Sanders",
+   "abstract": "Group signatures are one of the central privacy-preserving authentication mechanisms, offering an interesting trade-off between accountability and anonymity. Their versatility has led to many applications and even standardization at ISO/IEC. Unfortunately, they lack so far efficient quantum-safe constructions, despite several works implementing the seminal framework by Bellare, Micciancio and Warinschi (BMW) in the lattice setting. In this work, we propose an alternative lattice-based construction that departs from the BMW blueprint by trying to minimize the number of elements to conceal in zero-knowledge proofs, the latter being quite complex in this setting. Concretely, it relies on delegated lattice bases, while avoiding the complex OR-proofs of some previous attempts in that direction. Combined with some tricks leveraging the peculiarities of a recent lattice sampler, it results in an efficient scheme that yet retains all the BMW security properties while only relying on standard lattice assumptions.",
+   "url": "https://eprint.iacr.org/2026/847",
+   "pdf": "https://eprint.iacr.org/2026/847.pdf",
+   "source": "ePrint",
+   "date": "2026-04-30T12:12:33+00:00"
   },
   {
    "id": "eprint:2026/835",

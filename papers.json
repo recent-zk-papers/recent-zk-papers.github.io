@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-07T08:03:12.841159+00:00",
+ "updated": "2026-12-08T01:57:30.084746+00:00",
  "papers": [
+  {
+   "id": "eprint:2026/3184",
+   "title": "LACUNA: Constraint-Guided Fuzzing for zkVM Soundness Bugs",
+   "authors": "Yue Li, Lei Wang, Kaixuan Wang, Zhi Guan, Ke Wang, Jianbo Gao",
+   "abstract": "Zero-knowledge virtual machines (zkVMs) certify program executions by encoding their validity as algebraic constraints, but a missing or insufficient constraint can break soundness and allow a malicious prover to obtain an accepted proof for an incorrect output. Detecting such soundness bugs is difficult because a zkVM represents each instruction using multiple intermediate values that must jointly satisfy constraints. For efficiency, these values are distributed across separate proving components, which must also be constrained to describe the same execution. Existing fuzzing approaches mutate whole instruction effects and regenerate all components from one changed execution, leaving constraints over intermediate values and agreement across components insufficiently tested. We propose a formal model for constraint-guided zkVM soundness testing that captures the complete proving pipeline from program execution to verifier acceptance. The model separates encoding constraints, which govern how each proving component represents execution using intermediate values, from binding constraints, which enforce agreement across components. Guided by this model, Lacuna introduces two mutation modes. Encoding mutation rewrites related values within an execution record to test missing or insufficient constraints inside a component. Binding mutation supplies different execution records to components that should agree, testing whether they can describe inconsistent executions. We evaluate Lacuna on seven open-source zkVMs and find 24 soundness bugs: 18 through Encoding mutation and 6 through Binding mutation. At the time of writing, the Pico and OpenVM developers have confirmed 12 of these bugs.",
+   "url": "https://eprint.iacr.org/2026/3184",
+   "pdf": "https://eprint.iacr.org/2026/3184.pdf",
+   "source": "ePrint",
+   "date": "2026-12-03T08:54:56+00:00"
+  },
+  {
+   "id": "eprint:2026/3183",
+   "title": "ZKSCOPE: Detecting Private Input Leakage in Zero-Knowledge Circuits",
+   "authors": "Yue Li, Lei Wang, Kaixuan Wang, Zhi Guan, Ke Wang, Jianbo Gao",
+   "abstract": "As zero-knowledge proofs (ZKPs) are increasingly adopted in privacy-preserving applications, private input leakage in ZK circuits remains largely unexplored. This paper presents ZKSCOPE, a static analysis framework for detecting private input leakage in Circom circuits. We first define a practical notion of leakage that captures both full leakage and partial leakage. Based on this notion, ZKSCOPE leverages the Composable Circuit Interaction Graph (CCIG), a semantics-aware abstraction that enables compositional reasoning across subcircuit boundaries, together with a two-phase leakage inference module that detects both direct and cascading leakage. We implement and open-source ZKSCOPE, and evaluate it on 1,654 real-world Circom circuit instances. ZKSCOPE reports 225 private input leakage findings, of which 215 are confirmed by manual review, achieving 95.6% precision. A manual security review further uncovers 69 previously unknown privacy violations across 42 production-oriented circuit instances.",
+   "url": "https://eprint.iacr.org/2026/3183",
+   "pdf": "https://eprint.iacr.org/2026/3183.pdf",
+   "source": "ePrint",
+   "date": "2026-12-03T08:30:10+00:00"
+  },
   {
    "id": "arxiv:2612.06368",
    "title": "Succinct Post-Quantum Zero-Knowledge Proofs of Floating-Point Language-Model Inference",
@@ -3190,6 +3210,16 @@
    "pdf": "https://eprint.iacr.org/2026/391.pdf",
    "source": "ePrint",
    "date": "2026-02-25T17:02:27+00:00"
+  },
+  {
+   "id": "eprint:2026/389",
+   "title": "Frontdoors, Not Backdoors: Accountable Anonymity for National Digital Identity",
+   "authors": "Shailesh Mishra, Roxanne Chevalley, Antoine Bastide, Martin Burkhart, Bryan Ford",
+   "abstract": "Switzerland and the EU are about to deploy digital identity wallets, the Swiss e-ID and the EUDI wallet respectively. Both aim for unlinkable credential presentations, indicating the need for anonymous credentials (ACs). Strong unlinkability, however, leads to an accountability issue: a user can execute a proof-proxy attack by answering verifiers\u2019 requests on behalf of others\u2014for example, by selling legal-age proofs online\u2014and can never be identified. This privacy\u2013accountability dilemma could hinder the adoption of ACs into national identity systems for reasons of \u201cnational safety\u201d. As a result, governments could settle for solutions with suboptimal privacy guarantees, such as the current batch-issuance proposals deploying single-use credentials, which can be linked if an issuer colludes with a verifier, and thus, used for tracking. In this paper, we advocate the need for integrated accountability in national digital identity. To this end, we introduce frontdoors in the form of a cryptographic forensic trail (CFT). A CFT is a randomized encryption of the user\u2019s identity attached to credential shows and proven well-formed in zero knowledge. Opening a CFT requires a judicial warrant and the cooperation of the police, a judge, and an independent NGO; any single honest party can stop it. CFT fits the deployed e-ID stack and adds only 17\u201335% to proving time on smartphones (1.6\u20132.4 s in total), indicating CFT deployment is practical.",
+   "url": "https://eprint.iacr.org/2026/389",
+   "pdf": "https://eprint.iacr.org/2026/389.pdf",
+   "source": "ePrint",
+   "date": "2026-02-25T13:22:45+00:00"
   },
   {
    "id": "arxiv:2602.18539",

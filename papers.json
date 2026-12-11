@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-10T22:36:06.884970+00:00",
+ "updated": "2026-12-11T14:59:48.751394+00:00",
  "papers": [
+  {
+   "id": "arxiv:2612.16254",
+   "title": "Verifiable Criteria Evaluation in Certificate Issuance: Design and Implementation with a zkVM",
+   "authors": "Ryosuke Abe, Rintaro Inagaki, Shigeya Suzuki",
+   "abstract": "A digital certificate, such as a verifiable credential, represents that a certifier, as the certificate issuer, has validated a claim indicated in the certificate. However, a validator, as the certificate recipient, can verify only the certifier's signature and must trust that the certifier has validated the claim according to the certifier's policy. Existing schemes, such as Certificate Transparency and audits, track issuance or check it retrospectively, but do not confirm the validation each issuance presupposes. To address this gap, we propose a scheme that lets the validator verify, per certificate, the deterministic part of the certifier's validation. We define \"validation criteria\" as a part of the certifier's policy expressible as deterministic predicates, and split the validation into criteria evaluation and the remaining discretionary judgment. In the proposed scheme, the certifier embeds in the certificate commitments to the criteria and the evidence, and a zero-knowledge proof that the criteria evaluation has yielded true. The validator can verify the evaluation without seeing the evidence, which may contain the subject's private information. With the proposed scheme, the validator's trust in the certifier is reduced to policy adoption, criteria formalization, and discretionary judgment. We implemented a prototype for mortgage pre-approval and evaluated its performance.",
+   "url": "http://arxiv.org/abs/2612.16254v1",
+   "pdf": "http://arxiv.org/pdf/2612.16254v1",
+   "source": "arXiv",
+   "date": "2026-12-10T07:21:41Z"
+  },
+  {
+   "id": "eprint:2026/3250",
+   "title": "Groth\u2019s Lower Bound Is Tight: Two-Group-Element zk-SNARKs for NP Without Random Oracles",
+   "authors": "Alireza Shirzad",
+   "abstract": "In his seminal work, Groth (EUROCRYPT 2016) proved that a pairing-based SNARK in the generic group model cannot have a proof of a single group element, and asked whether this lower bound can be extended to rule out SNARKs with two group elements, which would prove the optimality of his three-element construction. Shorter proofs have since been obtained by bypassing the impossibility, either with a random oracle or in the designated-verifier setting, but in the generic group model alone the question has remained open. We show that the lower bound cannot be extended, because it is tight. We construct a publicly verifiable zk-SNARK for NP in the asymmetric generic bilinear group model, without a random oracle, whose proof consists of exactly one element of $\\mathbb{G}_1$ and one element of $\\mathbb{G}_2$. The construction is an argument for a new language that we call \\emph{subspace factorization}, in which the task is to factor a given polynomial into two factors that lie in two given linear spaces of polynomials. We prove that subspace factorization is NP-complete, by a deterministic reduction from exact cover by 3-sets.",
+   "url": "https://eprint.iacr.org/2026/3250",
+   "pdf": "https://eprint.iacr.org/2026/3250.pdf",
+   "source": "ePrint",
+   "date": "2026-12-07T18:13:09+00:00"
+  },
   {
    "id": "arxiv:2612.11503",
    "title": "End-to-End Hardware Acceleration of GKR-Based Zero-Knowledge Proofs for Verifiable Inference",
@@ -10,6 +30,46 @@
    "pdf": "http://arxiv.org/pdf/2612.11503v1",
    "source": "arXiv",
    "date": "2026-12-07T17:06:52Z"
+  },
+  {
+   "id": "eprint:2026/3242",
+   "title": "If Lattices Weaken: A Cryptographic-Engineering View of FHE and Advanced Cryptography",
+   "authors": "Sanjay Deshpande, Jakub Szefer",
+   "abstract": "Lattice-based cryptography underlies the new post-quantum standards ML-KEM and ML-DSA, but also fully homomorphic encryption (FHE), private information retrieval (PIR), zero-knowledge proofs, secure multiparty computation, and advanced encryption such as attribute-based and functional encryption. Lattice-based cryptography is not broken. However, recent quantum algorithms for certain structured lattice problems, although far too costly to threaten any deployed scheme, raise a hypothetical question: what would happen if lattice assumptions were weakened? Most discussion so far has focused on post-quantum key exchange and signatures, while this paper looks beyond them. We classify possible failures by their scope, either affecting only structured lattices such as Ring-LWE and Module-LWE or affecting unstructured lattices too, and by their severity, from a weaker security proof to a practical break. We then apply this classification to FHE, PIR, zero-knowledge proofs, multiparty computation, identity-based, attribute-based, and functional encryption, and obfuscation, with post-quantum schemes as a point of comparison. We argue that a failure limited to structured lattices would be costly but survivable for most applications, since ordinary LWE and non-lattice alternatives would remain. FHE would be affected most, because practical FHE depends on ring structure for its performance and its fallbacks are expensive. A failure that also reaches unstructured lattices would leave FHE and several advanced primitives without a mature fallback, and because an FHE server stores user ciphertexts by design, it would also expose stored data retroactively. We conclude that the impact of a lattice failure depends on which assumptions fail, how badly, and what alternatives exist, and we outline how diversity of assumptions and cryptographic agility can help.",
+   "url": "https://eprint.iacr.org/2026/3242",
+   "pdf": "https://eprint.iacr.org/2026/3242.pdf",
+   "source": "ePrint",
+   "date": "2026-12-07T07:14:40+00:00"
+  },
+  {
+   "id": "eprint:2026/3241",
+   "title": "E$\\ell\\ell$Poly: On $\\ell-$Polynomials for Isogeny-based Cryptography and zk-SNARKs",
+   "authors": "Mohamadou Sall, M. Anwar Hasan",
+   "abstract": "The advent of quantum computing poses significant challenges to the security of many cryptographic systems. This motivates the development and analysis of mathematical structures suitable for post-quantum cryptography. In isogeny-based cryptography, the well-known $\\ell$-modular polynomials have attracted renewed attention following their use by Cong et al. (ACNS 2023) in the design of zero-knowledge proofs. In this setting, they provide an algebraic means of proving relation between elliptic curves connected by an $\\ell-$isogeny. However, such relation does not retain the information identifying the particular isogeny kernel or the associated connection between the domain and codomain. In this paper, we combine properties of elliptic curves with techniques from finite field theory to construct polynomials of degree $\\ell+1$ whose roots, $(\\lambda_{G_i})_{1 \\leq i \\leq \\ell+1}$, uniquely identify the subgroups $G_i$ of order $\\ell$ of an elliptic curve $E$ over a finite field $\\mathbb{F}_q$ embedded in $\\mathbb{F}_{q^d}, \\ d\\geq1$. These polynomials provide a kernel-level analogue of the classical $\\ell-$modular polynomials and retain information about the individual subgroups that is not captured by the modular relation between curve $j-$invariants. This property makes them promising candidates for further cryptographic applications. We present their construction in detail for the small primes $\\ell = 3$ and $5$, and discuss potential applications to isogeny-based cryptography, Rank-1 constraint systems (R1CS), and zero-knowledge succinct non-interactive arguments of knowledge (zk-SNARKs). In cryptography, the degree and sparsity of the polynomials involved can significantly affect the efficiency and flexibility of the resulting constructions. The constructed polynomials have degree no greater than those of the corresponding $\\ell$-division and $\\ell$-modular polynomials, and, in our examples, have fewer nonzero terms than both when considered over the embedded finite field $\\mathbb{F}_{q^d}$. To validate the construction, we implemented the associated algorithms in Python/SageMath and tested their outputs, including the polynomials whose roots are given by the subgroup identifiers $\\lambda_{G_i}$.",
+   "url": "https://eprint.iacr.org/2026/3241",
+   "pdf": "https://eprint.iacr.org/2026/3241.pdf",
+   "source": "ePrint",
+   "date": "2026-12-07T05:35:07+00:00"
+  },
+  {
+   "id": "eprint:2026/3236",
+   "title": "Ring-Bound Linkable Ring Signatures with Constant Online Cost",
+   "authors": "Yuanshao Liang",
+   "abstract": "Linkable ring signatures hide the signer while allowing a verifier to detect signatures made with the same private key. When many signatures share one set of members, reprocessing the ring for each signature increases online cost. We present RB-EQ-LRS, a linkable ring signature scheme in which the verifier uses structure-preserving signatures on equivalence classes to certify each member key together with the ring identifier. A signer randomizes their member certificate and uses a zero-knowledge proof to bind the certified signing key to a link tag. After policy validation and indexing, the signature size and the online signing and verification costs are independent of the ring size. We give security reductions for unforgeability, ring-binding soundness, linkability, and anonymity in a model where the target policy is issued by an honest verifier. Our BN254 prototype produces 320-byte signatures for rings of 8 to 1,024 members. Across these sizes, median signing and verification times are 1.43\u20131.46 ms and 4.53\u20134.55 ms, respectively. Initial processing of a 1,024-member ring takes a median of 1.63 s. Including this cost, the measured medians yield a lower amortized cost than KZG-LRS from the fourth use of the same ring.",
+   "url": "https://eprint.iacr.org/2026/3236",
+   "pdf": "https://eprint.iacr.org/2026/3236.pdf",
+   "source": "ePrint",
+   "date": "2026-12-07T01:15:47+00:00"
+  },
+  {
+   "id": "eprint:2026/3230",
+   "title": "Blockchain Security before Full Post-Quantum Migration under Weakened ECDLP Assumptions",
+   "authors": "S\u00fcleyman Kardas, Mehmet Sabir Kiraz",
+   "abstract": "Many blockchains rely on elliptic-curve signatures, polynomial commitments and pairingbased proof systems. Motivated by reports of possible improvements in classical discretelogarithm attacks, we analyse blockchain security before full post-quantum (PQ) migration, under resource-bounded key recovery. We use generic recovery bounds with preprocessing as a baseline for analysing exposure windows. For transaction and smart contract authorisation, a pre-committed key schedule fixes the successor key and limits unauthorised actions to one per compromised index under a restricted forgery model. For consensus authentication, indexed Merkle commitments to independent per-slot ECDSA keys require distinct recoveries for newly forged historical credentials. The computational work depends on the verifier policy and the multi-instance attack model. For pairing-based primitives, we study KZG binding under setup-scalar recovery and Groth16 soundness under relative discrete-logarithm recovery. For the Ethereum KZG ceremony, public auxiliary inputs reduce the leading exponent of Cheon\u2019s attack in the pairing target group by up to 7.5 bits relative to generic square-root cost. These exposure-limiting techniques address specific key-recovery risks but do not provide PQ security.",
+   "url": "https://eprint.iacr.org/2026/3230",
+   "pdf": "https://eprint.iacr.org/2026/3230.pdf",
+   "source": "ePrint",
+   "date": "2026-12-06T10:12:55+00:00"
   },
   {
    "id": "eprint:2026/3228",
@@ -3940,16 +4000,6 @@
    "pdf": "http://arxiv.org/pdf/2511.15712v1",
    "source": "arXiv",
    "date": "2025-11-08T19:53:51Z"
-  },
-  {
-   "id": "arxiv:2511.04135",
-   "title": "List Decoding of Reed-Solomon Codes and Folded Reed-Solomon Codes Over Galois Ring",
-   "authors": "Chen Yuan, Ruiqi Zhu",
-   "abstract": "List decoding of codes can be seen as the generalization of unique decoding of codes while list decoding over finite fields has been extensively studied, extending these results to more general algebraic structures such as Galois rings remains an important challenge. Due to recent progress in zero knowledge systems, there is a growing demand to investigate the proximity gap of codes over Galois rings in Yizhou Yao(2025). The proximity gap is closely related to the decoding capability of codes. It was shown in Eli Ben-Sasson(2020) that the proximity gap for RS codes over finite field can be improved to $1-\\sqrt{r}$ if one consider list decoding instead of unique decoding. However, we know very little about RS codes over Galois ring which might hinder the development of zero knowledge proof system for ring-based arithmetic circuit. In this work, we first extend the list decoding procedure of Guruswami and Sudan to Reed-Solomon codes over Galois rings, which shows that RS codes with rate $r$ can be list decoded up to radius $1-\\sqrt{r}$. Then, we investigate the list decoding of folded Reed-Solomon codes over Galois rings. We show that the list decoding radius of folded Reed-Solomon codes can reach the Singlton bound as its counterpart over finite field. We also extend the deterministic pruning method of Vikrant Ashvinkumar(2026) to Galois rings, showing how to prune the affine free module obtained from the linear-algebraic decoder and recover the candidate codewords. Finally, we improve the list size of our folded Reed-Solomon code to $O(1/\\varepsilon^2)$ by extending recent work in Shashank Srivastava(2025) to Galois Rings. By developing the recent work of Yeyuan Chen(2025), we show that folded Reed-Solomon codes over Galois rings satisfy the relaxed generalized Singleton bound in the average-radius sense with optimal list size $O(1/\\varepsilon)$.",
-   "url": "http://arxiv.org/abs/2511.04135v3",
-   "pdf": "http://arxiv.org/pdf/2511.04135v3",
-   "source": "arXiv",
-   "date": "2025-11-06T07:23:12Z"
   }
  ]
 }

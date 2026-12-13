@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T09:30:25.077006+00:00",
+ "updated": "2026-12-13T04:22:03.107989+00:00",
  "papers": [
   {
    "id": "arxiv:2612.16254",
@@ -10,6 +10,16 @@
    "pdf": "http://arxiv.org/pdf/2612.16254v1",
    "source": "arXiv",
    "date": "2026-12-10T07:21:41Z"
+  },
+  {
+   "id": "eprint:2026/3278",
+   "title": "Algebraic Cryptanalysis of ZK-Friendly Hash Function Polocolo",
+   "authors": "Bo Xu, Xingwei Ren, Yongqiang Li, Ya Han, Mingsheng Wang",
+   "abstract": "Polocolo is an arithmetization-oriented (AO) hash function introduced at EUROCRYPT 2025 for zero-knowledge (ZK) proof systems with lookup arguments. Its S-box is built on power residues and has high algebraic degree. In this paper, we study the algebraic properties of the Polocolo S-box and present a constrained-input constrained-output (CICO) attack based on them. We refine the designers' forward construction for state width 3 and give a reverse construction for widths 4 through 8. For the standard parameter sets, the complexities of our CICO attack are 9.53 to 26.67 bits lower than those reported by the designers. For all 4 tight parameter sets, our attack complexity is below their claimed 128-bit security level. In the width-3 case, we also give methods for finding a sponge collision from the all-zero initial state on 3 out of 6 rounds and a 4-round semi-free-start capacity collision. We implement our methods over the 255-bit scalar field of BLS12-381 and find a 2-round CICO solution for each of the 6 widths, together with a zero-initialized 3-round sponge collision and a 4-round semi-free-start capacity collision.",
+   "url": "https://eprint.iacr.org/2026/3278",
+   "pdf": "https://eprint.iacr.org/2026/3278.pdf",
+   "source": "ePrint",
+   "date": "2026-12-09T09:04:09+00:00"
   },
   {
    "id": "eprint:2026/3264",

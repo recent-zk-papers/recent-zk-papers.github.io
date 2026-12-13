@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T04:22:03.107989+00:00",
+ "updated": "2026-12-13T21:28:38.216160+00:00",
  "papers": [
   {
    "id": "arxiv:2612.16254",
@@ -4030,16 +4030,6 @@
    "pdf": "http://arxiv.org/pdf/2511.10565v1",
    "source": "arXiv",
    "date": "2025-11-13T18:06:21Z"
-  },
-  {
-   "id": "arxiv:2511.15712",
-   "title": "Secure Autonomous Agent Payments: Verifying Authenticity and Intent in a Trustless Environment",
-   "authors": "Vivek Acharya",
-   "abstract": "Artificial intelligence (AI) agents are increasingly capable of initiating financial transactions on behalf of users or other agents. This evolution introduces a fundamental challenge: verifying both the authenticity of an autonomous agent and the true intent behind its transactions in a decentralized, trustless environment. Traditional payment systems assume human authorization, but autonomous, agent-led payments remove that safeguard. This paper presents a blockchain-based framework that cryptographically authenticates and verifies the intent of every AI-initiated transaction. The proposed system leverages decentralized identity (DID) standards and verifiable credentials to establish agent identities, on-chain intent proofs to record user authorization, and zero-knowledge proofs (ZKPs) to preserve privacy while ensuring policy compliance. Additionally, secure execution environments (TEE-based attestations) guarantee the integrity of agent reasoning and execution. The hybrid on-chain/off-chain architecture provides an immutable audit trail linking user intent to payment outcome. Through qualitative analysis, the framework demonstrates strong resistance to impersonation, unauthorized transactions, and misalignment of intent. This work lays the foundation for secure, auditable, and intent-aware autonomous economic agents, enabling a future of verifiable trust and accountability in AI-driven financial ecosystems.",
-   "url": "http://arxiv.org/abs/2511.15712v1",
-   "pdf": "http://arxiv.org/pdf/2511.15712v1",
-   "source": "arXiv",
-   "date": "2025-11-08T19:53:51Z"
   }
  ]
 }

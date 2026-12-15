@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-14T13:58:41.785509+00:00",
+ "updated": "2026-12-15T13:53:27.262352+00:00",
  "papers": [
+  {
+   "id": "arxiv:2612.22355",
+   "title": "Verifiable Data Readiness: A Zero-Knowledge Approach to Privacy-Preserving Dataset Auditing",
+   "authors": "Filippo Scaramuzza, Roya Nasiri, Cristoffer Leite, Damian A. Tamburri",
+   "abstract": "Auditing the quality of datasets used to train Artificial Intelligence (AI) systems is essential to ensure fairness, reliability, and regulatory compliance. Conversely, existing data readiness frameworks universally assume unrestricted access to raw data, creating a fundamental tension with privacy regulations and intellectual property constraints that prevent data providers from exposing sensitive records to external auditors. We present ZKData, a system that resolves this tension by enabling third-party verification of dataset quality properties without ever revealing the underlying data. ZKData leverages Zero-Knowledge Proofs, a cryptographic technique that allows one party to prove the truth of a statement to another without revealing any information beyond the validity of the statement itself. ZKData implements eight data readiness metrics (sample size, completeness, balance, outliers, relevancy, separability, discrimination, and uniqueness) encoded as zk-SNARK circuits, and is extensible to additional metrics. To handle datasets of arbitrary size, which cannot be directly encoded in a fixed-size circuit, the system partitions the data into fixed-size chunks, proves each chunk independently in parallel, and recursively aggregates the resulting proofs via a binary Incrementally Verifiable Computation tree into a single succinct root proof. Regardless of dataset cardinality, the final proof occupies 10,944 bytes and can be verified by any third party in under 60 milliseconds. Experiments on real-world fairness datasets and a scalability benchmark show that proving time scales sub-linearly with dataset size, owing to parallel chunk proving and a logarithmically growing merge phase. To the best of our knowledge, ZKData is the first implementation of privacy-preserving data readiness auditing, and provides a practical foundation for trustworthy, regulation-compliant AI data governance.",
+   "url": "http://arxiv.org/abs/2612.22355v1",
+   "pdf": "http://arxiv.org/pdf/2612.22355v1",
+   "source": "arXiv",
+   "date": "2026-12-14T14:34:12Z"
+  },
+  {
+   "id": "arxiv:2612.22348",
+   "title": "ALCHEMY: Modular Auto-Parallel GPU Compilation for Lattice-Based Cryptography",
+   "authors": "Xingyu Jiang, Chenya Sun, Xiao Liang, Zhengrong Wang",
+   "abstract": "As post-quantum deployment accelerates, lattice-based cryptography increasingly spans KEMs, signatures, and proof systems. Although these workloads share highly parallel polynomial arithmetic, their GPU implementations remain mostly handwritten and scheme-specific, entangling reusable computation with protocol-specific scheduling and control flow. This fragmentation creates a recurring engineering burden, widens the gap between cryptography and GPU expertise, and leaves demanding prover workloads such as lattice-SNARK pipelines without reusable infrastructure. We present ALCHEMY, a compiler framework that turns this manual optimization problem into a structured compilation problem. ALCHEMY combines a ring-aware polynomial substrate, a structured kernel contract, and an MLIR-based lowering pipeline to generate fused GPU implementations while keeping protocol-specific logic explicit and bounded. We instantiate one stack across Kyber, Dilithium and LaBRADOR, and evaluate both core polynomial kernels and end-to-end protocols. Across the end-to-end workloads, ALCHEMY achieves geomean speedups of 1.30$\\times$ over state-of-the-art NVIDIA cuPQC for Kyber and 1.10$\\times$ for Dilithium, (up to 1.44$\\times$). For LaBRADOR, ALCHEMY provides the first efficient GPU implementation and achieves roughly 100$\\times$ the throughput of the state-of-the-art CPU implementation. We will open-source ALCHEMY and the protocol implementations to support the community in building high-throughput, GPU-accelerated lattice-based cryptography.",
+   "url": "http://arxiv.org/abs/2612.22348v1",
+   "pdf": "http://arxiv.org/pdf/2612.22348v1",
+   "source": "arXiv",
+   "date": "2026-12-14T14:31:18Z"
+  },
+  {
+   "id": "arxiv:2612.20280",
+   "title": "Hide It All, Prove It Anyway: OPAL, a Function-Hiding, Anytime-Valid Zero-Knowledge Proof of Model Ownership",
+   "authors": "Redwanul Karim, Tobias Feigl, Christopher Mutschler, Felix Ott",
+   "abstract": "Neural-watermark verification must validate a decision while keeping credentials and detector parameters private. With data-dependent stopping, the false-positive bound must hold whenever testing stops. We present OPAL, a protocol that makes this sequential decision publicly auditable. A common affine score interface connects four watermark families to a registered anytime-valid test. One zero-knowledge proof binds private scores, predictable bets, and the stopping decision to the registered detector. Under the declared conditional null, the test controls false positives at level alpha despite data-dependent stopping. We prove the same guarantee for the implemented downward-rounded integer capital. A specialized function-hiding construction links polynomial evaluation and arithmetic proofs through shared commitments, with a joint simulation and extraction argument. On twelve keyed CIFAR-10 heads, all 1,152 readouts agree between the native and common representations. All 24 conversion certificates and 72 online proofs verify. Complete implementations using polynomial commitments and Groth16 quantify the costs of two realizations of the registered sequential task. OPAL connects neural-model evidence, statistical validity, and private computation in one verifiable watermark claim.",
+   "url": "http://arxiv.org/abs/2612.20280v1",
+   "pdf": "http://arxiv.org/pdf/2612.20280v1",
+   "source": "arXiv",
+   "date": "2026-12-12T22:27:16Z"
+  },
+  {
+   "id": "arxiv:2612.19981",
+   "title": "AuTHENA: Verifiable Identity, Delegation, and Mandates for Autonomous AI Agents",
+   "authors": "Yue Guo, Harish Karthikeyan, Leo de Castro, Antigoni Polychroniadou, Larry Ray Voss, Jeremy Wimmer, Brenden Lane, Zack Anderson, Sumitra Ganesh",
+   "abstract": "AI agents increasingly act on users' behalf. They access accounts, make purchases, and spawn sub-agents. Yet deployed systems commonly hand agents the user's full credentials. That leaves no way to tell user actions from agent actions, to limit what an agent may do, or to prove that a human approved a consequential action. Current proposals and standards, including Amazon AgentCore and the Personal Agent Protocol (PAP, also known as Poppy) introduced by Sierra AI and Meta, do not fully address these gaps. We present AuTHENA, a four step framework for trusted agent execution. In addition, AuTHENA is designed so that agents hold no long-lived cryptographic keys. Each agent acts with a short-lived scope token: an OAuth 2.0 token extended to carry a fine-grained, machine-readable verifiable scope, which is the set of actions the user has authorized. The scope token is bound to the user, the agent's operator. In use cases involving sensitive information, zero-knowledge proofs enable relying parties to verify that an action falls within the authorized scope without revealing sensitive intent values or features. We implemented and tested AuTHENA, an end-to-end authorization system featuring our interpreter that translates natural-language instructions into machine-readable scopes. Users review and confirm the proposed scopes before they are issued as tokens and verified by the receiving endpoint. We formally prove AuTHENA's security properties and implement the system using OAuth 2.0 Rich Authorization Requests, JWT access tokens, and Demonstrating Proof of Possession (DPoP), enabling existing authorization servers and gateways to support AuTHENA tokens.",
+   "url": "http://arxiv.org/abs/2612.19981v1",
+   "pdf": "http://arxiv.org/pdf/2612.19981v1",
+   "source": "arXiv",
+   "date": "2026-12-12T14:11:33Z"
+  },
   {
    "id": "eprint:2026/3329",
    "title": "DECaMeL: Divisible E-Cash from Module Lattices",
@@ -2182,6 +2222,16 @@
    "date": "2026-08-23T17:51:52Z"
   },
   {
+   "id": "eprint:2026/1775",
+   "title": "A Note on the Security Proof of SQIsign",
+   "authors": "Maher Mamah, David Jao",
+   "abstract": "Aardal et al.(CRYPTO 2025) gave the first complete security proof of SQIsign; however, their reduction incurs a square-root loss in the prime characteristic due to a loose bound on the commitment min-entropy. For instance, at NIST security level~I, an adversary making $2^{64}$ signing queries renders the proof vacuous. In this note, we show that the commitment min-entropy is $\\mathcal{O}(2^{-2\\lambda})$ for both versions~2.0 and~3.0 of SQIsign. We show that this improvement preserves $(2\\lambda/3)$-bit security in both versions, compared to $(\\lambda/2)$-bit from previous proofs. Surprisingly, the larger primes of version~3.0 do not improve the security bound, as the bottleneck depends only on the ratio between the commitment isogeny degree $N_{\\mathrm{mix}}$ and the characteristic $p$, which is roughly the same in both versions. We show that this bottleneck comes from an information-theoretic loss in the zero-knowledge simulation, suggesting that a new proof technique is needed to achieve full $\\lambda$-bit security at the current parameters.",
+   "url": "https://eprint.iacr.org/2026/1775",
+   "pdf": "https://eprint.iacr.org/2026/1775.pdf",
+   "source": "ePrint",
+   "date": "2026-08-22T10:58:28+00:00"
+  },
+  {
    "id": "eprint:2026/1773",
    "title": "Enforcing Winner-Only Disclosure: Verifiable Tally Hiding for Weighted DAO Governance",
    "authors": "Jiayu Li, Gongli Li",
@@ -3272,6 +3322,16 @@
    "date": "2026-03-27T12:07:55Z"
   },
   {
+   "id": "eprint:2026/602",
+   "title": "Confidential Transfers for Multi-Purpose Tokens on the XRP Ledger",
+   "authors": "Murat Cenk, Aanchal Malhotra, Joseph A. Akinyele",
+   "abstract": "We introduce Confidential Transfers for Multi-Purpose Tokens (Confidential MPTs) on the XRP Ledger, a cryptographic extension of the XLS-33 token standard that enables confidential balances and hidden transfer amounts while preserving public supply verifiability. The protocol replaces plaintext per-account balances with EC\u2013ElGamal ciphertexts and employs non-interactive zero-knowledge proofs to enforce transfer correctness, balance sufficiency, and the invariant OutstandingAmount \u2264 MaxAmount without requiring decryption by validators. Confidentiality is scoped to transaction amounts and account balances; sender and receiver identities remain public, preserving XRPL\u2019s account-based execution model. Our design maintains full compatibility with existing MPT semantics: public and confidential balances coexist, issuance rules remain unchanged, and theissuer\u2019s designated second account is treated identically to other holders. The protocol further supports issuer-controlled operations, including freeze and clawback, without weakening supply soundness. To accommodate regulatory and institutional requirements, Confidential MPTs provide cryptographic auditability through an on-chain selective-disclosure model based on multi-ciphertext balance representations and equality proofs, while remaining compatible with simpler issuer-mediated audit models. We present a complete protocol specification, a security analysis under standard discrete-logarithm assumptions, and an open-source reference implementation (mpt-crypto) that realizes the required cryptographic primitives. Experimental evaluation demonstrates that confidential transfers can be verified within XRPL validator performance constraints, with proof sizes and verification costs suitable for production deployment.",
+   "url": "https://eprint.iacr.org/2026/602",
+   "pdf": "https://eprint.iacr.org/2026/602.pdf",
+   "source": "ePrint",
+   "date": "2026-03-26T18:29:49+00:00"
+  },
+  {
    "id": "arxiv:2603.25190",
    "title": "zk-X509: Privacy-Preserving On-Chain Identity from Legacy PKI via Zero-Knowledge Proofs",
    "authors": "Yeongju Bak",
@@ -3720,6 +3780,16 @@
    "pdf": "http://arxiv.org/pdf/2602.09434v1",
    "source": "arXiv",
    "date": "2026-02-10T05:57:35Z"
+  },
+  {
+   "id": "eprint:2026/212",
+   "title": "PANCAKE: A SNARK with Plonkish Constraints, Almost-Free Additions, No Permutation Check, and a Linear-Time Prover",
+   "authors": "Yuxi Xue, Peimin Gao, Xingye Lu, Man Ho Au",
+   "abstract": "We present \\(\\mathsf{Pancake}\\), a linear-time SNARK with a circuit-specific setup that eliminates the explicit representation and separate verification of addition gates in Plonkish constraint systems. Specifically, we consolidate wiring constraints and addition-gate constraints into a single family of general linear constraints, which can be enforced efficiently via a single sumcheck protocol. As a result, \\(\\mathsf{Pancake}\\) achieves ``almost-free'' addition gates, which significantly reduces the witness size and directly improves prover efficiency while preserving full support for high-degree custom gates. Our implementation shows that \\(\\mathsf{Pancake}\\) outperforms the state-of-the-art Plonkish SNARK \\(\\mathsf{HyperPlonk}\\) (Chen et al., EUROCRYPT 2023) in terms of prover efficiency. For a circuit size of $2^{22}$ where half the gates are additions, \\(\\mathsf{Pancake}\\) achieves prover speedups of $1.85\\times$ (single-threaded) and $2.12\\times$ (32-threaded), while also generating smaller proofs and maintaining comparable verification time.",
+   "url": "https://eprint.iacr.org/2026/212",
+   "pdf": "https://eprint.iacr.org/2026/212.pdf",
+   "source": "ePrint",
+   "date": "2026-02-10T03:06:24+00:00"
   },
   {
    "id": "arxiv:2602.08870",

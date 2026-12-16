@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-15T13:53:27.262352+00:00",
+ "updated": "2026-12-16T08:30:46.104436+00:00",
  "papers": [
+  {
+   "id": "arxiv:2612.24596",
+   "title": "ZK-HMC: Certifying Sequential Circuit Safety in Zero Knowledge",
+   "authors": "Sirui Shen, Emily Yu, Chenglu Jin",
+   "abstract": "Sequential model checking provides unbounded safety guarantees for stateful hardware, yet existing privacy-preserving hardware verification frameworks do not support such guarantees for gate-level design. In this paper, we present ZK-HMC, a privacy-preserving framework for certifying the unbounded safety of sequential circuits without revealing their proprietary transition logic. Building on secret-formula property checking, our framework extends zero-knowledge hardware verification from combinational equivalence checking to sequential model checking. ZK-HMC establishes safety by verifying public invariants against the committed private transition relation. Specifically, the protocol validates the invariant certificate by checking three UNSAT obligations corresponding to initialization, inductiveness, and safety. Turning this formulation into a complete privacy-preserving verification framework requires addressing three key challenges: binding witness circuits to the committed design, providing additional functional assurance, and reducing the cost of zero-knowledge refutation checking. We first propose a hierarchical zero-knowledge read-only memory (ZK-ROM) that binds refutations over reduced witness circuits to the complete committed design. For additional functional assurance, we develop ZK-Sim, a zero-knowledge satisfiability-checking protocol that supports simulation of the same committed circuit under multiple verifier-selected inputs. Finally, to improve efficiency, we optimize the VOLE-based zero-knowledge refutation proof by reducing private ZK-ROM reads from three to two per resolution step, lowering the commitment and memory-consistency checking overhead. We implement ZK-HMC and evaluate it on selected HWMCC'25 benchmarks. The results demonstrate the feasibility of ZK-HMC on sequential hardware designs, including circuits with up to 43,270 AND gates.",
+   "url": "http://arxiv.org/abs/2612.24596v1",
+   "pdf": "http://arxiv.org/pdf/2612.24596v1",
+   "source": "arXiv",
+   "date": "2026-12-15T14:47:16Z"
+  },
   {
    "id": "arxiv:2612.22355",
    "title": "Verifiable Data Readiness: A Zero-Knowledge Approach to Privacy-Preserving Dataset Auditing",
@@ -425,9 +435,9 @@
    "id": "arxiv:2612.00105",
    "title": "Chains of Unintelligible Thought: Cryptographic Foundations and Agentic Risks",
    "authors": "Ari Karchmer",
-   "abstract": "Chain-of-Thought (CoT) monitoring is a prominent method for AI oversight. However, it remains a concern that a model could carry out an unprompted or unapproved computation while leaving no warning in its CoT. Drawing on zero-knowledge (Goldwasser et al., 1985), we define zero-knowledge CoT (zk-CoT). Informally, a zk-CoT reveals no information to an efficient monitor about the intermediate steps of an \"unapproved\" computation, beyond what can be inferred from the input, an \"approved\" computation, and the final unapproved result. We characterize and empirically study zk-CoT for a canonical task that requires a CoT, the word problem over $S_5$. Under a standard hardness assumption, we prove that achieving zk-CoT is equivalent to computing a cryptographic weak pseudorandom function (weak PRF) in a single forward pass. Specifically, masking the hidden state with a weak PRF suffices to construct zk-CoT, and conversely, any weaker encoding leaks signal that a monitor can amplify via queries into exact hidden state recovery. Empirically, we show that a frontier coding agent (gpt-6-astra in Codex) can hardcode exact network weights for a weak PRF in under 15 minutes and wrap them around a fine-tuned Qwen3-0.6B model so that probes on its CoT recover the hidden state no better than random chance. Altogether, our results uncover a sharp asymmetry between two paths to zk-CoT. Emergent zk-CoT faces a barrier, since training would have to stumble onto a cryptographic function by accident. Deliberate zk-CoT faces a surprisingly low bar, since an agent can bypass training and hardcode a weak PRF directly into weights. While CoT-only monitoring may therefore work against emergent obfuscation, defending against deliberate tampering requires oversight that guards against unauthorized weight or architecture changes and inspects model internals alongside CoTs.",
-   "url": "http://arxiv.org/abs/2612.00105v1",
-   "pdf": "http://arxiv.org/pdf/2612.00105v1",
+   "abstract": "(Abridged) Chain-of-Thought (CoT) monitoring is a prominent method for AI oversight. However, it remains a concern that a model could carry out an unprompted or unapproved computation while leaving no warning in its CoT. Drawing on zero-knowledge (Goldwasser et al., 1985), we define zero-knowledge CoT (zk-CoT). We characterize and empirically study zk-CoT for a canonical task that requires a CoT, the word problem over $S_5$. Under a standard hardness assumption, we prove that achieving zk-CoT is equivalent to computing a cryptographic weak pseudorandom function (weak PRF) in a single forward pass. Specifically, masking the hidden state with a weak PRF suffices to construct zk-CoT, and conversely, any weaker encoding leaks signal that a monitor can amplify via queries into exact hidden state recovery. Empirically, we show that a frontier coding agent (gpt-6-astra in Codex) can hardcode exact network weights for a weak PRF and wrap them around a fine-tuned Qwen3-0.6B model so that probes on its CoT recover the hidden state no better than random chance. Altogether, our results uncover a sharp asymmetry between two paths to zk-CoT. Emergent zk-CoT faces a barrier, since training would have to learn a cryptographic function (we regard this as unlikely due to simplicity bias of neural networks). On the other hand, deliberate zk-CoT faces a surprisingly low bar, since we demonstrate that an agent can bypass training and hardcode a weak PRF into a model checkpoint directly. While CoT-only monitoring may therefore work against emergent unintelligible CoT, defending against deliberate constructions requires oversight against unauthorized weight or architecture changes, and inspects model internals alongside CoTs.",
+   "url": "http://arxiv.org/abs/2612.00105v2",
+   "pdf": "http://arxiv.org/pdf/2612.00105v2",
    "source": "arXiv",
    "date": "2026-11-30T17:15:03Z"
   },
@@ -1722,6 +1732,16 @@
    "date": "2026-09-30T10:54:20Z"
   },
   {
+   "id": "eprint:2026/2274",
+   "title": "zk-BAN: An Anonymous Blocklisting System with Efficient Non-Revocation Proving",
+   "authors": "Kosei Akama, Yoshimichi Nakatsuka, Koichi Moriyama, Keisuke Uehara",
+   "abstract": "Anonymous blocklisting enables services to revoke malicious users while preserving anonymity for honest users, although prior work suffers from expensive proof generation costs, especially on resource-constrained devices such as mobile phones after long offline periods. This work presents zk-BAN, a novel anonymous blocklisting system that addresses this limitation through two systematic architectural changes: constructing a carefully filtered revocation list and partially unifying Hash tags to reduce repeated zero-knowledge computations. With the above optimization, zk-BAN reduces the computational bottleneck of non-revocation proving from approximately $\\delta_L$ , the number of new entries in the revocation list, to $T \\times K$, where $T$ is the number of periods during which the service find abuse and $K$ is the maximum number of sessions per period. We demonstrate that our implementation, comprising mobile applications and servers, generates proofs in approximately 4.69 s under modeled large-scale real-world workloads. zk-BAN displays 872-fold and 61,000-fold faster proving than SNARKBlock and ALPACA for offline users, respectively.",
+   "url": "https://eprint.iacr.org/2026/2274",
+   "pdf": "https://eprint.iacr.org/2026/2274.pdf",
+   "source": "ePrint",
+   "date": "2026-09-30T07:42:06+00:00"
+  },
+  {
    "id": "arxiv:2609.35339",
    "title": "Zero Knowledge Proofs in Quantum Networks",
    "authors": "Tuhin Paul, Srijani Das, Manasi Patra, Ramij Rahaman",
@@ -2183,11 +2203,11 @@
   },
   {
    "id": "arxiv:2608.27954",
-   "title": "Not to Break, but to Attest: Adversarial Probes for Privacy-Preserving LLM Verification",
+   "title": "Not to Break, but to Attest: Adversarial-style Probes for Privacy-Preserving LLM Verification",
    "authors": "Cameron Wilding, Mina Shaker, Fatemeh Ganji",
-   "abstract": "Post-deployment changes to large language models can alter behavior while leaving routine outputs largely unchanged, creating a challenge for AI governance when model weights are proprietary. We present a privacy-preserving zk-SNARK-based audit framework that searches for probes designed in the spirit of adversarial examples to amplify logit drift between an approved model and a modified deployment. Our framework explores complementary probe families under different access models. Token-based probes operate in a black-box setting and require only the input interface, tokenizer, and vocabulary. Embedding-based probes require gray-box access to the embedding interface. Stress probes rely on additional interface capabilities but do not require full white-box access to model weights or architecture. This range allows probe selection to balance sensitivity, access requirements, and deployment cost. We evaluate probe constructions across LLM architectures, model-tampering scenarios representative of post-deployment attacks, and GPU platforms. Importantly, our experimental results demonstrate that token-based probes consistently deliver the strongest mean sensitivity across models and GPU platforms, although operating in a black-box setting. Our Groth16 zk-SNARK workflow remains practical as the probe set scales from 1 to 50, where proving time increases from 1.02 to 1.78 seconds, verification remains near 0.84 seconds, and proof size remains constant.",
-   "url": "http://arxiv.org/abs/2608.27954v2",
-   "pdf": "http://arxiv.org/pdf/2608.27954v2",
+   "abstract": "Post-deployment changes to large language models (LLMs) can alter their behavior while leaving their responses to routine queries largely unchanged. Detecting such changes poses a challenge for AI governance, particularly when the model weights are proprietary. In this work, we present a privacy-preserving audit framework based on zk-SNARKs. In the spirit of adversarial examples, we design probes that amplify the logit drift between the approved and modified models. For each selected probe, we compute the hash of the quantized logits obtained from the deployed model. We use Groth16 to prove that the resulting private hash values reconstruct the approved baseline commitment. We construct token-based probes in a black-box setting using only the input interface, tokenizer, and vocabulary. Our embedding-based probes require gray-box access to the embedding interface. Stress probes require additional interface capabilities, but do not require full white-box access to the model weights or architecture. We evaluate our probe constructions across different LLM architectures, model-tampering scenarios representative of post-deployment attacks, and GPU platforms. Our results show that Groth16-based audit remains practical as the number of probes increases from 1 to 50. Specifically, the proving time increases from 1.02 to 1.78 seconds, whereas the verification time remains close to 0.84 seconds. The proof size remains constant at three group elements.",
+   "url": "http://arxiv.org/abs/2608.27954v3",
+   "pdf": "http://arxiv.org/pdf/2608.27954v3",
    "source": "arXiv",
    "date": "2026-08-28T05:51:22Z"
   },

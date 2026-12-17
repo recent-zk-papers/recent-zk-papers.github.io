@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:01:20.437291+00:00",
+ "updated": "2026-12-17T05:48:22.752924+00:00",
  "papers": [
   {
    "id": "arxiv:2612.24596",
@@ -30,6 +30,16 @@
    "pdf": "http://arxiv.org/pdf/2612.22348v1",
    "source": "arXiv",
    "date": "2026-12-14T14:31:18Z"
+  },
+  {
+   "id": "eprint:2026/3349",
+   "title": "AuTHENA: Verifiable Identity, Delegation, and Mandates for Autonomous AI Agents",
+   "authors": "Yue Guo, Harish Karthikeyan, Leo de Castro, Antigoni Polychroniadou, Larry Ray Voss, Jeremy Wimmer, Brenden Lane, Zack Anderson, Sumitra Ganesh",
+   "abstract": "AI agents increasingly act on users\u2019 behalf. They access accounts, make purchases, and spawn sub agents. Yet deployed systems commonly hand agents the user\u2019s full credentials. That leaves no way to tell user actions from agent actions, to limit what an agent may do, or to prove that a human approved a consequential action. Current proposals and standards, including Amazon AgentCore and the Personal Agent Protocol (PAP, also known as Poppy) introduced by Sierra AI and Meta, do not fully address these gaps. We present AuTHENA, a four step framework for trusted agent execution. In addition, AuTHENA is designed so that agents hold no long-lived cryptographic keys. Each agent acts with a short-lived scope token: an OAuth 2.0 token extended to carry a fine-grained, machine-readable verifiable scope, which is the set of actions the user has authorized. The scope token is bound to the user, the agent\u2019s operator. In use cases involving sensitive information, zero-knowledge proofs enable relying parties to verify that an action falls within the authorized scope without revealing sensitive intent values or features. We implemented and tested AuTHENA, an end-to-end authorization system featuring our interpreter that translates natural-language instructions into machine-readable scopes. Users review and confirm the proposed scopes before they are issued as tokens and verified by the receiving endpoint. We formally prove AuTHENA\u2019s security properties and implement the system using OAuth 2.0 Rich Authorization Requests, JWT access tokens, and Demonstrating Proof of Possession (DPoP), enabling existing authorization servers and gateways to support AuTHENA tokens.",
+   "url": "https://eprint.iacr.org/2026/3349",
+   "pdf": "https://eprint.iacr.org/2026/3349.pdf",
+   "source": "ePrint",
+   "date": "2026-12-13T13:43:42+00:00"
   },
   {
    "id": "arxiv:2612.20280",
@@ -235,7 +245,7 @@
    "id": "eprint:2026/3236",
    "title": "Ring-Bound Linkable Ring Signatures with Constant Online Cost",
    "authors": "Yuanshao Liang",
-   "abstract": "Linkable ring signatures hide the signer while allowing a verifier to detect signatures made with the same private key. When many signatures share one set of members, reprocessing the ring for each signature increases online cost. We present RB-EQ-LRS, a linkable ring signature scheme in which the verifier uses structure-preserving signatures on equivalence classes to certify each member key together with the ring identifier. A signer randomizes their member certificate and uses a zero-knowledge proof to bind the certified signing key to a link tag. After policy validation and indexing, the signature size and the online signing and verification costs are independent of the ring size. We give security reductions for unforgeability, ring-binding soundness, linkability, and anonymity in a model where the target policy is issued by an honest verifier. Our BN254 prototype produces 320-byte signatures for rings of 8 to 1,024 members. Across these sizes, median signing and verification times are 1.43\u20131.46 ms and 4.53\u20134.55 ms, respectively. Initial processing of a 1,024-member ring takes a median of 1.63 s. Including this cost, the measured medians yield a lower amortized cost than KZG-LRS from the fourth use of the same ring.",
+   "abstract": "In this work, we introduce RB-EQ-LRS, a linkable ring signature (LRS) scheme for static rings with $O(1)$ signature size, $O(1)$ signing time, and $O(1)$ online verification time. Recent works, such as DualDory and the Balla\u2013Chaidos scheme, improve verification efficiency through preprocessing but produce large signatures. Schemes based on zero-knowledge proofs excel in compactness but typically require computation that scales with ring size. For almost all LRS schemes considered here, the total cost of generating a signature continues to grow as the ring size increases. With RB-EQ-LRS, larger rings can be used after one-time $O(N)$ preprocessing without increasing online signing time or signature size, enabling fixed-roster systems to preserve user anonymity even when clients require low latency or have limited bandwidth. Concretely, a structure-preserving signature on equivalence classes (SPS-EQ) allows the verifier to certify each public key together with the ring identifier, preventing cross-ring reuse. By leveraging batch verification, we optimize the signer\u2019s initial check of all $N$ certificates to require only one pairing product per ring. To sign, the member first re-randomizes the certificate and message vector, then uses a single zero-knowledge proof of equality of discrete logarithms to show that the certified key and the ring-specific link tag share the same secret exponent. We prove that RB-EQ-LRS satisfies unforgeability, strong linkability, anonymity, and non-frameability in the classical random oracle model. On the BN254 curve, our signature size is fixed at 320 bytes, with online signing time around 1.4 ms and verification time around 4.5 ms. For a ring size of 1,024, we achieve a speedup of over 1,000\u00d7 in online signing and 40\u201349\u00d7 in verification over DualDory and Balla\u2013Chaidos. Their respective signature sizes are approximately 147 and 169 times that of RB-EQ-LRS. With this one-time cost included, the cumulative computation time of the ad hoc scheme KZG-LRS exceeds that of RB-EQ-LRS for the first time on the fourth use of the same ring. Moreover, the online speedup continues to grow as the ring size increases, while reuse lowers the amortized preprocessing cost.",
    "url": "https://eprint.iacr.org/2026/3236",
    "pdf": "https://eprint.iacr.org/2026/3236.pdf",
    "source": "ePrint",

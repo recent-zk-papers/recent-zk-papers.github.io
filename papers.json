@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T12:58:26.266273+00:00",
+ "updated": "2026-12-17T22:01:47.171967+00:00",
  "papers": [
   {
    "id": "arxiv:2612.24596",
@@ -2710,6 +2710,16 @@
    "pdf": "http://arxiv.org/pdf/2607.04339v1",
    "source": "arXiv",
    "date": "2026-07-05T14:45:29Z"
+  },
+  {
+   "id": "eprint:2026/1348",
+   "title": "On Canonical Liftings, Group Actions, and Linkable Ring Signatures",
+   "authors": "Alessandro Budroni, Giuseppe D'Alconzo, Leonardo Errati, Edoardo Persichetti",
+   "abstract": "We introduce the notion of canonical lifting for group actions. This generalises existing techniques for reducing the size of group-action-based signatures, such as the canonical forms used in the LESS signature scheme. Building on this framework, we construct Sigma protocols and a linkable ring signature scheme. Notably, our approach avoids the key-reuse mechanism for linkability used in the framework of Beullens et al. (ASIACRYPT'20), which was shown to be insecure for group actions arising from linear code equivalence (ASIACRYPT'24) and lattice isomorphism (CiC'25). The resulting signatures have size logarithmic in the ring size. We provide security proofs at the level of the abstract canonical-lifting framework, which are then inherited by concrete instantiations satisfying the required assumptions. Finally, we instantiate our approach using the linear code equivalence group action and obtain a linkable ring signature scheme CELeReS, achieving signature sizes that compare favourably with the state of the art, and our AVX2-optimised C implementation demonstrates its practical applicability.",
+   "url": "https://eprint.iacr.org/2026/1348",
+   "pdf": "https://eprint.iacr.org/2026/1348.pdf",
+   "source": "ePrint",
+   "date": "2026-06-30T12:40:29+00:00"
   },
   {
    "id": "arxiv:2606.27092",

@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-17T22:01:47.171967+00:00",
+ "updated": "2026-12-18T05:17:07.666931+00:00",
  "papers": [
+  {
+   "id": "arxiv:2612.28856",
+   "title": "ZK-Bind: Stealing-Resistant Zero-Knowledge Watermarking for Large Language Models",
+   "authors": "Xiaoyu Li, Zongzheng Zheng, Zheng Gao, Penghao Jiang, Jiaojiao Jiang, Yulei Sui, Jiankun Hu",
+   "abstract": "Verifying whether plain text originated from a specific large language model (LLM) faces a conflict between public auditability and key secrecy: publishing a symmetric key lets adversaries scrub or spoof watermarks, whereas private detection forces courts to trust unverified provider claims. Recent zero-knowledge watermark detectors prove execution against one committed static key, leaving a Stealing---Grinding---Repudiation Trilemma unresolved. Static keys leak token-frequency shifts across public traffic, letting multi-query watermark stealing forge text at 100.0% success under the provider's commitment. Rotating unbound per-response nonces blocks API stealing, but lets a dishonest provider grind nonces in milliseconds to falsely claim 99.995% of human texts while blowing up exoneration circuits exponentially. Moreover, deterministic thresholds enable 1-bit oracle scrubbing on 81.9% of texts within 256 queries. We introduce ZK-BIND, a zero-knowledge watermarking system built on self-extracting antithetic subspaces over BN254. Online decoding samples via a monotone Gaussian copula over 64 Poseidon2 antithetic streams with zero proof overhead, sustaining 99.6%--99.9% of native serving speed. At dispute time, one width-4 Poseidon2 call per context window squeezes 32 bytes and forms 32 antithetic twins in zero multiplicative gates, pinning a Huber-capped order statistic that stops grinding (0.0% inflation) and spoofing (0.0%), cuts oracle scrubbing via committed threshold dither, and proves attribution or exoneration in 0.25 s on GPU in pure 128-byte Groth16 (0.13 s with lookup, 1.82 ms verification). Across nine open-weight models (0.49B--32.8B), ZK-BIND reaches 94.4%--100.0% detection at 0.01% false positives above capacity, and a merged Frontier-DPO checkpoint lifts 32.8B detection from 30.0% to 89.7% at 95.0% GSM8K.",
+   "url": "http://arxiv.org/abs/2612.28856v1",
+   "pdf": "http://arxiv.org/pdf/2612.28856v1",
+   "source": "arXiv",
+   "date": "2026-12-17T14:57:20Z"
+  },
   {
    "id": "arxiv:2612.24596",
    "title": "ZK-HMC: Certifying Sequential Circuit Safety in Zero Knowledge",
@@ -56,8 +66,8 @@
    "title": "AuTHENA: Verifiable Identity, Delegation, and Mandates for Autonomous AI Agents",
    "authors": "Yue Guo, Harish Karthikeyan, Leo de Castro, Antigoni Polychroniadou, Larry Ray Voss, Jeremy Wimmer, Brenden Lane, Zack Anderson, Sumitra Ganesh",
    "abstract": "AI agents increasingly act on users' behalf. They access accounts, make purchases, and spawn sub-agents. Yet deployed systems commonly hand agents the user's full credentials. That leaves no way to tell user actions from agent actions, to limit what an agent may do, or to prove that a human approved a consequential action. Current proposals and standards, including Amazon AgentCore and the Personal Agent Protocol (PAP, also known as Poppy) introduced by Sierra AI and Meta, do not fully address these gaps. We present AuTHENA, a four step framework for trusted agent execution. In addition, AuTHENA is designed so that agents hold no long-lived cryptographic keys. Each agent acts with a short-lived scope token: an OAuth 2.0 token extended to carry a fine-grained, machine-readable verifiable scope, which is the set of actions the user has authorized. The scope token is bound to the user, the agent's operator. In use cases involving sensitive information, zero-knowledge proofs enable relying parties to verify that an action falls within the authorized scope without revealing sensitive intent values or features. We implemented and tested AuTHENA, an end-to-end authorization system featuring our interpreter that translates natural-language instructions into machine-readable scopes. Users review and confirm the proposed scopes before they are issued as tokens and verified by the receiving endpoint. We formally prove AuTHENA's security properties and implement the system using OAuth 2.0 Rich Authorization Requests, JWT access tokens, and Demonstrating Proof of Possession (DPoP), enabling existing authorization servers and gateways to support AuTHENA tokens.",
-   "url": "http://arxiv.org/abs/2612.19981v1",
-   "pdf": "http://arxiv.org/pdf/2612.19981v1",
+   "url": "http://arxiv.org/abs/2612.19981v2",
+   "pdf": "http://arxiv.org/pdf/2612.19981v2",
    "source": "arXiv",
    "date": "2026-12-12T14:11:33Z"
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:39:58.021056+00:00",
+ "updated": "2026-12-18T21:57:09.224617+00:00",
  "papers": [
   {
    "id": "arxiv:2612.28856",
@@ -3612,6 +3612,16 @@
    "date": "2026-02-26T20:38:19Z"
   },
   {
+   "id": "eprint:2026/399",
+   "title": "What a Wonderful World: zkSNARKs in the Algebraic Group Model are Universally Composable",
+   "authors": "Gaspard Anthoine, Dario Fiore, Mahak Pancholi",
+   "abstract": "Zero-Knowledge Succinct Non-interactive Arguments of Knowledge (zkSNARKs) are important cryptographic primitives critical in many real-world applications. zkSNARKs are not used in isolation but are deployed within a broader context in which other cryptographic protocols may be concurrently executed. Universal-Composability (UC) allows rigorous analysis of cryptographic primitives being used in such arbitrary contexts. A UC analysis is even more desirable for popular, well-audited, and heavily deployed zkSNARKs already being used in practice. Prior works that study the UC security of existing zkSNARKs (without modifications) are either not modular, hence requiring case-by-case analysis for new proof systems, or have largely focused on zkSNARKs in the Random Oracle Model (ROM). The latter includes zkSNARKs with logarithmic proof sizes compiled from Interactive Oracle Proofs. This state of the art leaves out a large family of very efficient, often constant-size, zkSNARKs that rely on the Algebraic Group Model (AGM) and optionally on the ROM. This includes zkSNARKs compiled from Polynomial Interactive Oracle Proofs, such as Plonk and Marlin, among others. In this work, we address the UC security for unmodified zkSNARKs that are proven secure in AGM (+ROM). Our approach is modular: we identify simple, and mostly standard properties on the underlying zkSNARK that imply UC security. We observe that checking these properties for existing zkSNARKs is a surprisingly simple task using the rigorous formulation of AGM from Jaeger and Mohan (CRYPTO\u201924). The simplicity and modularity of our framework makes it easy-to-use for concluding UC security of several zkSNARKs in the same setting. Concretely, using our framework we establish that Plonk and Marlin are UC secure without any overhead.",
+   "url": "https://eprint.iacr.org/2026/399",
+   "pdf": "https://eprint.iacr.org/2026/399.pdf",
+   "source": "ePrint",
+   "date": "2026-02-26T19:21:29+00:00"
+  },
+  {
    "id": "eprint:2026/398",
    "title": "Orthus: Practical Sublinear Batch-Verification of Lattice Relations from Standard Assumptions",
    "authors": "Madalina Bolboceanu, Jonathan Bootle, Vadim Lyubashevsky, Antonio Merino-Gallardo, Gregor Seiler",
@@ -4240,16 +4250,6 @@
    "pdf": "http://arxiv.org/pdf/2511.10863v2",
    "source": "arXiv",
    "date": "2025-11-14T00:16:53Z"
-  },
-  {
-   "id": "arxiv:2511.10565",
-   "title": "zkStruDul: Programming zkSNARKs with Structural Duality",
-   "authors": "Rahul Krishnan, Ashley Samuelson, Emily Yao, Ethan Cecchetti",
-   "abstract": "Non-Interactive Zero Knowledge (NIZK) proofs, such as zkSNARKS, let one prove knowledge of private data without revealing it or interacting with a verifier. While existing tooling focuses on specifying the predicate to be proven, real-world applications optimize predicate definitions to minimize proof generation overhead, but must correspondingly transform predicate inputs. Implementing these two steps separately duplicates logic that must precisely match to avoid catastrophic security flaws. We address this shortcoming with zkStruDul, a language that unifies input transformations and predicate definitions into a single combined abstraction from which a compiler can project both procedures, eliminating duplicate code and problematic mismatches. zkStruDul provides a high-level abstraction to layer on top of existing NIZK technology and supports important features like recursive proofs. We provide a source-level semantics and prove its behavior is identical to the projected semantics, allowing straightforward standard reasoning.",
-   "url": "http://arxiv.org/abs/2511.10565v1",
-   "pdf": "http://arxiv.org/pdf/2511.10565v1",
-   "source": "arXiv",
-   "date": "2025-11-13T18:06:21Z"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:14:49.253213+00:00",
+ "updated": "2026-12-20T04:55:34.868543+00:00",
  "papers": [
   {
    "id": "arxiv:2612.28856",
@@ -2160,6 +2160,16 @@
    "pdf": "https://eprint.iacr.org/2026/1905.pdf",
    "source": "ePrint",
    "date": "2026-09-07T09:34:55+00:00"
+  },
+  {
+   "id": "eprint:2026/1903",
+   "title": "Chosen-Block BAA Codes: Fast, Near the Gilbert\u2013Varshamov Bound, and Field-Agnostic",
+   "authors": "Stanislav Peceny, Peter Rindal",
+   "abstract": "Block-Accumulate-Accumulate (BAA) codes provide fast encoding for pseudorandom correlation generators and code-based zero-knowledge. We replace their independently sampled local codes with repeated copies of one fixed short code. This chosen-block construction retains the two permutation-prefix-sum rounds while allowing the constituent short code to be selected for distance and efficient implementation. Over $\\mathbb{F}_2$, we derive distance guarantees at specified code lengths from the constituent's weight distribution. For suitable constituents, numerical estimates of the asymptotic distance reach $99.99\\%$ of the Gilbert-Varshamov (GV) distance at rate $1/2$. Our Golay-based binary implementation encodes about a million message symbols in $23$ ms on one CPU thread and under $6$ ms on $24$ threads. Over larger fields, we add random nonzero coordinate scalings and account for cancellations. For every field of size $q\\ge2^{127}$, including $128$-bit prime fields, Reed-Solomon constituents certify relative distance $0.30$ at rate $1/2$ and $0.60$ at rate $1/4$. At message dimension $k=2^{20}$, the probability that a sampled BAA code misses its distance target is below $2^{-137}$ at each rate, assuming independent uniform sampling of the two BAA permutations and nonzero scalings. The rate-$1/4$ asymptotic distance estimate reaches $81\\%$ of large-field GV. To investigate the gap between this estimate and GV, we identify permutation patterns that force low-weight codewords regardless of the nonzero coordinate scalings.",
+   "url": "https://eprint.iacr.org/2026/1903",
+   "pdf": "https://eprint.iacr.org/2026/1903.pdf",
+   "source": "ePrint",
+   "date": "2026-09-06T18:22:29+00:00"
   },
   {
    "id": "eprint:2026/1868",

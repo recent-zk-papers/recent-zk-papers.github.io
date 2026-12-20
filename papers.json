@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:18:16.020515+00:00",
+ "updated": "2026-12-20T21:34:02.644460+00:00",
  "papers": [
   {
    "id": "arxiv:2612.28856",
@@ -10,6 +10,26 @@
    "pdf": "http://arxiv.org/pdf/2612.28856v1",
    "source": "arXiv",
    "date": "2026-12-17T14:57:20Z"
+  },
+  {
+   "id": "eprint:2026/3402",
+   "title": "Non-Amortizable Arguments",
+   "authors": "Dan Boneh, Joseph Bonneau, Jessica Chen, Zachary DeStefano, William Wang, Lucas Xia",
+   "abstract": "Prover markets might assign the same task to multiple provers to reward speed, maintain redundant proving capacity, or hedge against provers going offline. However, assigning redundant work risks colluding provers producing one proof and submitting it multiple times. To address this, we introduce tagged non-interactive arguments and formalize non-amortizability, the property that no prover can produce proofs with $k$ distinct tags while performing significantly less work than $k$ independent provers, where work is measured in the number of oracle queries. We then construct a compiler that transforms any non-interactive argument system in the random oracle model into a tagged non-amortizable argument system, preserving completeness and soundness with negligible performance overhead. We implement a tagged version of a zk-EVM block prover and find that hashing (the practical instantiation of our random oracle) accounts for $19\\%$-$40\\%$ of proving cost, which is provably non-amortizable in our construction. Finally, we give evidence that comparable guarantees are challenging to ensure for group- and sum-check-based arguments. We define conditional amortization, which is amortization relative to a reference (generally state-of-the-art) prover. We show that a simply tagged variant of Groth16 can be conditionally amortized using dynamic SNARK techniques, enabling proofs to be constructed for new tags for about $1\\%$ of honest per-proof cost. Moreover, we also show that a simply tagged variant of sum-check can be significantly conditionally amortized, contrary to common belief; provers can share a large constant fraction ($>70\\%$) of their work across tags. Finally, we prove that two single-scalar multiplications over independent random bases can be computed with fewer group operations than computing them separately, an unconditional obstacle to proving full non-amortizability for MSM-dominated provers in the generic group model.",
+   "url": "https://eprint.iacr.org/2026/3402",
+   "pdf": "https://eprint.iacr.org/2026/3402.pdf",
+   "source": "ePrint",
+   "date": "2026-12-15T23:12:10+00:00"
+  },
+  {
+   "id": "eprint:2026/3397",
+   "title": "Improving Confidential Transfers for Multi-Purpose Tokens on the XRP Ledger: Unified and Compact Proofs and Key Rotation",
+   "authors": "Murat Cenk, Aanchal Malhotra, Tess Dore, Joseph Ayo Akinyele",
+   "abstract": "Confidential Multi-Purpose Tokens (Confidential MPTs) extend the XRP Ledger's XLS-33 Multi-Purpose Token standard with EC-ElGamal-encrypted balances and zero-knowledge proofs that preserve public supply verifiability. This paper presents three improvements to the original design (Cenk, Malhotra, Akinyele, IEEE Access, 2026). First, we replace its modular proof constructions that separate sigma proofs for ciphertext equality, amount linkage, and balance sufficiency with unified, compact AND-composed sigma protocols. Reusing ciphertext encryption randomness as the Pedersen commitment blinding factor eliminates a redundant linkage proof entirely, and a compact Fiat-Shamir serialization transmits only challenge and response scalars. These reduce ConfidentialMPTSend's proof material from 619 to 192 bytes, a 69% reduction, and its total cryptographic payload from 1703 to 1276 bytes, a 25% reduction, with smaller compact proofs for ConfidentialMPTConvert (64 bytes), ConfidentialMPTConvertBack (128 bytes) and ConfidentialMPTClawback (64 bytes). Second, we introduce ciphertext re-randomization in the Send state transition to prevent an inbox-locking denial-of-service in which chosen ciphertext randomness could drive a receiver's inbox to the unserializable group identity. This approach reuses the Fiat-Shamir challenge already computed for the Send proof, at no additional transaction size. Third, we present the ElGamal key rotation protocol for issuer, holder, and auditor roles, together with compact zero-knowledge proofs for it, addressing a gap the original design left open: a compromised or lost ElGamal key had no remediation path, unlike XRPL signing keys. The construction spans three new transaction types and nine proof variants of 64 to 224 bytes. All proofs are compact sigma protocols made non-interactive in the random oracle model; soundness of the protocol rests on the discrete logarithm assumption, and confidentiality of encrypted balances on the decisional Diffie-Hellman assumption.",
+   "url": "https://eprint.iacr.org/2026/3397",
+   "pdf": "https://eprint.iacr.org/2026/3397.pdf",
+   "source": "ePrint",
+   "date": "2026-12-15T18:58:42+00:00"
   },
   {
    "id": "arxiv:2612.24596",

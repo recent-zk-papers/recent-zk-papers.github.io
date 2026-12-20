@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T04:55:34.868543+00:00",
+ "updated": "2026-12-20T12:09:06.307084+00:00",
  "papers": [
   {
    "id": "arxiv:2612.28856",
@@ -20,6 +20,46 @@
    "pdf": "http://arxiv.org/pdf/2612.24596v1",
    "source": "arXiv",
    "date": "2026-12-15T14:47:16Z"
+  },
+  {
+   "id": "eprint:2026/3381",
+   "title": "zkAFig: Zero-Knowledge Content Compliance for End-to-End Encrypted Images",
+   "authors": "Zhi Lu",
+   "abstract": "A recipient may want to block an entire category of images, including photographs that have never appeared on a blocklist. Matching an attachment against known images cannot express this preference. In end-to-end encrypted messaging, how can a relay enforce such a rule before forwarding a photograph it cannot see? We present zkAFig, a transparent zero-knowledge proof system for category policies on encrypted images. To our knowledge, zkAFig is the first implementation that lets a relay verify such a policy before delivery on the exact image an honest recipient decrypts from an AES-GCM attachment. The sender proves that a public classifier assigns no prohibited top label to any prescribed window of a single image, without a reference photograph. A key challenge is that the same AES-GCM ciphertext can authenticate under different keys. Masked parity checks link proofs across two fields. Together these proofs bind the classifier input to the ciphertext and the encryption key to the recipient's key envelope. A shared commitment lets the sender prove all nonlinear cipher operations before the image exists. Interval lookups preserve the classifier's exact integer decision. We prove delivery compliance and confidentiality for equal-length compliant images under a fixed policy, even given the recipient's acceptance bit. For a 64 KB image, interval lookups speed up single-threaded online proving by a factor of 2.45 over direct rounding proofs. On a 128-thread server, online proving takes 2.59 s for the whole image and 7.41 s for nine overlapping windows on a 256 KB image.",
+   "url": "https://eprint.iacr.org/2026/3381",
+   "pdf": "https://eprint.iacr.org/2026/3381.pdf",
+   "source": "ePrint",
+   "date": "2026-12-15T06:06:27+00:00"
+  },
+  {
+   "id": "eprint:2026/3374",
+   "title": "Short Threshold Structure-Preserving Signatures for General Messages and Their Application to Issuer-Hiding Authentication",
+   "authors": "Renas Bacho, Pierpaolo Della Monica, Xicheng Wan",
+   "abstract": "Structure-preserving signatures (SPS) enable efficient zero-knowledge proofs of signature possession and are widely used in anonymous credentials. Threshold SPS distribute signing authority while retaining this property. However, existing constructions trade off signature size against the generality of the message space. The first threshold SPS scheme, by Crites et al. (Asiacrypt 2023), produces signatures of two group elements but supports only indexed Diffie\u2013Hellman messages, limiting its use as a drop-in replacement for SPS. Mitrokotsa et al. (PKC 2024) support general messages at the cost of larger signatures, each consisting of seven group elements. We present two threshold SPS schemes for arbitrary vectors of elements from one source group of a Type-3 pairing. The first scheme is fully non-interactive, produces four-element signatures, and achieves TS-UF-1, the strongest applicable notion for non-interactive signing. The second scheme is partially non-interactive, achieves the stronger TS-UF-3 notion, and produces three-element signatures. Both schemes use collision-resistant hashing without random oracles, and we prove their security in the algebraic group model against static corruptions. We implement and benchmark issuer-hiding authentication: a quorum accredits issuers using our three-element scheme, and users can prove that an accredited issuer signed a document without revealing which one. In our BLS12-381 implementation, each proof is 1,296 bytes.",
+   "url": "https://eprint.iacr.org/2026/3374",
+   "pdf": "https://eprint.iacr.org/2026/3374.pdf",
+   "source": "ePrint",
+   "date": "2026-12-14T23:07:46+00:00"
+  },
+  {
+   "id": "eprint:2026/3373",
+   "title": "VERITAS: Verifiable Efficient Ring-native Inference Transformation in Algebraic Subspaces",
+   "authors": "Samira Carolina Oliva Madrigal, \u00c7etin Kaya Ko\u00e7",
+   "abstract": "Proving range constraints and subfield membership within verifiable computation and zero-knowledge proof systems typically imposes significant prover overhead, relying either on costly bit-decomposition constraints (O(k) degree-2 gates per witness) or memory-intensive lookup tables (LUTs) that carry substantial logarithmic commitments. Recent characteristic-2 proof systems, such as Phecda, mitigate this by evaluating recursive coset-vanishing polynomials, yet still incur non-trivial verification bandwidth and recursive proof composition overhead as field dimensions scale. In this work, we demonstrate that within canonical tower-field bases and binary wire representations, subspace and range membership predicates can be enforced directly via linear projection and masked null-law identities, eliminating both lookup tables and non-linear polynomial evaluation trees. We formalize this mechanism and establish LUT-free subspace and range constraints for characteristic-2 proof systems, presenting concrete applications to verifiable AES and ring arithmetic. First, we apply our formulation to verifiable symmetric primitives. By coupling our subfield membership verification with linearized affine gate merging, we compress the circuit representation of AES-128, reducing the state round constraints from 464 down to 160 (a 65.52% reduction) and halving key schedule constraints from 80 to 40, without introducing auxiliary GKR sub-protocols. Second, we generalize this construction beyond binary extension fields to cyclotomic quotient rings Rq = Zq[X]/(XN +1) prevalent in homomorphic encryption. We construct a succinct Polynomial Interactive Oracle Proof (PIOP) for verifiable CKKS-RNS that validates norm-bounded ciphertext coefficients and RNS residue membership via multilinear Sum-Check batched over the Boolean hypercube. Our resulting proof system yields concrete asymptotic and prover-cost improvements over prior binary-field and verifiable FHE arguments.",
+   "url": "https://eprint.iacr.org/2026/3373",
+   "pdf": "https://eprint.iacr.org/2026/3373.pdf",
+   "source": "ePrint",
+   "date": "2026-12-14T22:41:44+00:00"
+  },
+  {
+   "id": "eprint:2026/3371",
+   "title": "Efficient Seed-Knowledge Circuits for Ed25519: Exception-Free Affine Windows",
+   "authors": "Yugo Fujii",
+   "abstract": "Proving knowledge of an Ed25519 signing seed requires linking a hash-derived scalar to its public key. This fixed-base multiplication can be costly in a circuit over a different field. Our reflected-window theorem exploits RFC 8032 clamping. Starting from a prescribed point, we process contiguous windows from least to most significant, recoding each as a signed odd digit. Reflecting a digit negates its contribution, so a single invariant rules out both doubling and cancellation. Every affine chord has a nonzero denominator, and the accumulator stays in the prime-order subgroup without a torsion offset. We formalize the scalar lemmas in Lean. Each chord uses three non-native field products (two multiplications and one square), 62.5% fewer than the eight per addition in our complete affine Edwards control. For RFC 8032 key derivation, we compared the two circuits using the same trace-packing techniques and 144-query Plonky3 FRI parameters. Across 15 paired trials on one Apple M1 worker, the chord circuit achieved median paired reductions of 18.74% in proof size, 17.20% in proving time and 13.66% in native verification time. In a separate comparison at equal unpacked trace width, removing the torsion offset yielded similar proof sizes and no consistent speedup. The packed chord circuit had a median proof size of 1.92 MB, proving time of 530.2 ms (excluding setup and witness generation) and verification time of 17.6 ms for a decoded proof with a prepared key. Both packed circuits had a classical unique-decoding estimate of 131.38 bits for the FRI query term. We also evaluate a committed-root relation on Binius64, Plonky3 FRI and WHIR. End-to-end proofs of post-quantum knowledge soundness and zero knowledge for these configurations are outside the scope of our circuit evaluation.",
+   "url": "https://eprint.iacr.org/2026/3371",
+   "pdf": "https://eprint.iacr.org/2026/3371.pdf",
+   "source": "ePrint",
+   "date": "2026-12-14T20:59:46+00:00"
   },
   {
    "id": "arxiv:2612.22355",
@@ -2170,6 +2210,16 @@
    "pdf": "https://eprint.iacr.org/2026/1903.pdf",
    "source": "ePrint",
    "date": "2026-09-06T18:22:29+00:00"
+  },
+  {
+   "id": "eprint:2026/1888",
+   "title": "BMuSig2: Schnorr-Compatible Blind Multi-Signatures",
+   "authors": "Kanchan Bisht, Keerthi Aiswarya Varshini, Shivam Sethi, Maria Francis, R. Kabaleeshwaran",
+   "abstract": "Blind signatures and multi\u2011signatures are well\u2011known primitives, but blind multi\u2011signatures (BMS), which combine both these primitives, were only recently formalized by Karantaidou et al (CCS'24). A BMS scheme allows a user to obtain a compact signature on a common hidden message from a group of signers such that even if the signers collude, they cannot learn the message or link the final signature to any particular interaction. In this paper, we introduce BMuSig2, a 2-round concurrently secure blind multi-signature scheme whose signatures and verification match standard Schnorr signatures. This design enables systems using Schnorr signatures to adopt BMuSig2 as a drop-in replacement, requiring changes only to the issuance phase, while leaving verification unchanged. BMuSig2 builds on MuSig2 multi-signatures (CRYPTO\u201921) and integrates techniques from a recent blind signature scheme (CRYPTO\u201924) that leverages non-interactive zero-knowledge (NIZK) arguments and public-key encryption (PKE) to achieve concurrent security. We formally prove the security of BMuSig2 by relying on the unforgeability of MuSig2 and the security of the underlying NIZK and PKE components. We also provide a proof-of-concept implementation to demonstrate its practical efficiency.",
+   "url": "https://eprint.iacr.org/2026/1888",
+   "pdf": "https://eprint.iacr.org/2026/1888.pdf",
+   "source": "ePrint",
+   "date": "2026-09-04T10:16:25+00:00"
   },
   {
    "id": "eprint:2026/1868",

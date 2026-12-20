@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T12:09:06.307084+00:00",
+ "updated": "2026-12-20T17:18:16.020515+00:00",
  "papers": [
   {
    "id": "arxiv:2612.28856",
@@ -20,6 +20,36 @@
    "pdf": "http://arxiv.org/pdf/2612.24596v1",
    "source": "arXiv",
    "date": "2026-12-15T14:47:16Z"
+  },
+  {
+   "id": "eprint:2026/3392",
+   "title": "Auditorus: Verifiable Functional Bootstrapping in Less Than a Second",
+   "authors": "Benjamin Ben\u010dina, Antonio Guimar\u00e3es, Russell W. F. Lai, Micha\u0142 Osadnik",
+   "abstract": "Fully homomorphic encryption (FHE) lets a server compute on encrypted data. To verify the result, the client can ask for a succinct non-interactive argument of knowledge (SNARK). For lattice-based FHE, correct evaluation can be expressed by polynomial equations and norm bounds on the computation trace. Prior approaches used SNARKs that required costly range proofs to enforce those bounds. We present Auditorus, a verifiable FHE scheme for TFHE computations with functional bootstrapping. We relax the evaluation relation by imposing only $\\ell_2$-norm bounds on much of the trace and prove that every satisfying trace decrypts correctly under our worst-case noise conditions. We express bootstrapping as linear and quadratic equations and combine the individual norm bounds into the single bound supported by RoKoko, a lattice-based argument over cyclotomic rings. Only a small part of the trace requires exact range checks. On one thread of a laptop CPU, proving 128 dependent bootstrappings takes 32.6 seconds, about 0.25 seconds per bootstrapping. The 137 KiB proof verifies in 34 milliseconds. A confidential token transfer between encrypted 64-bit balances uses 126 bootstrappings, padded to 128. Proving the transfer takes 32.4 seconds and verification takes 55 milliseconds.",
+   "url": "https://eprint.iacr.org/2026/3392",
+   "pdf": "https://eprint.iacr.org/2026/3392.pdf",
+   "source": "ePrint",
+   "date": "2026-12-15T11:52:54+00:00"
+  },
+  {
+   "id": "eprint:2026/3390",
+   "title": "Efficient Elliptic-Curve Cryptography in R1CS over Almost Arbitrary Curves",
+   "authors": "Nicolas Huber, Ralf K\u00fcsters, Pascal Reisert, Felix R\u00f6hr",
+   "abstract": "General-purpose zero-knowledge proofs (GPZKPs), such as zkSNARKs, are increasingly deployed in privacy-preserving applications, including electronic voting, cryptocurrencies, and privacy-preserving machine learning. Their generality stems from expressive constraint systems, such as rank-1 constraint systems (R1CS), that can encode arbitrary computations. However, expressing complex cryptographic operations in R1CS remains costly, often forcing implementations to rely on specialized, constraint-friendly instantiations of cryptographic primitives. This challenge is especially significant in elliptic-curve cryptography, including ElGamal encryption and Pedersen commitments, where group exponentiations dominate the overall constraint count. Consequently, existing R1CS representations of curve-based primitives typically rely on specialized curve forms, such as Montgomery or twisted Edwards curves, to obtain efficient representations. In this work, we present a new R1CS-friendly exponentiation technique for elliptic curves in short Weierstrass form, covering all elliptic curves over prime fields used in practice. Using only short Weierstrass arithmetic, we reduce the number of constraints required to compute the exponentiation $g^r$ of a fixed generator $g$ to asymptotically $3\\log(r)$, improving on the previous state of the art of approximately $6\\log(r)$, which only holds for twisted Edwards curves. Our result indicates that specialized curve forms are not required to achieve state-of-the-art R1CS efficiency in elliptic-curve cryptography: we achieve lower constraint counts using only short Weierstrass arithmetic than the best-known constructions based on twisted Edwards curves. Building on this result, we construct R1CS representations of exponential ElGamal encryption and Pedersen vector commitments. As an example application, we show that these improvements yield substantially smaller R1CS representations for modern electronic voting protocols based on these primitives compared to previous work. We implement our constructions in circom as part of a modular proving framework supporting multiple R1CS-based proof systems. Our evaluation across several commonly used SNARK fields demonstrates consistent reductions in constraint counts. It enables privacy-preserving winner computation for instant-runoff voting elections with candidate numbers that were previously impractical to support.",
+   "url": "https://eprint.iacr.org/2026/3390",
+   "pdf": "https://eprint.iacr.org/2026/3390.pdf",
+   "source": "ePrint",
+   "date": "2026-12-15T11:05:42+00:00"
+  },
+  {
+   "id": "eprint:2026/3387",
+   "title": "Rich Preprocessing for MPC-in-the-Head: Practical Mixed-Domain Proofs with Applications to Post-Quantum Bitcoin Custody",
+   "authors": "Yehuda Lindell, Gil Segev",
+   "abstract": "MPC-in-the-head (MPCitH), introduced by Ishai, Kushilevitz, Ostrovsky and Sahai (STOC '07), is a central paradigm for efficient zero-knowledge proofs. Katz, Kolesnikov, and Wang (CCS '18) extended the paradigm to support preprocessing for Boolean circuits, significantly improving its concrete efficiency in the Boolean domain. In this work we extend MPCitH with preprocessing beyond the Boolean domain, introducing rich preprocessing for mixed-domain computations that may simultaneously operate over fields, elliptic curves, and Boolean circuits. Preserving the paradigm's post-quantum posture, we present a variety of concretely efficient protocols for field arithmetic, conversions between arithmetic and Boolean representations, and elliptic-curve operations. Together, our protocols support expressive statements combining algebraic and Boolean computations without embedding elliptic-curve arithmetic into large Boolean circuits or non-native fields. We apply our techniques to mitigating quantum risk in the auditing and key backup of dormant Bitcoin addresses whose public keys have not been revealed. Conventional mechanisms for proving ownership or verifying key backups reveal the public key, thereby making the corresponding funds vulnerable to a quantum attacker. We construct a practical non-interactive proof of knowledge of a private key corresponding to a Bitcoin address without revealing the corresponding public key. We additionally construct publicly verifiable encryption of the corresponding private key, enabling the correctness of a backup to be verified without revealing the public key. To further demonstrate the expressiveness of our techniques, we construct a practical non-interactive proof of knowledge of an ECDSA signature relative to Bitcoin addresses without revealing the corresponding public key. Our implementation demonstrates practical off-chain performance with configurable tradeoffs between computation time and proof size.",
+   "url": "https://eprint.iacr.org/2026/3387",
+   "pdf": "https://eprint.iacr.org/2026/3387.pdf",
+   "source": "ePrint",
+   "date": "2026-12-15T10:42:06+00:00"
   },
   {
    "id": "eprint:2026/3381",

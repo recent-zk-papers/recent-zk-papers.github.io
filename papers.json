@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:10:29.969344+00:00",
+ "updated": "2026-12-22T00:31:11.240942+00:00",
  "papers": [
   {
    "id": "arxiv:2612.29654",
@@ -30,6 +30,56 @@
    "pdf": "http://arxiv.org/pdf/2612.28856v1",
    "source": "arXiv",
    "date": "2026-12-17T14:57:20Z"
+  },
+  {
+   "id": "eprint:2026/3434",
+   "title": "Non-Interactive Zero-Knowledge Proofs for Machine Learning Attestation and Accountability",
+   "authors": "Olta Bytyci, Nora Khayata, Thomas Schneider",
+   "abstract": "Machine learning (ML) systems are deployed across critical domains, such as healthcare, finance, and criminal justice. Regulatory entities across Europe and the United States therefore require or propose that training data is representative, that models are audited for accuracy, and that biases are mitigated. However, it is not always possible to make training data public due to privacy concerns or intellectual property rights. ML attestation schemes address this by proving properties of the training data and the trained model without revealing them. Previous ML attestation schemes outsource to multiple non-colluding servers using Secure Multi-Party Computation (MPC) (ESORICS\u201924) and do not check the trained model\u2019s performance, or require trusted hardware (CODASPY\u201925). Moreover, a model owner who knows the audit data in advance can forge training data that passes the audit. In this work, we present zkPAL, an ML attestation scheme based on Non-Interactive Zero-Knowledge Proofs (NIZKs). A single, publicly verifiable proof shows that the committed training data satisfies the regulator\u2019s statistical requirements, that the model was trained on exactly this data with the prescribed bias remediation, and that the final decisions meet performance and fairness thresholds on fresh test data, which the model owner receives only after committing to the model. Verifiers learn only whether all thresholds of the policy are met. We formally define security against malicious model owners and malicious verifiers, including the regulator, and prove zkPAL secure under explicitly stated assumptions. zkPAL supports both neural networks and tree-based models. Compared to the previous MPC-based solution, zkPAL reduces communication by 48\u20131,119\u00d7 at a 60\u2013129\u00d7 higher single-threaded prover time per training iteration, and its proof can be reused for an arbitrary number of verifiers.",
+   "url": "https://eprint.iacr.org/2026/3434",
+   "pdf": "https://eprint.iacr.org/2026/3434.pdf",
+   "source": "ePrint",
+   "date": "2026-12-17T10:02:27+00:00"
+  },
+  {
+   "id": "eprint:2026/3433",
+   "title": "Succinct Lattice-Based Polynomial Commitments with Straight-Line Extractability",
+   "authors": "Varun Maram, Ngoc Khanh Nguyen, George O\u2019Rourke",
+   "abstract": "We present the first lattice-based hiding polynomial commit- ment scheme which is both succinct and straight-line extractable. Prior constructions in the literature are either succinct (i.e. polylogarithmic in the degree) or straight-line, but not both. To overcome the hurdles in achieving both properties simultaneously in the lattice setting, we first extend the generalized Fischlin transform (Rotem and Tessaro, CRYPTO 2025) to multi-round protocols which satisfy our newly introduced no- tion of random-challenge special soundness (RSS), which we expect to be of independent interest. Then, as our main application, we show that a variant of the lattice-based polynomial commitment scheme of Cini, Malavolta, Nguyen, and Wee (CRYPTO 2024) satisfies the RSS prop- erty. Along the way, we present the first (honest-verifier) zero-knowledge polynomial evaluation protocol for their construction.",
+   "url": "https://eprint.iacr.org/2026/3433",
+   "pdf": "https://eprint.iacr.org/2026/3433.pdf",
+   "source": "ePrint",
+   "date": "2026-12-17T09:09:18+00:00"
+  },
+  {
+   "id": "eprint:2026/3431",
+   "title": "Importable Anonymity: Broadcast Group-Uniform Credentials for Post-Quantum EUDIW",
+   "authors": "Pauli Pauna",
+   "abstract": "The regulation establishing the European Digital Identity Framework states that the technical framework of the European Digital Identity Wallet (EUDIW) shall not allow providers of attestations, or any other group, to obtain data that enables tracking or linking of user behavior. However, the current Architecture and Reference Framework (ARF) of the EUDIW provides unlinkability against colluding attestation providers and relying parties only when they do not keep the records of user transactions. Relying on these parties to restrain themselves is quite naive from privacy evaluation point of view, and even if they are audited regularly as stated in ARF, it remains unclear how this record keeping could be audited. Zero-knowledge proof based anonymous credentials have been recognized as a privacy-enhancing solution for given problem, but their complexity comes with varied limitations in device bind- ing, costly or hardware-unsupported post-quantum migration, and presentation efficiency. This paper proposes a construction enabling unlinkable presentations for the EUDIW by delivering, through attested key import, one key per attribute into the secure hardware of every eligible wallet, so that every holder of an attribute presents same credential under the same secret key, whose use remains confined to the attested hardware of each wal- let. The most impactful property of our construction compared to other context fitting anonymous credentials is its deliberate simplicity: unlinkability stems from group uniformity rather than cryptographic hiding, and integrity rests on the same hardware confinement as the reference implementation. We demonstrate the construction end-to-end on commodity Android hardware, and show that its integrity and non-transferability rest on the same hardware confinement as the reference implementation, which we then stress by analyzing the construction\u2019s resilience under hardware failure relative to it. The construction is purpose-built for the EUDIW but could be generalized to a device-bound group credential scheme; we target the EUDIW because it provides a concrete evaluation framework, and because its privacy issues are yet to be solved \u2014 something worth resolving before they get cemented.",
+   "url": "https://eprint.iacr.org/2026/3431",
+   "pdf": "https://eprint.iacr.org/2026/3431.pdf",
+   "source": "ePrint",
+   "date": "2026-12-17T08:47:01+00:00"
+  },
+  {
+   "id": "eprint:2026/3427",
+   "title": "Tight Time-Space Trade-Offs for Product-Sumcheck",
+   "authors": "Yuncong Zhang, Tianyi Ma, Shi-Feng Sun",
+   "abstract": "The sumcheck protocol is a core building block of modern succinct arguments and zero-knowledge virtual machines, where prover memory has become a primary bottleneck for large witness tables of size $N = 2^n$. For the unmodified Product-Sumcheck protocol on $d$ arbitrary multilinear tables over an arbitrary field, the best known read-only streaming provers run in $O_d(N(n/s + \\log n))$ field operations using $O_d(2^s)$ writable space, which specializes to $O_d(N \\log\\log N)$ operations in polynomial space $O_d(N^{1/k})$ for fixed real $k > 1$. Earlier work proved a matching conditional lower bound for two factors under conjectures on batch polynomial multiplication, leaving open whether this logarithmic overhead in $n$ is inherent for degree two and whether higher degrees share the same complexity. We prove asymptotically tight arithmetic bounds for unmodified Product-Sumcheck over every field, including characteristic two, across all space exponents from $\\lceil \\log n \\rceil$ up to $(1-\\eta)n$ for any fixed $0 < \\eta < 1$. In the model of non-adaptive circuits with fixed wiring, fixed table read addresses, and formal polynomial honesty, the optimal number of field operations for two factors is $\\Theta_\\eta(N(n/s + \\log\\log n))$, which specializes in polynomial space $O(N^{1/k})$ to $\\Theta_k(N\\log\\log\\log N)$ without assuming a square matrix multiplication exponent of two. For every fixed degree three or higher, the optimal cost in the same model is $\\Theta_{\\eta,d}(N(n/s + \\log n))$, specializing in space $O_d(N^{1/k})$ to $\\Theta_{k,d}(N\\log\\log N)$. In fixed polynomial space, these bounds separate degree two from higher degrees and show that cross-product streaming is asymptotically optimal for three or more factors. For the two-factor upper bound, we construct an explicit finite-scale rectangular matrix multiplication algorithm over arbitrary fields and embed it into a sequential read-only streaming prover. Because the construction carries very large worst-case constant factors and we make no concrete runtime claims, it settles asymptotic arithmetic complexity rather than improving prover speed at current sizes. For the lower bounds, we prove unconditional finite-rank inequalities via Strassen's asymptotic spectrum and arbitrary-field rectangular matrix multiplication exponents, combined with XOR-shift masking, bilinear state truncation for two factors, and an eleven-variable scalar trilinear restriction with kernel elimination for higher degrees. All four main bounds are formalized in Lean~4.",
+   "url": "https://eprint.iacr.org/2026/3427",
+   "pdf": "https://eprint.iacr.org/2026/3427.pdf",
+   "source": "ePrint",
+   "date": "2026-12-17T06:50:48+00:00"
+  },
+  {
+   "id": "eprint:2026/3424",
+   "title": "FlexRP: Fast Transparent Range Proofs for Arbitrary Ranges",
+   "authors": "Ning Chen, Shihui Fu, Zongqian Zhou",
+   "abstract": "Zero-knowledge range proofs allow a prover to show that a committed value lies in a public range without revealing it. They are widely used in confidential transactions, proofs of solvency, and anonymous credentials. In practical applications such as blockchains, the costs of proof generation and verification directly affect system performance. Moreover, practical applications often require arbitrary public ranges instead of only standard ranges $[0,2^N)$. If a protocol does not support proving arbitrary ranges within a single execution, additional processing or proofs may be required. We propose FlexRP, a family of fast range proofs with a transparent setup. FlexRP-I is designed for efficient verification, while FlexRP-II provides a prover-verifier tradeoff with faster proving than FlexRP-I. Both protocols use the arbitrary-range encoding of Bulletproofs++ (EUROCRYPT'24) to support arbitrary ranges in a single proof. We implement FlexRP over the secp256k1 curve and evaluate it on standard and arbitrary ranges from 8 to 128 bits. Compared with Bulletproofs++, FlexRP-I achieves $2.1\\sim4.7\\times$ faster verification, while FlexRP-II achieves $4.0\\sim5.7\\times$ faster proving. Compared with VeRange Type-1 and Type-2 (AsiaCCS'25), FlexRP-I has a lower verification time than Type-1, and FlexRP-II has a lower proving time than Type-2 in most tested cases.",
+   "url": "https://eprint.iacr.org/2026/3424",
+   "pdf": "https://eprint.iacr.org/2026/3424.pdf",
+   "source": "ePrint",
+   "date": "2026-12-17T02:08:42+00:00"
   },
   {
    "id": "eprint:2026/3402",

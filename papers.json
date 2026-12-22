@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-22T13:56:55.145028+00:00",
+ "updated": "2026-12-22T23:02:43.844664+00:00",
  "papers": [
+  {
+   "id": "eprint:2026/3547",
+   "title": "EPOQUE: Efficient Witness Encryption for NP from Generalized Affine Determinant Programs Towards a Post-Quantum Era",
+   "authors": "Lev Soukhanov, Yaroslav Rebenko, Muhammad El Gebali, Mikhail Komarov, Handan Kilinc-Alper, Michel Abdalla, Patrick Towa, Markus Schofnegger, Nicholas Brandt",
+   "abstract": "Witness encryption enables encryption of a message with respect to an NP statement, such that decryption is possible given a valid witness for that statement. In this work, we revisit witness encryption based on affine determinant programs (ADPs) following recent attacks against the original ADP and arithmetic ADP (AADP) constructions. These attacks exploit tensor flattenings, which transform tensors into matrices whose ranks may reveal structural properties of the underlying ciphertext. To address these attacks, we introduce a generalized ADP framework and propose three complementary countermeasures, namely a Koszul component that increases the rank of such flattenings, a homogeneous quadratic arithmetic program (HQAP) transform that eliminates circuit sparsity and reduces ciphertext size, and a compression space component that hides exploitable algebraic structures. We then combine these components into a new witness encryption candidate and analyze its security against a broad range of attacks, including tensor flattening and MinRank-based attacks. To isolate the effect of the new ADP construction, we use the BN254-based SNARK verifier from the original AADP paper as a common benchmark. For this verifier, the estimated ciphertext size decreases from several hundred terabytes to approximately 0.80 TB. We also include an estimate for BLS12-381, showing that it yields comparable ciphertext numbers. Moreover, in contrast to approaches based on discrete logarithms, ADPs are plausibly post-quantum secure. We therefore outline a post-quantum instantiation with a hash-based SNARK, whose proofs can be kept small since in our setting a decryptor can afford a long proving time.",
+   "url": "https://eprint.iacr.org/2026/3547",
+   "pdf": "https://eprint.iacr.org/2026/3547.pdf",
+   "source": "ePrint",
+   "date": "2026-12-22T17:26:32+00:00"
+  },
+  {
+   "id": "eprint:2026/3544",
+   "title": "Reed-Solomon List Size Bounds Beyond the Johnson Radius and Shorter Proofs for Multilinear Polynomial Commitments",
+   "authors": "Yuhao Jia, Chaoping Xing, Chen Yuan, Jielong Zhang, Ruiqi Zhu",
+   "abstract": "We give explicit bounds on the list size of Reed-Solomon (RS) codes and interleaved RS codes beyond the Johnson radius at finite code lengths. Our bounds hold for arbitrary sets of distinct evaluation points over fields of sufficiently large characteristic. At code length $n = 2^{24}$, we improve the list decoding radius by 1.17 to 7.23 percentage points over our instantiations of the bounds of Dao, Kominers and Thaler (ePrint 2026). We also give a uniform bound across code lengths that strictly improves upon both first-order DKT bounds over an interval of code rates. Using these bounds, we construct Sift, a transparent multilinear polynomial commitment scheme that requires neither mutual correlated agreement nor a list-decoding algorithm and achieves round-by-round knowledge soundness with straight-line extraction. By adopting the rate-reduction technique of WHIR (EUROCRYPT 2025), Sift achieves $O(N \\log N)$ commit and open times, $O(\\lambda \\log N \\log\\log N)$ proof size and verification time for security parameter $\\lambda$ and an $m$-variable multilinear polynomial with $N = 2^m$ coefficients. For 100-bit security and initial rate 1/2 over the Goldilocks field $\\mathbb{F}_{2^{64}-2^{32}+1}$ at $m = 24$, Sift commits and opens in 78.10 s, verifies in 2.60 ms on 32 threads, and produces a 135.90 KiB proof.",
+   "url": "https://eprint.iacr.org/2026/3544",
+   "pdf": "https://eprint.iacr.org/2026/3544.pdf",
+   "source": "ePrint",
+   "date": "2026-12-22T15:58:48+00:00"
+  },
+  {
+   "id": "eprint:2026/3543",
+   "title": "Dovetail: Efficient Aggregation of ML-DSA Signatures",
+   "authors": "Alberto Centelles, Quang Dao, Justin Thaler",
+   "abstract": "Post-quantum signatures are large: under ML-DSA, NIST's primary post-quantum signature standard, a signature takes at least 2,420 bytes, compared with 64 bytes for the elliptic-curve signatures it replaces. Systems that check many signatures therefore need to compress them into one short proof that every signature in a batch is valid. For ML-DSA, this proof must cover both hashing (SHAKE256), which is cheap to prove over binary fields, and modular arithmetic, which is cheap to prove over prime fields. We present Dovetail, a lattice-based SNARK for aggregating ML-DSA signatures at all three security levels of the standard. On an Apple M5 Max laptop, our implementation aggregates about 27,000 ML-DSA-44 signatures per second. It compresses a batch of 32,768 signatures into a proof of about 114 KB, about 700 times smaller than the signatures themselves and 14 times smaller than the aggregate from recent work on ML-DSA aggregation by Zhang and Zhang (ePrint 2026). The proof grows by only about 1 KB each time the batch size doubles. For large enough batch sizes, checking the proof takes less work than verifying the signatures directly, and producing it takes only 22\u201333 times as much. Dovetail proves the SHAKE256 hashing in ML-DSA verification over a binary field and the modular arithmetic over prime fields, yet commits to every witness value only once, as bits, with a single lattice commitment scheme. A single joint opening then suffices for both the hashing and the arithmetic, which keeps the proof small. We prove Dovetail knowledge sound in the classical random-oracle model under Module-SIS.",
+   "url": "https://eprint.iacr.org/2026/3543",
+   "pdf": "https://eprint.iacr.org/2026/3543.pdf",
+   "source": "ePrint",
+   "date": "2026-12-22T15:33:41+00:00"
+  },
+  {
+   "id": "eprint:2026/3534",
+   "title": "Whiteout: Low-Overhead Statistical Zero Knowledge for Lattice-Based Succinct Arguments",
+   "authors": "Quang Dao, Markos Georghiades, Amirhossein Khajehpour, Alberto Centelles, Omid Bodaghi, Giuseppe Vitto, Mohammadtaghi Badakhshan, Fengrun Liu, Jiapeng Zhang, Justin Thaler",
+   "abstract": "Lattice-based polynomial commitments have made post-quantum succinct arguments small and fast to verify: the Jolt zkVM compiled with the Akita polynomial commitment (ePrint 2026) proves RISC-V executions of up to $2^{30}$ cycles with proofs of about 100 KB that verify in tens of milliseconds. But these arguments are not zero knowledge, and existing lattice-based zero-knowledge arguments have large proofs, slow verification, or hide the witness only computationally under Module-LWE. We present Whiteout, a compiler that makes any sumcheck-based argument over Akita statistically zero knowledge and keeps it sound under Module-SIS. Whiteout ports the BlindFold recipe for elliptic-curve arguments (Vega, S&P 2026) to lattices: hide the prover's messages, defer the verifier's checks on them, randomize the witness of those checks, and prove the randomized statement without zero knowledge. As in the LaZer toolkit (ePrint 2026), the prover randomizes only the short witness left after a few Akita folds, using an LNP22-style $\\Sigma$-protocol (CRYPTO 2022). The overhead thus stays nearly fixed as the statement grows. For efficiency, structured projections check the exact norm of the masked witness with no digits or range checks, and G\u00e4rtner's iterative rejection sampling (CRYPTO 2025) narrows the mask. We implement Whiteout and measure its overhead on Jolt and Aerie (ePrint 2026), which aggregates Falcon signatures. For Jolt traces of $2^{20}$ to $2^{24}$ cycles, enough to prove possession of a valid mobile driving licence, it adds 7 to 13 KiB to the proof and, on one thread, 2.2 to 25% to proving time and 7 to 10 ms to verification. For 32,768 Falcon-512 signatures in Aerie, it adds 12.4 KiB (0.9%) to the aggregate and 0.17 s to aggregation with 16 threads. Against the LaZer toolkit, the closest prior system, Whiteout's zero knowledge is over 40 times cheaper for the verifier and also adds less to proof size and proving time.",
+   "url": "https://eprint.iacr.org/2026/3534",
+   "pdf": "https://eprint.iacr.org/2026/3534.pdf",
+   "source": "ePrint",
+   "date": "2026-12-22T11:23:17+00:00"
+  },
+  {
+   "id": "eprint:2026/3533",
+   "title": "Verbatim: Zero-Knowledge Proofs of Photo Edits for Cameras Already on the Market",
+   "authors": "Jipeng Zhang, Jiaheng Zhang",
+   "abstract": "Cameras following the Coalition for Content Provenance and Authenticity (C2PA) standard sign each photo at capture by hashing its compressed JPEG bytes with SHA-256. Any later edit, even a crop, breaks this signature. Zero-knowledge edit proofs show that a published photo is a permitted edit of a signed original without revealing the original. Yet prior systems need modified cameras that sign algebraic commitments to raw pixels. We present Verbatim, which proves edits directly from photos signed by unmodified C2PA cameras. In one binary-field zero-knowledge proof, Verbatim recomputes the camera's SHA-256 hash over the hidden JPEG, verifies decompression of the bitstream into hidden frequency blocks or pixels, and checks the edit. Verbatim supports all three C2PA hash layouts and baseline JPEG options. Lossless edits cover crop, redaction, grayscale, and 90\u00b0/180\u00b0/270\u00b0 rotation. Pixel edits cover full-frame or cropped 2\u00d7/4\u00d7/8\u00d7 downscaling via scaled-IDCT or RGB box filtering, public tone curves for brightness, contrast, levels, or gamma, and requantization. Statistical zero knowledge hides original pixels, cropped regions, and withheld metadata, while 128-bit knowledge soundness holds in the random-oracle model without proximity-gap conjectures. JPEG headers, file lengths, and the signed claim with its SHA-256 digest and certificate remain public, so edits of one capture stay linkable. On 8 EPYC 9755 cores, matching a consumer 8-core CPU, Verbatim proves a 12.5-megapixel (MP) quarter crop in 1.39 s with 4.8 GiB RAM. A half-scale 2\u00d7 downscale takes 2.85 s and 11.5 GiB. Sub-megabyte proofs of 858\u2013965 KB verify in 0.31\u20130.45 s. On this crop, Verbatim runs 614\u2013870\u00d7 faster than SHA-256-accelerated zero-knowledge virtual machines and beats ZK Jolt by 641\u00d7 with 20\u00d7 less RAM. On a 30 MP crop, it runs 1,390\u00d7 faster than TilesProof-MT.",
+   "url": "https://eprint.iacr.org/2026/3533",
+   "pdf": "https://eprint.iacr.org/2026/3533.pdf",
+   "source": "ePrint",
+   "date": "2026-12-22T10:12:47+00:00"
+  },
+  {
+   "id": "eprint:2026/3532",
+   "title": "Commit Once, Prove Every Edit: Post-Quantum Image Provenance from Signed Lattice Commitments",
+   "authors": "Jipeng Zhang, Jiaheng Zhang",
+   "abstract": "Hardware signatures under the Coalition for Content Provenance and Authenticity (C2PA) standard authenticate photos at capture, but routine edits such as cropping, redaction, grayscale conversion, blurring, and resizing invalidate those signatures. Existing zero-knowledge provenance systems re-prove a camera hash in a large circuit, need gigabytes of camera RAM, or use pre-quantum elliptic curves. We present Stele, an image-edit provenance system without in-circuit hashing. At capture, the camera's trusted computing base decodes the JPEG into canonical pixels and computes a 2,560 B lattice commitment that is statistically hiding in zero-knowledge mode. The camera signs that digest with FIPS 204 ML-DSA-65. At edit time, an untrusted editor proves the edit by opening that commitment directly, with no hashing inside the proof. Stele relies only on quantum-resistant assumptions: Module-SIS, ML-DSA-65, SHAKE256, and AES. In the classical random-oracle and ideal-cipher models, we prove honest-camera edit unforgeability, weak-opening knowledge soundness, and statistical zero knowledge without Module-LWE. On a 1.104 GHz board matching the four-core Cortex-A35 of Sony's BIONZ XR camera processor under a 512 MiB RAM budget, capture takes 1.46\u20133.37 s in 95.1\u2013151.7 MiB RAM, or 1.94\u20134.11 s without AES instructions. JPEG decoding takes 0.21\u20130.51 s and commitment 1.25\u20132.86 s. On 8 AMD EPYC 9755 cores with 16 threads on one CCD, Stele proves seven headline 12\u201330 megapixel (MP) zero-knowledge edits in 0.14\u20130.72 s and 0.15\u20130.91 GiB RAM with 286\u2013297 KB proofs. Rotations, 4\u00d7/8\u00d7 downscales, crop compositions, and monotone tone curves take 0.16\u20131.15 s. At 30 MP on those 8 cores, Stele proves crop and grayscale 577\u20131,355\u00d7 faster in 227\u2013263\u00d7 less RAM than HyperVerITAS, and every headline edit 513\u20131,938\u00d7 faster than VerITAS Mode 1's hash bridge.",
+   "url": "https://eprint.iacr.org/2026/3532",
+   "pdf": "https://eprint.iacr.org/2026/3532.pdf",
+   "source": "ePrint",
+   "date": "2026-12-22T10:10:28+00:00"
+  },
+  {
+   "id": "eprint:2026/3506",
+   "title": "HyperFold: Field-Agnostic Multilinear Polynomial Commitments from High-Arity Foldable Codes",
+   "authors": "Yuhao Jia, Zhe Li, Chaoping Xing, Yizhou Yao, Chen Yuan, Jielong Zhang",
+   "abstract": "We introduce HyperFold, a transparent, field-agnostic multilinear polynomial commitment scheme (PCS) with $O(N \\log N)$ commitment time, $O(N)$ opening time, and $O(\\lambda \\log^2 N)$ proof size and verification time over arbitrary sufficiently large finite fields. HyperFold serves as a direct replacement for BaseFold (CRYPTO 2024), both standalone and as the inner PCS of field-agnostic code-switching schemes such as Quasar (ePrint 2026) and ERA (ASIACRYPT 2026). At the core of HyperFold are $r$-ary hyper-foldable codes, which generalize BaseFold's 2-to-1 foldable codes by combining $r$ codewords per level via random diagonal scalings and a fixed hyper-invertible matrix. With fewer encoding levels and a joint primal-dual induction, their relative minimum distance approaches the Gilbert-Varshamov bound. At rate 1/2 and dimension $2^{30}$ over the 127-bit Mersenne prime field $\\mathbb{F}_{2^{127}-1}$, our 8-ary code achieves relative distance at least 0.482 with probability at least $1 - 2^{-100}$, compared with 0.300 for BaseFold. Beyond distance, 8-ary encoding with addition-only hyper-invertible matrices eliminates 41.7% of the diagonal multiplications and reduces encoding time by up to 14.7% over BaseFold. From these codes, interleaving $r$-ary folding with sumcheck yields HyperFold, while integrating BEEP (ePrint 2026) raises the proven proximity parameter from the one-and-a-half Johnson bound to the Johnson bound. In our Rust implementation at size $2^{28}$, rate 1/2, and 100-bit security over $\\mathbb{F}_{2^{127}-1}$, HyperFold proves in 16.8 s, verifies in 8.2 ms, and produces 1,066 KiB proofs, outperforming BaseFold by $3.6\\times$, $8.6\\times$, and $4.5\\times$. Enabling BEEP further reduces proof size to 602 KiB. Over the 64-bit Goldilocks field, HyperFold outperforms BaseFold by $4.3\\times$ in proving, $12.5\\times$ in verification, and $8.0\\times$ in proof size, and proves $4.1\\times$ faster than WHIR (EUROCRYPT 2025). Inside Quasar and ERA, HyperFold reduces proof sizes by up to 54%.",
+   "url": "https://eprint.iacr.org/2026/3506",
+   "pdf": "https://eprint.iacr.org/2026/3506.pdf",
+   "source": "ePrint",
+   "date": "2026-12-21T10:06:50+00:00"
+  },
   {
    "id": "arxiv:2612.34087",
    "title": "Private and Verifiable Execution at the Edge: A Defense-in-Depth Architecture for Trusted Computing",
@@ -10,6 +80,16 @@
    "pdf": "http://arxiv.org/pdf/2612.34087v1",
    "source": "arXiv",
    "date": "2026-12-21T06:00:59Z"
+  },
+  {
+   "id": "eprint:2026/3494",
+   "title": "Approaching Capacity in Reed\u2013Solomon IOPs with a Single Rabin Fingerprint",
+   "authors": "Matteo Frigo, abhi shelat",
+   "abstract": "Succinct interactive oracle proofs frequently batch many committed Reed\u2013Solomon words into a single verification check to ensure proper and extractable encoding. Classical analyses frame this step as a proximity test at a prescribed radius and seek to minimize the number of spot checks the verifier must perform. To go beyond the unique-decoding radius for codes, many protocols use out-of-domain (OOD) sampling. After committing, the prover sends an evaluation of each witness polynomial at a verifier-chosen random point before the batching challenge is revealed. Our principal contribution is to generalize this technique through Rabin polynomial fingerprinting. Evaluating a polynomial at a point \u03b6 amounts to taking its remainder modulo X\u2212\u03b6. We replace this linear modulus with a random irreducible polynomial of higher degree. By applying this technique to Polygero and exploiting its polynomial challenges, we show how the verifier can obtain a single fingerprint of the prover\u2019s combined response, regardless of the number of words being batched. This yields straight-line witness extraction beyond the Johnson radius, asymptotically approaching the Reed\u2013Solomon capacity radius on arbitrary evaluation domains. In our benchmarks, response fingerprinting reduces prover communication by over 40% in the best case compared with our one-shot instantiation of DEEP Revisited.",
+   "url": "https://eprint.iacr.org/2026/3494",
+   "pdf": "https://eprint.iacr.org/2026/3494.pdf",
+   "source": "ePrint",
+   "date": "2026-12-21T02:02:18+00:00"
   },
   {
    "id": "eprint:2026/3482",

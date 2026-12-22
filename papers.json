@@ -1,6 +1,106 @@
 {
- "updated": "2026-12-22T00:31:11.240942+00:00",
+ "updated": "2026-12-22T13:56:55.145028+00:00",
  "papers": [
+  {
+   "id": "arxiv:2612.34087",
+   "title": "Private and Verifiable Execution at the Edge: A Defense-in-Depth Architecture for Trusted Computing",
+   "authors": "Giovanni Mazzeo, Giovanni Maria Cristiano, Kyle Habib, Faisal Mehrban",
+   "abstract": "Latency-sensitive edge applications must preserve confidentiality and execution integrity without placing costly independent verification on the critical path. Trusted Execution Environments (TEEs) provide hardware-enforced isolation and remote attestation but rely on hardware and firmware trust assumptions and remain vulnerable to vendor-specific flaws, side channels, and physical compromise. We present a defense-in-depth architecture for private and verifiable execution on heterogeneous edge infrastructure. The design combines (i) multi-vendor diversity with rotating primary executors and asynchronous accountability, (ii) platform ownership assurance to restrict execution to approved deployment domains, and (iii) asynchronous zero-knowledge proofs for independent verification of selected state transitions. By separating low-latency attested execution from higher-assurance verification, the architecture allows irreversible actions to be deferred until the relevant state is independently verified. We formalize the threat model, analyze each mechanism's guarantees and limitations, and evaluate throughput on a financial workload. We also benchmark a stateful resource-authorization prototype on standard and Intel TDX confidential VMs. Median provisional policy computation takes 0.408 and 0.618 ms, respectively, while proof generation takes 7.195 and 14.187 s. All 60 proofs pass independent verification using the supplied development keys. The concurrent authorization benchmark completes 252,155 operations across both environments without response failures. Independently verified hardware quotes bind TDX measurement artifacts to external challenges. For AI agents, the architecture can protect sensitive context and verify compliance with explicit action policies. Neither attestation nor proofs establish the semantic correctness of AI decisions.",
+   "url": "http://arxiv.org/abs/2612.34087v1",
+   "pdf": "http://arxiv.org/pdf/2612.34087v1",
+   "source": "arXiv",
+   "date": "2026-12-21T06:00:59Z"
+  },
+  {
+   "id": "eprint:2026/3482",
+   "title": "CoBaLiOn-RS: Code-Based Linkably-Optional Ring Signatures",
+   "authors": "Tran Ngo, Edoardo Persichetti, Freeman Slaughter",
+   "abstract": "Linkable ring signatures (LRS) let a member of a group sign anonymously on the coalition's behalf, while allowing any verifier to detect when two signatures were signed by the same individual. We present an advanced post-quantum LRS based entirely on coding-theoretic assumptions. Replacing the Stern-style zero-knowledge proof from the state-of-the-art code-based LRS of Liu and Wang with a CVE-style protocol reduces the soundness error from $2/3$ to roughly $1/2$, and combining this with the restricted errors of CROSS yields two instantiations: one whose signature size grows linearly in the ring size $N$, and one that grows logarithmically, at $13.55 + 0.9\\log_2(N)$ kB for NIST security level I. Both variants outperform existing code-based proposals for all practical ring sizes, and the logarithmic variant is competitive with leading lattice- and isogeny-based schemes. We prove correctness, anonymity, linkability, and nonframeability in the random oracle model under variants of the restricted syndrome decoding problem. Finally, we introduce $\\textit{opt-in linkability}$, a functionality where two rings signed with the same secret key remain unlinkable until the signer voluntarily demonstrates the connection, even across rings instantiated with different parity-check matrices. This grants signers plausible deniability by default, resolving real-world anonymity failures caused by automatic linking, and is the first code-based construction to achieve this property.",
+   "url": "https://eprint.iacr.org/2026/3482",
+   "pdf": "https://eprint.iacr.org/2026/3482.pdf",
+   "source": "ePrint",
+   "date": "2026-12-19T19:23:01+00:00"
+  },
+  {
+   "id": "eprint:2026/3479",
+   "title": "Pluggable Anonymous Credentials",
+   "authors": "Jan Bobolz, Jesus Diaz, Markulf Kohlweiss, Meghna Sengupta",
+   "abstract": "Anonymous credentials (and other privacy-enhanced authentication methods like group signatures) allow users to create assertions about their attributes and authorizations. As full anonymity is usually undesirable, there exists a cottage industry of academic extensions to the basic anonymous credential system of proving ownership of a signature on the user attributes in zero-knowledge, each extension providing a slightly different feature, e.g., different pseudonym, revocation, or attribute disclosure mechanisms. In this work, we define a truly modular anonymous credential framework inspired by the simulation paradigm that allows for fine-tuning the utility-vs-privacy tradeoff. We define two layers of abstraction: a core layer that establishes the basic functionality, and a plugin layer that can tailor the system to specific use-cases. By keeping track of inter-plugin dependencies and plugin-specific leakage, we enable a natural plug-and-play and composable vision for Pluggable Anonymous Credentials (PACs).",
+   "url": "https://eprint.iacr.org/2026/3479",
+   "pdf": "https://eprint.iacr.org/2026/3479.pdf",
+   "source": "ePrint",
+   "date": "2026-12-19T10:00:41+00:00"
+  },
+  {
+   "id": "eprint:2026/3477",
+   "title": "Binary Jolt: Fast Post-Quantum Proofs for RISC-V over Binary Fields",
+   "authors": "Quang Dao, Alberto Centelles Hidalgo, Michael Zhu, Markos Gheorgiades, Andrew Tretyakov, Alexander Frolov, Justin Thaler",
+   "abstract": "Zero-knowledge virtual machines (zkVMs) such as Jolt (EUROCRYPT 2024) prove the execution of RISC-V programs over a large prime field, where integer arithmetic is natural but standard hash functions such as Keccak are expensive to prove. Magnetar (ePrint 2026) instead works over a binary field, where the costs reverse: bitwise operations and standard hashes are cheap to prove, so a post-quantum zkVM can efficiently use a standard hash as its only cryptographic primitive, even in recursion. Two costs remain. First, integer arithmetic is expensive over a binary field. Second, when a program calls a built-in operation, or precompile, such as hashing, the operation must read its inputs from the program's memory and write its outputs back. For example, a Keccak permutation reads and writes 25 words, whereas an ordinary instruction accesses one. We present Binary Jolt, a zkVM over $\\mathbb{F}_{2^{128}}$ that makes integer arithmetic and precompiles cheap at 128 bits of provable security. Every RISC-V instruction and every precompile call takes one cycle (one row of the execution trace). The prover commits only a few hundred bits per cycle. A precompile call adds little committed data: the prover does not commit the call's operands again, because the trace and memory already hold them. We introduce two new techniques to achieve these properties. Vectorized memory ports extend the Twist memory-checking argument (CRYPTO 2026) so that one cycle can read or write a whole block of memory, committing only the block's first address. A Keccak permutation then takes one cycle. Multi-level BitZ extends BitZ (ePrint 2026) to prove integer multiplication and division with polylogarithmic proof size and verifier time, and with security that does not decrease as the witness grows. We prove in Lean that Binary Jolt's polynomial IOP for RV64IM alone is complete and round-by-round knowledge sound with respect to the official Sail model of RISC-V. Our Rust implementation, on an Apple M5 Max with 18 threads, proves 5.7 to 24.7 million RISC-V instructions per second on our benchmarks that use only RV64IM instructions and execute at least 4 million of them. Its proofs are a few hundred kilobytes and verify in a few milliseconds.",
+   "url": "https://eprint.iacr.org/2026/3477",
+   "pdf": "https://eprint.iacr.org/2026/3477.pdf",
+   "source": "ePrint",
+   "date": "2026-12-19T08:50:20+00:00"
+  },
+  {
+   "id": "eprint:2026/3464",
+   "title": "On the Hash Functions to Use in ZK-friendly Protocols Defined over Small Primes",
+   "authors": "L\u00e9o Perrin, Tomer Ashur, Magali Bardet, Amit Singh Bhati, Aur\u00e9lien Boeuf, Cl\u00e9mence Bouvier, Orr Dunkelman, Lorenzo Grassi, Katharina Koschatko, Christian Rechberger, Arnab Roy, Markus Schofnegger, Sundas Tariq, Morten \u00d8ygarden",
+   "abstract": "Arithmetization-oriented (AO) hash functions are built to be cheap to evaluate inside proof systems, and their security rests on a body of cryptanalysis that is both recent and unevenly distributed. Yet, practitioners need to know which are safe to use, especially in the context when the permutation operates on 8\u201324 elements of a 31- to 64-bit prime field. This report is our solution to this problem. It presents detailed guidelines on which hash function to use when operating over a field with a size which is either Mersenne31, KoalaBear, or Goldilocks, based on their estimated security level. To this end, we sort ten relevant hash functions from the literature into one of four categories: \"unrecommended\" corresponds to hash functions that should not be used, \"adequate\" to those whose security we stand behind, and \"premature\" contains the functions for which the current knowledge is not sufficient to make a call either way. Amongst \"adequate\" hash functions, we have singled out two of them as being particularly trustworthy, thus forming the last category: \"encouraged\". We consider Poseidon, Poseidon2, and 64-bit variants of XHash to be adequate, and we encourage the use of Rescue and BLAKE2. We note in particular that our assessment is based on a thorough analysis of the state-of-the-art of the cryptanalysis of these functions, for which we include a detailed report, but without taking other considerations (e.g., performance) into account.",
+   "url": "https://eprint.iacr.org/2026/3464",
+   "pdf": "https://eprint.iacr.org/2026/3464.pdf",
+   "source": "ePrint",
+   "date": "2026-12-18T16:31:24+00:00"
+  },
+  {
+   "id": "eprint:2026/3463",
+   "title": "Constructing Extractable Polynomial Commitments with Sublinear Opening Time",
+   "authors": "Matteo Campanelli, Ignacio Cascudo, Dario Fiore, Siva Maradana, Mahak Pancholi",
+   "abstract": "We study the fascinating notion of polynomial commitments with sublinear opening time. Polynomial commitments (PC) are an object central to the construction of succinct proof systems and other cryptographic primitives. A PC provides a short digest that i) is binding to a polynomial $f$ with $N$ coefficients, and ii) permits providing efficient proofs of opening\u2014whose size and verification time are $o(N)$\u2014for an arbitrary query \"$f(x) \\overset{?}{=} y$\". In a PC with sublinear opening time, proving any query requires itself $o(N)$ time given random access to an auxiliary string produced during a one-time offline stage. In this work we provide the first non-trivial construction of PC with sublinear opening time satisfying the strongest possible security guarantee, extractability. Our construction has a minimalistic and modular design\u2014it can be described as the compilation of simple information-theoretic protocols where the verifier is required to send a single message. Its security can rely uniquely on the random oracle. Along the way, we provide general blueprints that could be used in the future to build other functional commitments with sublinear openings.",
+   "url": "https://eprint.iacr.org/2026/3463",
+   "pdf": "https://eprint.iacr.org/2026/3463.pdf",
+   "source": "ePrint",
+   "date": "2026-12-18T15:47:12+00:00"
+  },
+  {
+   "id": "eprint:2026/3458",
+   "title": "Detailed Analysis of the Properties of Polocolo and Full-Round Distinguishers",
+   "authors": "Baptiste Daumen, L\u00e9o Perrin, Yann Rotella",
+   "abstract": "Polocolo is a family of hash functions proposed at EUROCRYPT'2025. It is designed to be efficient for Zero-Knowledge Proofs and uses at its core $m$-power residues and the multiplicative inverse map. This paper presents an in-depth cryptanalysis of Polocolo. More precisely we explain optimality of the original modelling given by the authors to solve associated CICO-1 Problem with the help of a more formal framework. We identify subtleties that need to be taken into account for the choice of the $S$-box. Eventually, we come up with new and better strategies for the analysis of the underlying family of permutations. Though hashing is a priori unscathed, we show that many Polocolo permutations should not be used for several cryptographic applications.",
+   "url": "https://eprint.iacr.org/2026/3458",
+   "pdf": "https://eprint.iacr.org/2026/3458.pdf",
+   "source": "ePrint",
+   "date": "2026-12-18T14:50:55+00:00"
+  },
+  {
+   "id": "eprint:2026/3456",
+   "title": "Improved Statistically Private Re-Randomization over Cyclotomic Rings with an Application to ZK-SNARGs",
+   "authors": "Nam Hoai Le, Veronika Kuchta",
+   "abstract": "Re-randomization removes from an evaluated lattice ciphertext the trace of the computation that produces it. The designated-verifier zk-SNARG LUNA achieves it without noise flooding. Instead, the prover samples a discrete Gaussian $\\mathbf x$ on a coset of the gadget lattice and outputs $\\mathbf{Ax}\\mod q$ together with a noisy leakage $\\mathbf{Ex}+\\mathbf{y}$. Then, a leftover hash lemma with leakage shows that this pair hides the coset. The known proof is restricted to power-of-two cyclotomic rings and to moduli with a prescribed behavior and it requires a Gaussian width that grows linearly in the number $L$ of columns of $\\mathbf{A}$. We give a new and shorter proof in which the leakage is absorbed by a Gaussian conditioning step, so that only a leakage-free regularity statement remains. The resulting theorem holds over arbitrary cyclotomic rings and for arbitrary integer moduli under two hypotheses on $\\mathbf{A}$ and one on $\\mathbf{E}$ and it allows two different widths for $\\mathbf{x}$ and $\\mathbf{y}$. For a uniform $\\mathbf{A}$ we establish the hypotheses for every integer modulus in the power-of-two cyclotomic rings, at the cost of a factor of $\\beta+1$ in the widths for a gadget base $\\beta$. For a common width, our condition grows like $\\sqrt{L}$. Applied to LUNA with statistical circuit privacy, our theorem reduces the proof size for an R1CS instance of size $2^{16}$ by about $8\\%$, and by $20\\%$ with decoupled widths, and it removes every condition on the modulus.",
+   "url": "https://eprint.iacr.org/2026/3456",
+   "pdf": "https://eprint.iacr.org/2026/3456.pdf",
+   "source": "ePrint",
+   "date": "2026-12-18T13:31:55+00:00"
+  },
+  {
+   "id": "eprint:2026/3455",
+   "title": "SQUID: Efficient Verifiable FHE Beyond RNS",
+   "authors": "Jules Dumezy, Jean-Philippe Bossuat, Pierre-Emmanuel Clet, Olive Chakraborty, Aymen Boudguiga",
+   "abstract": "Fully homomorphic encryption (FHE) lets a client outsource computations on its private data, but provides no guarantee that the server performs the requested computation honestly. While verifiable FHE closes this gap, realistic workloads remain out of reach. Existing proof systems are heterogeneous, specific to one scheme and sometimes to a modified version of it, and for SIMD schemes such as CKKS, they are limited to small parameters and omit bootstrapping. We present SQUID, a scheme-agnostic proof system for homomorphic computations in the bivariate representation, where every operation is polynomial over the integers, apart from normalizations, which propagate carries and round. A computation is then a graph of normalizations, and proving each normalization exactly pins down the output ciphertexts of an unmodified scheme. SQUID checks the integer identities of these normalizations at a random root modulo a prime chosen by the verifier, and their small relations with LogUp--GKR, under a single hash-based commitment. SQUID-Ink, its zero-knowledge variant, is for servers with private inputs and settings where proofs are checked by third parties. We implement SQUID in the poulpy library and obtain the first proof of CKKS bootstrapping, and the first proofs of FHE bootstrapping with a failure probability below $2^{-128}$. At $N = 2^{16}$, a bootstrapping that restores $17$ levels with at least $20$ bits of precision takes $16$s on a single thread, and is proven in $109$s, or $25$s on $18$ threads, and verified in $150$ms, with a proof of $5.5$MB. It also proves a TFHE bootstrapping with a failure probability of $2^{-128}$ in $4.4$s, $2.5$ times faster than the state of the art.",
+   "url": "https://eprint.iacr.org/2026/3455",
+   "pdf": "https://eprint.iacr.org/2026/3455.pdf",
+   "source": "ePrint",
+   "date": "2026-12-18T12:57:07+00:00"
+  },
+  {
+   "id": "eprint:2026/3453",
+   "title": "Marten: Leaner Zero-Knowledge Functional Elementary Databases",
+   "authors": "Xiangyu Kong, Xinxuan Zhang, Min Zhang, Hongxu Yi, Hongbo Wang, Yi Deng, Yu Chen",
+   "abstract": "Zero-knowledge elementary databases (ZK-EDBs), introduced by Micali et al. (FOCS 2003), support lookup queries on a committed key-value database while revealing nothing beyond the query results, not even the database size. Zhang and Deng (ASIACRYPT 2023) extended ZK-EDBs to zero-knowledge functional elementary databases (ZK-FEDBs), which return all records satisfying a Boolean circuit query. Their construction transforms Boolean circuit queries over a database into set operations on encoded sets from the database, relying on ZK-EDBs and zero-knowledge sets with set operations (ZKS-SO). However, the construction is rather sophisticated and lacks a public implementation. In this paper, we present Marten, a framework for constructing ZK-FEDBs with ZKS-SO, without a separate ZK-EDB. Marten consists of a database-to-set encoding and a compatible circuit transformation, together with ZKS-SO. We formalize the binding property of database-to-set encodings, capturing that the encoded sets uniquely determine the underlying database, and show that such encodings together with ZKS-SO suffice to construct a ZK-EDB, avoiding a separate ZK-EDB component. We generalize Zhang and Deng's transformation by defining circuit transformations for database-to-set encodings, which compile Boolean circuit queries into set operations over the encoded sets. To instantiate Marten, we design compact database-to-set encodings and corresponding circuit transformations for monotone and general Boolean circuits, reducing the number of set operations by up to a factor of two compared with Zhang and Deng's construction. We further construct an efficient ZKS-SO scheme by relaxing the security requirement of the underlying set-operation proofs from zero-knowledge to strong witness indistinguishability. This results in two ZK-FEDB schemes, Marten-M for monotone circuits and Marten-G for general circuits. We implement Marten-M and Marten-G alongside Zhang and Deng's construction, providing the first ZK-FEDB implementations to our knowledge. Compared with Zhang and Deng's construction, Marten-M speeds up proving by up to $3.01\\times$ and verification by up to $4.49\\times$. It reduces proof and commitment sizes by factors of up to $3.45$ and $2.33$, respectively. For Marten-G, the improvements in proving time and proof size increase as the proportion of NOT gates decreases.",
+   "url": "https://eprint.iacr.org/2026/3453",
+   "pdf": "https://eprint.iacr.org/2026/3453.pdf",
+   "source": "ePrint",
+   "date": "2026-12-18T11:09:44+00:00"
+  },
   {
    "id": "arxiv:2612.29654",
    "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",

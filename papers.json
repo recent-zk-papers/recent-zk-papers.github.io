@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-23T13:43:56.300455+00:00",
+ "updated": "2026-12-23T22:53:51.639001+00:00",
  "papers": [
+  {
+   "id": "eprint:2026/3556",
+   "title": "RaCSS: A Rank-CVE Signature Scheme",
+   "authors": "Cooper O\u2019Kuhn, Tefjol Pllaha, Evelyn Sabo, Freeman Slaughter",
+   "abstract": "The rank metric represents a promising foundation for post-quantum cryptography, presenting smaller public keys than the Hamming metric at comparable signature sizes. We revisit the rank-metric analogue of the CVE (Cayrel-V\\'eron-El Yousfi Alaoui) identification scheme and adapt it into a competitive signature scheme, RaCSS. Starting from a $5$-pass zero-knowledge identification protocol whose soundness rests on the Rank Syndrome Decoding problem, we give full proofs of completeness, special soundness, and honest-verifier zero-knowledge, then apply the Fiat-Shamir transform with modern optimizations to obtain a compact non-interactive signature scheme. At $128$ bits of security, RaCSS attains a public key of roughly $40$ bytes and a signature under $10$ kB, on par with the leading code- and rank-based candidates in Round 2 of the NIST Call For Additional Digital Signatures process. Building on this, we construct the first known linkable ring signature in the rank metric, and prove its correctness, anonymity, linkability, and non-frameability in the random-oracle model -- with compact signatures for all rings of practical size. Finally, we exhibit a universal forgery attack against the rank-metric signature scheme of Bellini et al., wherein an adversary with no knowledge of any secret key can fraudulently pass every challenge the verifier poses, demonstrating that the underlying zero-knowledge proof is unsound.",
+   "url": "https://eprint.iacr.org/2026/3556",
+   "pdf": "https://eprint.iacr.org/2026/3556.pdf",
+   "source": "ePrint",
+   "date": "2026-12-23T00:22:44+00:00"
+  },
+  {
+   "id": "eprint:2026/3555",
+   "title": "Succinct and Adaptive Attribute-Based Encryption for Circuits from Learning with Errors and Witness Encryption",
+   "authors": "Shafik Nassar",
+   "abstract": "Attribute-based encryption (ABE) is one of the central notions that emerged in cryptography in the last 20 years. Two challenging properties to achieve simultaneously in ABE for circuits are adaptive security and succinctness, where the lengths of ciphertexts and decryption keys are independent of the attribute length and policy size. Previously, achieving both properties for general circuits required functional encryption or indistinguishability obfuscation. In this work, we construct adaptively secure and succinct ABE for bounded-depth circuits from witness encryption and the learning with errors assumption with a subexponential modulus-to-noise ratio. We require only polynomial hardness of both assumptions. For one-bit messages, the lengths of ciphertexts, decryption keys and both master keys are polynomial in the security parameter and circuit depth, independently of the attribute length and policy size. At the heart of our construction is a new succinct argument for deterministic computation with statistical soundness on a single input from the learning with errors assumption.",
+   "url": "https://eprint.iacr.org/2026/3555",
+   "pdf": "https://eprint.iacr.org/2026/3555.pdf",
+   "source": "ePrint",
+   "date": "2026-12-23T00:02:29+00:00"
+  },
   {
    "id": "eprint:2026/3547",
    "title": "EPOQUE: Efficient Witness Encryption for NP from Generalized Affine Determinant Programs Towards a Post-Quantum Era",
@@ -4150,6 +4170,16 @@
    "pdf": "http://arxiv.org/pdf/2602.15756v1",
    "source": "arXiv",
    "date": "2026-02-17T17:41:59Z"
+  },
+  {
+   "id": "eprint:2026/292",
+   "title": "Crossing with Confidence: Formal Analysis and Model Checking of Blockchain Bridges",
+   "authors": "Pyrros Chaidos, Pooya Farshim, Denis Firsov, Dimitar Jetchev, Aggelos Kiayias, Markulf Kohlweiss, Anca Nitulescu",
+   "abstract": "Blockchain bridges move billions of dollars of value between ledgers, yet their security is typically argued informally. We give the first formal treatment of bridge security in a property-based, code-based variant of the Universal Composability framework, and instantiate it on five bridge classes covering a wide class of deployed protocols: direct observation, fixed committee, native consensus certificate, ZK, and advanced threshold signature (ATS) bridges. For each we derive pen-and-paper soundness and liveness proofs. In parallel, we specify each protocol and every underlying idealized building block in Quint, a model checker closely related to TLA+, producing executable UC specifications that are automatically checked against trace and state properties. Along the way we introduce a novel ideal functionality for ATS that has been co-designed with model checking, and uncover subtle bugs in several textbook UC functionalities, including a flip-flop unsoundness in a standard formulation of the signature functionality. Our work shows that bounded model checking is a practical and complementary tool for UC-style cryptographic analysis, and yields a reusable library of well-tested ideal functionalities.",
+   "url": "https://eprint.iacr.org/2026/292",
+   "pdf": "https://eprint.iacr.org/2026/292.pdf",
+   "source": "ePrint",
+   "date": "2026-02-17T15:20:42+00:00"
   },
   {
    "id": "eprint:2026/289",

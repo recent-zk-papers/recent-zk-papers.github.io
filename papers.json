@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-25T05:56:29.171577+00:00",
+ "updated": "2026-12-25T13:41:45.891951+00:00",
  "papers": [
+  {
+   "id": "eprint:2026/3585",
+   "title": "Birds of a Feather Fold Together",
+   "authors": "Prashanth Ramakrishna",
+   "abstract": "Post-quantum polynomial commitments currently trade gigabytes of Reed-Solomon codeword memory in hash-based schemes against slow recursive verification, structured non-standard assumptions, offline folding schedules, or heuristic norm checks in lattice-based schemes. We introduce Kestrel, a transparent multilinear polynomial commitment scheme from standard unstructured Module-SIS with linear-time proving, no global NTTs, $O(1)$-memory committing, and millisecond verification. At its core lies an exact, central-limit-free modular soundness theorem for dense and block-sparse random projections\u2014mechanized in Lean 4\u2014paired with a modular denominator reset that keeps extracted witness norms flat across folding layers. Because the commitment encodes no opening schedule, the same 3\u20135 KiB commitment opens at proof time either for speed or for 58\u201365 KiB proofs near the linear-MSIS floor, while serving prime-field polynomials, RISC-V zkVM traces (Jolt), Falcon-512 aggregation (Peregrine), and binary fields ($\\mathrm{Kestrel}_{\\mathbb{F}_2}$). We implement Kestrel and its applications in pure Rust (Talon) and evaluate them on a 16-core CPU at 128-bit post-quantum MSIS security. On $2^{28}$-coefficient 32-bit polynomials, Kestrel commits and opens in 0.40 s within 1.3 GiB of RAM, with sub-0.1 ms setup and 5.9 ms verification in fast mode or 59.1 KiB proofs in compact mode against the same commitment. Across 14 RISC-V workloads in Lattice Jolt, it runs with 0.2 ms fast-mode setup, proves up to 2.65 MHz within 0.87 GiB of RAM, and produces 78\u201390 KB compact proofs or 4.5\u20137.5 ms fast verification. Peregrine aggregates 32,768 Falcon-512 signatures in 0.98 GiB of RAM at 68\u201373K sig/s, with 61 KiB compact proofs or 5.9 ms epoch-registry verification. Over binary fields, $\\mathrm{Kestrel}_{\\mathbb{F}_2}$ commits 2.72 billion bits in 0.66 GiB of RAM at 4.13 GB/s under universal extraction (5.61 GB/s on random witnesses), with 59\u201360 KiB proofs and 6.7\u20137.5 ms verification.",
+   "url": "https://eprint.iacr.org/2026/3585",
+   "pdf": "https://eprint.iacr.org/2026/3585.pdf",
+   "source": "ePrint",
+   "date": "2026-12-23T13:39:36+00:00"
+  },
+  {
+   "id": "eprint:2026/3581",
+   "title": "Omelette: Hash-Based Aggregate Signatures without Polynomial Commitments",
+   "authors": "Sunghyeon Jo",
+   "abstract": "Hash-based signatures rely only on the security of a hash function, which makes them a conservative choice for post-quantum security. They are also large, and they have no algebraic structure. Aggregating them therefore means proving, with a succinct argument, that many hash checks pass. Existing aggregators do this with general-purpose proof systems built on polynomial commitments and low-degree tests. We present Omelette, an aggregate signature scheme for stateful hash-based signatures under independent keys that needs neither. Its core is a batch argument for relations whose witnesses are computationally unique, as openings of hash outputs are. After a single circuit check, the verifier folds a linear sketch of the witness table together with one scalar claim, and then checks a random sample of the original rows. In the classical random-oracle model, an expected polynomial-time extractor recovers a witness table that reproduces the submitted proof exactly, or else finds two distinct valid witnesses for one local input. This exactness gives a guarantee stronger than unforgeability, which we call history binding. Fix one honest signer and let all other keys be chosen adaptively. Under collision resistance, an accepted aggregate can be reproduced from the honest signer's exact signatures on the selected messages together with valid signatures at the other keys, except with negligible probability. We implement Omelette in C++20. For 32,768 distinct messages under eight-slot keys with a modified compression function, aggregation reduces the signature payload from 185.63 MB to 7.57 MB. On 16 cores, verifying the individual signatures takes 0.56 s and verifying the aggregate takes 4.15 s.",
+   "url": "https://eprint.iacr.org/2026/3581",
+   "pdf": "https://eprint.iacr.org/2026/3581.pdf",
+   "source": "ePrint",
+   "date": "2026-12-23T11:16:43+00:00"
+  },
   {
    "id": "arxiv:2612.38844",
    "title": "Program Synthesis from Hidden Test Suites",
@@ -10,6 +30,46 @@
    "pdf": "http://arxiv.org/pdf/2612.38844v2",
    "source": "arXiv",
    "date": "2026-12-23T11:09:41Z"
+  },
+  {
+   "id": "eprint:2026/3575",
+   "title": "TruePix: Fast and Memory-Efficient Zero-Knowledge Authentication for Images and Videos",
+   "authors": "Li Liu, Puwen Wei, Yunyan Zou, Zhuoran Ji, Yuncong Zhang, Jinhan You, Jingru Deng, Jiapeng Wang, Haibo Zhou",
+   "abstract": "The rapid advancement of AI-generated content and deepfake technologies has severely eroded trust in the authenticity of digital images and videos. Zero-knowledge proofs (ZKPs) offer a promising cryptographic foundation for verifiable image editing, enabling public validation of provenance and permissible transformations without disclosing sensitive content. Recent ZKP-based authentication schemes have made considerable strides, progressively supporting verifiable editing even on high-resolution images. However, existing ZKP schemes often suffer from high proof-generation latency and massive memory overhead, making them impractical for time-sensitive domains like time-critical journalism, high-volume newsroom pipelines, and forensic investigations. In these contexts, throughput is the primary bottleneck, while proof size remains a secondary concern, as verification is typically a one-time event reserved for archival or dispute resolution. This paper introduces TruePix, an authentication system optimized for latency-sensitive and memory-constrained environments. TruePix adopts a commit-then-sign paradigm and achieves high efficiency by tightly integrating the GKR argument system with the QuickSilver proof framework. This architecture eliminates the need for costly in-circuit hashing and consistency proofs. By leveraging the signer's trusted execution environment to non-interactively generate VOLE correlations, TruePix achieves publicly verifiable, post-quantum secure proofs without the need for interactive preprocessing. Experimental results demonstrate that on consumer hardware, TruePix generates proofs for common editing operations, such as grayscale conversion, cropping, and color inversion, on an SD-resolution frame in 1.4 seconds, with verification under 1 second and peak prover memory usage of about 141 MB. These results demonstrate a significant improvement in computational efficiency over existing state-of-the-art ZKP frameworks, making TruePix well-suited for latency-sensitive and throughput-intensive settings.",
+   "url": "https://eprint.iacr.org/2026/3575",
+   "pdf": "https://eprint.iacr.org/2026/3575.pdf",
+   "source": "ePrint",
+   "date": "2026-12-23T09:15:26+00:00"
+  },
+  {
+   "id": "eprint:2026/3570",
+   "title": "Gust: Rate-Shifting Polynomial Commitments from General Linear Codes",
+   "authors": "Yuhao Jia, Chaoping Xing, Chen Yuan, Jielong Zhang",
+   "abstract": "Hash-based multilinear polynomial commitments provide transparent setup and plausibly post-quantum security. STIR (CRYPTO 2024) and WHIR (EUROCRYPT 2025) demonstrate that decreasing the code rate during opening can substantially reduce verifier queries and proof size. However, their rate-reduction techniques are specific to Reed-Solomon codes and rely on fields that support efficient fast Fourier transforms (FFTs) for encoding. Extending these benefits to general linear codes over arbitrary finite fields remains challenging. We present Gust, a field-agnostic, hash-based multilinear polynomial commitment scheme based on a new class of linear codes, called \\emph{inflated codes}. For base codes with constant positive relative distance over fields of size at least $\\sigma^2$, appending sparse random linear combinations of base-code symbols reduces the rate by a factor of $\\sigma$ and, with high probability, amplifies the relative distance to $1-O(1/\\sigma)$. Each appended symbol depends on only $O(\\log\\sigma)$ base-code symbols. Gust achieves the same asymptotic query complexity as STIR and WHIR, namely $O(\\lambda\\log\\log N+\\log N)$, for general linear codes. We implement Gust over three different fields. At $N=2^{28}$, Gust over Goldilocks proves $3.26\\times$ faster than WHIR while achieving comparable verification time and slightly smaller proofs. Over Mersenne-127, Gust reduces proof size by a factor of $10.4$ and verification time by a factor of $5.61$ compared with BaseFold (CRYPTO 2024). Over $F_{2^{128}}$, Gust achieves comparable prover time to Ligerito in Flock (ePrint 2026/1329) while reducing verification time by $46.8\\%$ and proof size by $27.5\\%$, and proves $3.31\\times$ faster than FRI-Binius (EUROCRYPT 2026) with approximately half the proof size.",
+   "url": "https://eprint.iacr.org/2026/3570",
+   "pdf": "https://eprint.iacr.org/2026/3570.pdf",
+   "source": "ePrint",
+   "date": "2026-12-23T07:38:10+00:00"
+  },
+  {
+   "id": "eprint:2026/3566",
+   "title": "SMAP: Content Moderation for E2EE Messaging with Transparency and Robustness",
+   "authors": "Rintaro Inagaki, Riku Mochizuki, Kosei Akama, Ryosuke Abe, Shigeya Suzuki",
+   "abstract": "End-to-end encrypted (E2EE) messaging requires moderation to prevent the spread of harmful messages. Such moderation must protect users from censorship by the service provider, preserve E2EE confidentiality, and prevent evasion by colluding users, but no existing approach satisfies all three. To fill this gap, we formalize Secure Messaging with Auditable Policy filtering (SMAP), a model that publishes the classifier to prevent censorship, reveals no more to the provider than unmoderated E2EE, and enforces moderation against colluding users. However, publishing the classifier lets a malicious sender test harmful messages locally and reuse one misclassified as benign. SMAP therefore defines the classifier as a probabilistic algorithm taking per-message randomness unpredictable to the sender, so no single message guarantees repeated delivery. Next, we propose OnlyOne, an instantiation of SMAP in which, using zero-knowledge proofs (ZKPs), the sender proves to the provider that each message is filtered by the public classifier. To assess its practicality for image messaging, we implement OnlyOne with a ResNet-50-based probabilistic classifier and a ZKP system that accelerates client-side proving for public classifiers. We achieve a per-message computation latency of about 12 s from a smartphone (under 6 s from a 16-thread mini-PC), including about 0.3 s for verification by the provider on the mini-PC. Finally, because real harmful messages cannot be used, we evaluate this classifier on a proxy task and show that it limits the delivery of harmful images and mitigates evasion compared with deterministic baselines.",
+   "url": "https://eprint.iacr.org/2026/3566",
+   "pdf": "https://eprint.iacr.org/2026/3566.pdf",
+   "source": "ePrint",
+   "date": "2026-12-23T06:40:51+00:00"
+  },
+  {
+   "id": "eprint:2026/3561",
+   "title": "zkDarkroom: Verifiable RAW Development, Multi-Hop Redaction, and Lossy Delivery for Photojournalism",
+   "authors": "Jipeng Zhang, Jiaheng Zhang",
+   "abstract": "Documentary photojournalism moves images through four stages: 14-bit Bayer RAW capture, nonlinear development, multi-party redaction, and lossy baseline JPEG delivery to browsers. Current signing standards keep closed in-camera image signal processors (ISPs) and re-signing editors or content delivery networks in the trusted computing base. No existing zero-knowledge proof system covers all four stages. We present zkDarkroom, a lattice proof system under post-quantum assumptions for multi-hop photojournalism, proven in the classical random oracle and ideal-cipher models. Before the ISP runs, the camera streams a lattice commitment to the raw samples and signs it with ML-DSA-65. The journalist proves deterministic RAW development by fusing linear color processing into one filter, checking the nonlinear tone curve via a lookup table, and converting pixels into quantized discrete cosine transform (DCT) blocks. Later editors crop, redact, or recompress those DCT blocks while hiding earlier images under blinded commitments without in-circuit hashing. For a three-hop chain, the publisher folds earlier proofs into its final stage, outputting one randomized response. Because the final JPEG is public, the verifier decodes its Huffman bitstream directly and checks exact quantization bounds for every DCT coefficient. At 30 MP, capture takes 2.06 s on a four-core Cortex-A35 board matching Sony's BIONZ XR control-core class. On eight Zen 5 server cores, headline three-hop proving with a Hop 2 quarter crop (7.56 MP output; full-frame redaction also evaluated) takes 6.24 s on AVX2 or 4.31 s on AVX-512 within 1.50 GiB RAM, emitting a 775.6 KB proof. Single-thread verification takes 1.43 s on AVX2, 0.81 s on AVX-512, and 8.41 s in Zen 5 Chromium WebAssembly, or 3.63 s on eight workers (laptop and smartphone browser results in Section 8).",
+   "url": "https://eprint.iacr.org/2026/3561",
+   "pdf": "https://eprint.iacr.org/2026/3561.pdf",
+   "source": "ePrint",
+   "date": "2026-12-23T03:07:28+00:00"
   },
   {
    "id": "arxiv:2612.38128",

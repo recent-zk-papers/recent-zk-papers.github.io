@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-24T22:50:43.971672+00:00",
+ "updated": "2026-12-25T05:56:29.171577+00:00",
  "papers": [
   {
    "id": "arxiv:2612.38844",
    "title": "Program Synthesis from Hidden Test Suites",
    "authors": "Zunchen Huang",
-   "abstract": "We propose a method for synthesizing programs from hidden test suites, such as the regression suite of a vendor or the tests of a programming contest. Counterexample-guided inductive synthesis (CEGIS) is not suitable for this setting, because every counterexample reveals a hidden test. In our method, the owner of the suite answers each candidate program with a box of hole values, together with a zero-knowledge proof that some hidden test refutes every candidate in the box. We prove that all checked answers are consistent with one suite fixed in advance, and bound the information that they reveal about this suite. We have evaluated our tool, named \\tool, on both synthetic and real test suites. On sketches derived from CodeContests, boxes that contain only the candidate solve 184 of 206 runs, and reveal at most 13.3 bits about the hidden suite. Larger boxes reduce the median number of rounds from 51 to 10, at the cost of a larger bound on the revealed information. In both cases, a round takes only milliseconds.",
-   "url": "http://arxiv.org/abs/2612.38844v1",
-   "pdf": "http://arxiv.org/pdf/2612.38844v1",
+   "abstract": "We propose a method for synthesizing programs from hidden test suites, such as the regression suite of a vendor or the tests of a programming contest. Counterexample-guided inductive synthesis (CEGIS) is not suitable for this setting, because every counterexample reveals a hidden test. In our method, the owner of the suite answers each candidate program with a box of hole values, together with a zero-knowledge proof that some hidden test refutes every candidate in the box. We prove that all checked answers are consistent with one suite fixed in advance, and bound the information that they reveal about this suite. We have evaluated our tool, named zkCEGIS, on both synthetic and real test suites. On sketches derived from CodeContests, boxes that contain only the candidate solve 184 of 206 runs, and reveal at most 13.3 bits about the hidden suite. Larger boxes reduce the median number of rounds from 51 to 10, at the cost of a larger bound on the revealed information. In both cases, a round takes only milliseconds.",
+   "url": "http://arxiv.org/abs/2612.38844v2",
+   "pdf": "http://arxiv.org/pdf/2612.38844v2",
    "source": "arXiv",
    "date": "2026-12-23T11:09:41Z"
   },
@@ -2810,6 +2810,16 @@
    "pdf": "http://arxiv.org/pdf/2609.26258v1",
    "source": "arXiv",
    "date": "2026-08-13T09:55:26Z"
+  },
+  {
+   "id": "eprint:2026/1649",
+   "title": "Lattice-Based Rate-Limited Tokens in the Random Oracle Model",
+   "authors": "Victor Youdom Kemmoe, Anna Lysyanskaya, Ngoc Khanh Nguyen",
+   "abstract": "An anonymous credential allows a user to prove that she is authorized in an anonymous and unlinkable fashion. A rate-limited token is an anonymous credential that can only be used a limited number of times in any particular context; this means that even though we do not know which users are gaining access to a resource, there is a limit to how many resources one user may consume. Such tokens are becoming an increasingly attractive way to balance privacy with authorized access. Although a general architecture for how to obtain rate-limited tokens from digital signatures, pseudorandom functions (PRFs), and non-interactive zero-knowledge proofs (NIZKs) has been known for over twenty years, efficiently instantiating it with post-quantum-secure signatures and proofs has, until now, remained an open problem. In this work, we present the first lattice-based construction of rate-limited tokens and tackle the practical challenges associated with using lattice-based building blocks in this setting. A central difficulty lies in the absence of lattice-based PRFs that support efficient NIZK proofs of correct evaluation. We show that, in the random oracle model, a weak PRF\u2014where adversaries are restricted to querying random inputs\u2014suffices. We further present a weak PRF construction that both admits efficient NIZK proofs and remains secure\u2014even when adversaries have partial control over the randomness\u2014and extend this guarantee more generally to key-homomorphic PRFs. Another contribution, which is of independent interest, is the first lattice-based construction of partially binding commitments, a primitive introduced by Goel et al. (Eurocrypt 2022) that was previously known only under discrete-log assumptions. We give a practical construction that enables succinct disjunctive proofs via a variant of the self-stacking compiler of Goel et al. Along the way, we develop a new technique for batching CNF proofs of $\\Sigma$-protocols, which allows one to efficiently prove that a value is the output of a PRF on one of a set of inputs. As a direct application, this yields logarithmic-size lattice-based ring signatures based on Fiat\u2013Shamir-with-Aborts $\\Sigma$-protocols (Lyubashevsky, Eurocrypt 2012). Finally, we observe for the first time that the anonymous counting tokens of Benhamouda, Raykova, and Seth (Asiacrypt 2023) can be obtained from anonymous rate-limited tokens. This yields a construction whose communication complexity is independent of the number of tokens that need to be issued.",
+   "url": "https://eprint.iacr.org/2026/1649",
+   "pdf": "https://eprint.iacr.org/2026/1649.pdf",
+   "source": "ePrint",
+   "date": "2026-08-10T14:05:03+00:00"
   },
   {
    "id": "arxiv:2608.09087",

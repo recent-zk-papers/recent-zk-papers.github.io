@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T13:41:45.891951+00:00",
+ "updated": "2026-12-25T22:50:50.907024+00:00",
  "papers": [
   {
    "id": "eprint:2026/3585",
@@ -160,6 +160,16 @@
    "pdf": "https://eprint.iacr.org/2026/3532.pdf",
    "source": "ePrint",
    "date": "2026-12-22T10:10:28+00:00"
+  },
+  {
+   "id": "eprint:2026/3508",
+   "title": "Wrap-Around Attacks on Private Neural Network Inference",
+   "authors": "Jinghao Zhao, Hongwei Yang, Juncheng Li, Meng Hao, Hui He, Weizhe Zhang",
+   "abstract": "Deep neural network parameters constitute high-value intellectual property. To protect client inputs during cloud inference, private inference systems widely deploy hybrid protocols combining homomorphic encryption (HE) with secure two-party computation (2PC), as well as non-interactive pure-FHE schemes. Existing cryptographic security proofs guarantee that these protocols faithfully realize an ideal finite-ring arithmetic functionality $\\mathcal{F}_{\\mathrm{ring}}$, yet implicitly assume that $\\mathcal{F}_{\\mathrm{ring}}$ shares the same confidentiality boundary as the real-valued plaintext functionality $\\mathcal{F}_{\\mathbb{R}}$. We show that this assumption fails: even on $C^\\infty$-smooth neural networks augmented with bounded output noise (which resist classical piecewise-linear kink attacks and high-order plaintext differential attacks), the finite arithmetic underlying private inference renders models \\emph{more} vulnerable than plaintext black-box inference. Specifically, three mainstream arithmetic mechanisms in private inference (modular wrap-around in exact finite rings and bottom-modulus overflow in approximate HE, in-domain partition kinks from piecewise polynomial approximation, and out-of-domain exponential divergence with premature wrap-around in pure-FHE global polynomials) all re-expose perfectly flat linear hyperplanes inside smooth networks. Because encrypted inference conceals client inputs and intermediate activations, servers cannot detect or intercept these overflows. We develop a general black-box layer-by-layer extraction framework under a unified single-ring abstraction, formalize the theoretical boundaries of deep peeling, and demonstrate how concrete homomorphic arithmetic semantics reshape and even break these boundaries. Systematic evaluation on real 128-bit Microsoft SEAL (BFV and CKKS) backends, piecewise polynomial activations, noisy oracles, and a 12-block pretrained Vision Transformer shows that a compliant black-box client can recover parameters with high precision and directly breach input-range zero-knowledge proof defenses over the valid pixel box $[0, 1]^d$. Finite arithmetic semantics thus constitute a severe leakage channel independent of protocol security.",
+   "url": "https://eprint.iacr.org/2026/3508",
+   "pdf": "https://eprint.iacr.org/2026/3508.pdf",
+   "source": "ePrint",
+   "date": "2026-12-21T11:41:44+00:00"
   },
   {
    "id": "eprint:2026/3506",

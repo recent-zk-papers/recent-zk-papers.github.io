@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-26T12:58:05.848001+00:00",
+ "updated": "2026-12-26T21:46:28.756062+00:00",
  "papers": [
+  {
+   "id": "eprint:2026/3622",
+   "title": "BORA: Bulk Zero-Knowledge Discharging of Regex Collections via Tiered Approximation (Extended Version)",
+   "authors": "Xiang Fu, Chengru Zhang",
+   "abstract": "Regex non-match is a core primitive in malware scanning, genome screening, and compliance auditing. Proving in zero knowledge that a committed document matches no pattern in a ruleset protects privacy, but existing full-regex provers rescan the document once per rule and do not scale. We present BORA, the first zero-knowledge prover to clear gigabyte-scale corpora against an industrial-scale regex rule- set in a single amortized pass. At its heart is the cascade, a tiered over-approximation discharging most (rule, docu- ment) pairs at its cheapest tier, with no false negatives by construction. Two mechanisms scale the cascade. A ruleset- independent relational encoding compiles regex predicates into projections and joins over lookup arguments. FOLDPOT, a folding framework combining non-uniform folding, commit- and-fold, and distributed lookups, keeps each tier\u2019s cost low. We evaluate BORA on malware, genome, and compli- ance workloads. It certifies all CentOS executables malware- free against 38,875 of CLAMAV\u2019s 38,889 logical signatures with PCRE support in under 20 hours end to end, producing constant-size proofs.",
+   "url": "https://eprint.iacr.org/2026/3622",
+   "pdf": "https://eprint.iacr.org/2026/3622.pdf",
+   "source": "ePrint",
+   "date": "2026-12-25T00:26:24+00:00"
+  },
   {
    "id": "eprint:2026/3620",
    "title": "zk8: Efficient zero-knowledge proofs for byte circuits",
@@ -4810,16 +4820,6 @@
    "pdf": "http://arxiv.org/pdf/2511.17842v1",
    "source": "arXiv",
    "date": "2025-11-21T23:34:30Z"
-  },
-  {
-   "id": "arxiv:2511.17260",
-   "title": "Persistent BitTorrent Trackers",
-   "authors": "Fran\u00e7ois-Xavier Wicht, Zhengwei Tong, Shunfan Zhou, Hang Yin, Aviv Yaish",
-   "abstract": "Private BitTorrent trackers enforce upload-to-download ratios to prevent free-riding, but suffer from three critical weaknesses: reputation cannot move between trackers, centralized servers create single points of failure, and upload statistics are self-reported and unverifiable. When a tracker shuts down, users lose their contribution history and cannot prove their standing to new communities. We address these problems by storing reputation in smart contracts and replacing self-reports with cryptographic attestations. Peers sign receipts for received pieces; the tracker aggregates them via BLS signatures and updates reputation. If a tracker is unavailable, peers fall back to an authenticated distributed hash table (DHT): stored reputation acts as a public key infrastructure (PKI), preserving access control without the tracker. Reputation is portable across tracker failures through single-hop migration in factory-deployed contracts. We also address the privacy implications of publishing public keys and reputations tied to private trackers on a public ledger: we propose ephemeral session keys to prevent linking peer identities, zero-knowledge membership proofs for anonymous DHT participation, and confidential reputation using homomorphic commitments. We formalize the security requirements, prove four security properties under standard cryptographic assumptions, and evaluate a prototype. Measurements show that transfer receipts add less than 5\\% end-to-end overhead with typical piece sizes. To minimize signing overhead, we adopt a hybrid signature scheme: ECDSA signs individual piece receipts at transfer time for low per-operation latency, while BLS serves as the overarching scheme, enabling compact aggregation of many receipts into a single proof at report time. This design reduces client-side signing cost by an order of magnitude compared to using BLS throughout.",
-   "url": "http://arxiv.org/abs/2511.17260v3",
-   "pdf": "http://arxiv.org/pdf/2511.17260v3",
-   "source": "arXiv",
-   "date": "2025-11-21T14:06:02Z"
   }
  ]
 }

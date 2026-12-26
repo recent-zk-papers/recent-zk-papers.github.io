@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-25T22:50:50.907024+00:00",
+ "updated": "2026-12-26T05:49:28.789429+00:00",
  "papers": [
+  {
+   "id": "eprint:2026/3600",
+   "title": "SZK = PZK with Expected-Time Simulation",
+   "authors": "Lior Rotem",
+   "abstract": "We prove that statistical and perfect zero knowledge coincide when the simulator is allowed to run in expected polynomial time. Our result is unconditional and settles the three-decade-old $\\mathsf{SZK}$ versus $\\mathsf{PZK}$ question under the original expected-time convention of Goldwasser, Micali, and Rackoff. Concretely, for every problem in $\\mathsf{SZK}$, we construct a public-coin proof system with exponentially small completeness and soundness errors. On yes instances, our black-box simulator never reports failure and exactly reproduces the view of any verifier, even a computationally unbounded one. For every polynomial-time verifier, every fixed moment of the simulator's running time is polynomially bounded on every input. We leave open whether $\\mathsf{SZK}=\\mathsf{PZK}$ also holds with strict polynomial-time simulation. Our key step is to make the statistically hiding instance-dependent commitments of Ong and Vadhan perfectly hiding. We allow the sender to run in expected polynomial time and honest openings to fail with exponentially small probability. The sender performs an expensive computation on an exponentially small fraction of its random tapes. On yes instances, this correction cancels the residual dependence of the commit transcript on the committed bit for all receivers simultaneously.",
+   "url": "https://eprint.iacr.org/2026/3600",
+   "pdf": "https://eprint.iacr.org/2026/3600.pdf",
+   "source": "ePrint",
+   "date": "2026-12-23T22:50:40+00:00"
+  },
+  {
+   "id": "eprint:2026/3598",
+   "title": "BN254 Below 68 Bits",
+   "authors": "Raullen Chai, Xinxin Fan",
+   "abstract": "The pairing-friendly elliptic curve BN254 secures much of Ethereum's zero-knowledge and pairing infrastructure, including rollup state-root bridges, Groth16 privacy pools, KZG data-availability layers, and aggregate signatures. Originally designed for 128-bit security, BN254 has seen its classical safety margin steadily eroded by the Tower Number Field Sieve, most recently to roughly 78 bits in the academic literature and 74 bits on public benchmarks. Unlike generic discrete-logarithm searches that attack one key at a time, number-field-sieve attacks split into a heavy one-time precomputation performed once for the entire curve, followed by inexpensive per-target queries against the resulting lookup table. By unlocking a twelve-fold algebraic symmetry of BN254 that shrinks the linear-algebra matrix twelvefold--cutting quadratic solver work by a factor of 144--and performing sparse linear algebra without big-integer multiplications, we lower BN254's one-time precomputation cost to 67.8 bits of elliptic-curve work (66.2 bits under benchmark calibration). Hardware synthesis in a 7nm process indicates that building this shared table remains a state-scale effort (roughly $200M-$360M on custom 3nm ASICs, or multi-billion dollars on commercial GPUs), so full-entropy Ethereum mainnet contracts remain secure today. Once built, however, the finished table fits on a single 30 TB SSD and enables rented GPUs to forge proofs across seven BN254 protocol classes within hours to days. Finally, we rule out twenty-two candidate shortcuts toward 60 bits, explain why number-field sieving dominates recent cube-root attacks on BN254, and validate our pipeline through live GPU curve breaks and real Ethereum pairing-contract tests.",
+   "url": "https://eprint.iacr.org/2026/3598",
+   "pdf": "https://eprint.iacr.org/2026/3598.pdf",
+   "source": "ePrint",
+   "date": "2026-12-23T21:47:51+00:00"
+  },
+  {
+   "id": "eprint:2026/3597",
+   "title": "On Pseudorandom Correlation Functions for Vector-OLE from Random Oracles",
+   "authors": "Geoffroy Couteau, Francesco Migliaro",
+   "abstract": "We study the existence of pseudorandom correlation functions for the vector oblivious linear evaluation correlation (VOLE-PCF) in the random oracle model. Following the work of (Boyle et al., FOCS 2020), VOLE-PCFs have been constructed under a variety of code-based assumptions, number-theoretic assumptions, and lattice-based assumptions. In a breakthrough result, (Roy, Crypto 2022) introduced a VOLE-PCF over any polynomial-size ring from one-way functions. Roy's construction has been highly influential, but its restriction to polynomial-size rings puts a heavy strain on the efficiency and security of applications that build on it. An efficient VOLE-PCF over exponential-size fields in Minicrypt would have far-reaching implications across secure computation, threshold cryptography, zero-knowledge proofs, and post-quantum signatures. This raises an intriguing question: is there a yet-undiscovered construction that could break through the barriers of Roy's approach and yield VOLE-PCFs over much larger rings from unstructured assumptions? The elegance and simplicity of Roy's VOLE-PCF makes one intuitively expect that it is best possible, but ruling out better constructions has remained elusive so far, and the literature on cryptography has no shortage of examples of intuitively ``best-possible'' constructions that turned out to be suboptimal. In this work, we show that the quest for better VOLE-PCF in Minicrypt is hopeless: we prove that VOLE-PCF over superpolynomial-size fields cannot exist in the random oracle model, and that Roy's VOLE-PCF is optimal up to constants. Our impossibility result extends to pseudorandom correlation generators for VOLEs, and to variants of the VOLE correlation (such as subfield-VOLE).",
+   "url": "https://eprint.iacr.org/2026/3597",
+   "pdf": "https://eprint.iacr.org/2026/3597.pdf",
+   "source": "ePrint",
+   "date": "2026-12-23T21:42:03+00:00"
+  },
+  {
+   "id": "eprint:2026/3591",
+   "title": "Binius64+1: Zero Knowledge and Straight-Line Extraction in the QROM, with Smaller Proofs",
+   "authors": "Vincenzo Botta, Emanuele Ragnoli",
+   "abstract": "Binius64 is a transparent succinct argument over binary fields. Recent proposals for post-quantum authentication of wallets use it as a NIZK, and their security proofs need statistical zero knowledge and straight-line true-simulation extractability, with the same simulator, in the quantum random oracle model (QROM). Nobody has proved these properties for Binius64. We define a modified Binius64 and prove both properties for it, in the random oracle model (ROM) and in the QROM, with explicit bounds, also for several relations under one random oracle. The changes that the proofs need are a pad of q+1 coordinates, where q is the number of FRI queries, a stream extension of the transcript, a relation tag and a padding of the transcript points. The other changes make the proofs smaller and faster: the verifier evaluates the public part of the trace itself, small lookup pushforwards are sent as messages, the ring-switching contraction uses only field operations, the integer-multiplication lookup uses 8-bit limbs, the folding schedule is chosen by the serialized cost, Merkle openings are sent as canonical multiproofs, the last codeword is sent through an information set, and grinding comes before the queries. For upstream Binius64 as it is, our proofs give straight-line knowledge soundness and true-simulation extractability in the ROM; for its pad of q coordinates we found neither a proof of zero knowledge nor an attack. On the ten example circuits of Binius64 with the parameters of upstream, our zero-knowledge proofs are 25-59% smaller, and proving and verification take 37-96% and 61-75% less time. On the ZKPoSP relations, on the same machine and with the same parameters as ePrint 2026/1508, our proofs are 35-61% smaller, and proving and verification take 68-88% less time.",
+   "url": "https://eprint.iacr.org/2026/3591",
+   "pdf": "https://eprint.iacr.org/2026/3591.pdf",
+   "source": "ePrint",
+   "date": "2026-12-23T16:22:12+00:00"
+  },
+  {
+   "id": "eprint:2026/3590",
+   "title": "Fixed-Depth Lucas Primality Testing with Near-MR Soundness",
+   "authors": "ChihYun Chuang, IHung Hsu",
+   "abstract": "Secure prime generation underlies RSA and appears in cryptographic protocols such as zero-knowledge proofs and verifiable delay functions. It traditionally relies on the Miller--Rabin (MR) test, whose evaluation uses the decomposition $n-1=2^k m$, where $m$ is odd. The valuation $k$ varies across candidates and determines the evaluation depth of the MR test. Duan et al.\\ (PKC 2026) showed that differing valuations between RSA prime candidates can displace partial-leakage patterns and thereby accelerate branch-and-prune key recovery. Rather than targeting one implementation\\allowbreak-specific leakage channel, we remove this structural amplifier at the level of the primality criterion itself. The key is a single global constraint on the Jacobi symbol, $\\big(\\frac{-D}{n}\\big)=-1$, where $D$ is the Lucas discriminant. This constraint fixes the strong-Lucas $2$-adic depth at one while restricting the possible false witnesses. We count false witnesses over the parameter space induced by the fixed $D$ and normalize by its cardinality, rather than by $n$. We prove that, for every composite $n$ with smallest prime factor $p_{\\min}(n)\\geq7$, the soundness error of the resulting test FDLucas is below $1/4+0.91/(p_{\\min}(n)-2)$. The bound therefore approaches MR's $1/4$ as the smallest prime factor grows. We further derive FDTrLucas, a faster trace-based variant with the same soundness error for square-free composites. For non-square-free composites, we bound its larger error and control it through hybrid constructions. We also characterize the bounded information revealed by the one-time search for $D$ and explain why it does not directly instantiate the leakage models of the lattice and branch-and-prune attacks considered here. At a target soundness error of $2^{-128}$, our OpenSSL-based FDLucas--FDTrLucas and Solovay--Strassen (SS)--FDTrLucas hybrids incur $47.5\\%$ and $18.6\\%$ overhead, respectively, over MR(C) for 2048-bit candidates. MR(C) is our fixed-schedule MR baseline, where C denotes the constant-time design goal. Across $600{,}000$ \\texttt{dudect} measurements on each of ARM64 and x86\\_64, we detect no statistically significant timing difference under our test methodology. These results provide a near-MR alternative that eliminates valuation-induced misalignment by construction.",
+   "url": "https://eprint.iacr.org/2026/3590",
+   "pdf": "https://eprint.iacr.org/2026/3590.pdf",
+   "source": "ePrint",
+   "date": "2026-12-23T15:53:25+00:00"
+  },
   {
    "id": "eprint:2026/3585",
    "title": "Birds of a Feather Fold Together",

@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-26T21:46:28.756062+00:00",
+ "updated": "2026-12-27T05:40:27.906750+00:00",
  "papers": [
+  {
+   "id": "eprint:2026/3626",
+   "title": "Trustworthy agents via formally specified deterministic cryptographic guardrails and audits",
+   "authors": "Murdoch J. Gabbay",
+   "abstract": "We propose cryptographic certificates of validity for agentic systems, including but not limited to AI agents. A \u2018cryptographic certificate of validity\u2019 for a claim is a cryptographic proof that (intuitively) can only be generated if that claim is true. Applying this in advance of agentic execution, this can be used to convert a logical specification of correct behaviour into a cryptographically secure deterministic guardrail on behaviour; applying this after execution can provide a compact cryptographic audit trail which can be easily checked by anyone and with the possibility of hiding some or all of the original data. The core idea is to formally specify a behavioural correctness or policy condition as a logical predicate, compile this predicate to a witness-checking problem over polynomial constraints, and use a succinct cryptographic proof system (and optionally zero-knowledge) to certify that the condition holds. Generating a certificate gives a cryptographic guarantee that the encoded behaviour was correct or the policy was correctly followed. This offers a middle ground between formal verification of source code, and cryptographic authentication. An agent\u2019s observable behaviour \u2014 its actions \u2014 can be accompanied by a cryptographically verifiable proof that the behaviour satisfies an agreed formal policy, without requiring the verifier to trust the agent or to re-execute computation. Conversely, uncertified actions can be rejected. This replaces trust with verifiability, potentially greatly increasing the complexity of agentic systems that can be safely constructed. We outline the approach at a high level, give the core mathematical translation, relate the proposal to proof-carrying code, zkVMs, formal methods, and agent governance, and note the specification, auditing, and deployment questions that a full implementation must answer. The ideas in this paper have been implemented as a prototype which is freely available online.",
+   "url": "https://eprint.iacr.org/2026/3626",
+   "pdf": "https://eprint.iacr.org/2026/3626.pdf",
+   "source": "ePrint",
+   "date": "2026-12-25T08:11:46+00:00"
+  },
   {
    "id": "eprint:2026/3622",
    "title": "BORA: Bulk Zero-Knowledge Discharging of Regex Collections via Tiered Approximation (Extended Version)",
@@ -4810,16 +4820,6 @@
    "pdf": "http://arxiv.org/pdf/2511.19902v1",
    "source": "arXiv",
    "date": "2025-11-25T04:19:16Z"
-  },
-  {
-   "id": "arxiv:2511.17842",
-   "title": "Homomorphic Encryption-based Vaults for Anonymous Balances on VM-enabled Blockchains",
-   "authors": "Xavier Salleras",
-   "abstract": "In this work, we present homomorphic encryption-based vaults (Haults), a permissioned privacy-preserving smart wallet protocol for VM-enabled blockchains that keeps users' balances confidential, as well as the amounts transacted to other parties. To comply with regulations, we include optional compliance features that allow specific entities (the auditors) to retrieve transaction amounts or execute force transfers when necessary. Our solution uses ElGamal over elliptic curves to encrypt balances, combined with zero-knowledge proofs to verify the correctness of transaction amounts and the integrity of the sender's updated balance, among other security checks. We provide a detailed explanation of the protocol, including a security discussion and benchmarks from our proof-of-concept implementation, which yield great results. Beyond in-contract issued tokens, we also provide a thorough explanation on how our solution can be compatible with external ones (e.g., Ether or any ERC20).",
-   "url": "http://arxiv.org/abs/2511.17842v1",
-   "pdf": "http://arxiv.org/pdf/2511.17842v1",
-   "source": "arXiv",
-   "date": "2025-11-21T23:34:30Z"
   }
  ]
 }

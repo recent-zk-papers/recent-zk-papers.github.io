@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-29T19:55:18.644718+00:00",
+ "updated": "2026-12-30T06:17:33.960274+00:00",
  "papers": [
+  {
+   "id": "arxiv:2612.46995",
+   "title": "Quantum polarization in the full natural regime",
+   "authors": "Yupan Liu",
+   "abstract": "The complexity class Quantum Statistical Zero-Knowledge ($\\sf QSZK$) consists of promise problems that admit quantum interactive proof systems with the statistical zero-knowledge property, where closeness is measured by the trace distance. The Quantum State Distinguishability Problem (QSD), introduced by Watrous (FOCS 2002), is thus widely regarded as the canonical $\\sf QSZK$-complete problem. For more than two decades, the $\\sf QSZK$ containment for ${\\rm QSD}[a,b]$ in the constant-parameter regime was known only for $a^2>b$. Very recently, this containment was strengthened to cover the natural regime $a>b$ in Hu and Liu (STACS 2027, to appear), and the same approach automatically extends to the shrinking gaps $a(n)-b(n)\\geq 1/O(\\log{n})$. In this work, we establish that ${\\rm QSD}[a,b]$ is in $\\sf QSZK$ throughout the full natural regime, where $a(n)-b(n)\\geq 1/{\\rm poly}(n)$. To this end, we give a Karp reduction to the Quantum Entropy Difference Problem (QED), introduced by Ben-Aroya, Schwartz, and Ta-Shma (ToC, 2010). Our approach connects both sides of the reduction via log-determinants: Coulson's integral formula yields a positive combination of log-determinants approximating the trace distance, while the directional derivative of the von Neumann entropy recovers a log-determinant for QED. Combining quantum decoupling for dimension scaling with a Schur complement, we approximately implement each log-determinant as a QED instance.",
+   "url": "http://arxiv.org/abs/2612.46995v1",
+   "pdf": "http://arxiv.org/pdf/2612.46995v1",
+   "source": "arXiv",
+   "date": "2026-12-29T17:26:17Z"
+  },
+  {
+   "id": "arxiv:2612.46855",
+   "title": "More Bang for Your Buck: Advanced Cryptography from Subexponential Hardness of an NP-Complete Problem",
+   "authors": "Jonathan Katz",
+   "abstract": "Hair and Sahai recently constructed a (CPA-secure) public-key encryption scheme from the assumed subexponential worst-case hardness of an NP-complete promise problem. We show that the same assumption implies substantially more: oblivious transfer, CCA-secure public-key encryption, compact leveled fully homomorphic encryption, identity-based encryption, and non-interactive zero-knowledge proofs for NP. A key technical tool for the last three results is an extension of the work of Hair and Sahai showing that their assumption implies the hardness of unbounded-sample, polynomial-modulus decision LWE with any fixed polynomial modulus-to-noise ratio.",
+   "url": "http://arxiv.org/abs/2612.46855v1",
+   "pdf": "http://arxiv.org/pdf/2612.46855v1",
+   "source": "arXiv",
+   "date": "2026-12-29T16:02:00Z"
+  },
+  {
+   "id": "arxiv:2612.46710",
+   "title": "Auditorus: Verifiable Functional Bootstrapping in Less Than a Second",
+   "authors": "Benjamin Ben\u010dina, Antonio Guimar\u00e3es, Russell W. F. Lai, Micha\u0142 Osadnik",
+   "abstract": "Fully homomorphic encryption (FHE) lets a server compute on encrypted data. To verify the result, the client can ask for a succinct non-interactive argument of knowledge (SNARK). For lattice-based FHE, correct evaluation can be expressed by polynomial equations and norm bounds on the computation trace. Prior approaches used SNARKs that required costly range proofs to enforce those bounds. We present Auditorus, a verifiable FHE scheme for TFHE computations with functional bootstrapping. We relax the evaluation relation by imposing only $\\ell_2$-norm bounds on much of the trace and prove that every satisfying trace decrypts correctly under our worst-case noise conditions. We express bootstrapping as linear and quadratic equations and combine the individual norm bounds into the single bound supported by RoKoko, a lattice-based argument over cyclotomic rings. Only a small part of the trace requires exact range checks. On one thread of a laptop CPU, proving 128 dependent bootstrappings takes 32.6 seconds, about 0.25 seconds per bootstrapping. The 137 KiB proof verifies in 34 milliseconds. A confidential token transfer between encrypted 64-bit balances uses 126 bootstrappings, padded to 128. Proving the transfer takes 32.4 seconds and verification takes 55 milliseconds.",
+   "url": "http://arxiv.org/abs/2612.46710v1",
+   "pdf": "http://arxiv.org/pdf/2612.46710v1",
+   "source": "arXiv",
+   "date": "2026-12-29T14:37:52Z"
+  },
+  {
+   "id": "arxiv:2612.46407",
+   "title": "Anonymous Authorization and Multilevel Delegation for Autonomous Agents",
+   "authors": "Zhi Lu, Da Kuang",
+   "abstract": "When delegating tasks, autonomous agents must grant only permissions they hold and conserve a shared budget across branches. To protect privacy, an independent service must validate the prior grant, check each delegation's scope and budget allocation, and bind the verified attributes to new grants without learning balances or permissions. AnonDel supports anonymous multilevel delegation with blindly signed notes bound to their holders. Delegation and spending reuse the input note's certified bounds. The wallet controls payments and checks merchant-signed orders against committed attributes. Credential commitment linking projects hidden attributes across credential families onto one commitment. Arithmetic commitment linking binds existing commitments to a Groth16 witness without extra circuit constraints or linking proofs. For each budget split, joint extraction yields one witness that matches the signed attributes and opens both output commitments. The service can blindly issue two independently usable notes. For a fixed circuit and commitment maps, our rank criterion gives the fewest extra scalar linear conditions needed to rule out offsetting commitment changes. After joint projection, our delegation circuit attains this minimum of one per split without extra constraints or private wires. We prove joint knowledge soundness under the q-discrete logarithm assumption in the algebraic group and random oracle models and establish authorization integrity, budget conservation, and privacy under an explicit leakage profile. On BN254, AnonDel cuts total online time for delegation chains by 83.0-85.2% over Zero-Knowledge Mandates. On BLS24-509, it cuts online attribute-linking time by 66.6-72.0% relative to our LegoGro16 baseline.",
+   "url": "http://arxiv.org/abs/2612.46407v1",
+   "pdf": "http://arxiv.org/pdf/2612.46407v1",
+   "source": "arXiv",
+   "date": "2026-12-29T11:16:52Z"
+  },
   {
    "id": "arxiv:2612.44002",
    "title": "SAT-based Polly Cracker Schemes",
@@ -3792,6 +3832,16 @@
    "date": "2026-04-30T12:12:33+00:00"
   },
   {
+   "id": "eprint:2026/844",
+   "title": "MPlookup: A Quasilinear Multi-Party Lookup Argument in Collaborative zkSNARKs via Four Sorts and a Multi-Point Evaluation",
+   "authors": "Huayi Qi, Tingchuang Zhang, Yufei Duan, Zhijun Li, Minghui Xu, Xiuzhen Cheng, Chao Zhang",
+   "abstract": "A lookup argument is a cryptographic primitive that allows a prover to convince verifiers that every element of a private query vector belongs to a public table vector without disclosing the underlying data. It can enforce correct instruction execution in zero-knowledge virtual machines and serve as an important supplement to zero-knowledge succinct non-interactive arguments of knowledge (zkSNARKs). However, existing lookup argument protocols operate exclusively in the single-prover setting and do not address the requirements of collaborative zkSNARKs, in which multiple parties jointly generate proofs over additively secret-shared data while preserving privacy from both other provers and verifiers. This work presents MPlookup, the first multi-party lookup argument protocol for collaborative zkSNARKs. MPlookup achieves quasilinear $O(N \\log^2 N)$ complexity through four oblivious sorting operations together with a multi-point polynomial evaluation performed entirely over secret shares. We introduce a multi-point evaluation protocol in the distributed oblivious polynomial evaluation setting, constructed via oblivious subproduct tree construction and oblivious polynomial division with private divisors. We prove that the protocol satisfies obliviousness, completeness, soundness, and zero-knowledge. We implement MPlookup as an open-source Rust library, built upon the collaborative zkSNARKs framework and the CompatCircuit arithmetic black box. Our evaluation confirms a performance improvement over an $O(N^2)$ baseline while remaining competitive given the obliviousness requirement.",
+   "url": "https://eprint.iacr.org/2026/844",
+   "pdf": "https://eprint.iacr.org/2026/844.pdf",
+   "source": "ePrint",
+   "date": "2026-04-30T08:57:44+00:00"
+  },
+  {
    "id": "eprint:2026/843",
    "title": "Efficient Fair Data Exchange without In-Circuit Public-Key Operations",
    "authors": "Dongwook Kim, Jihye Kim, Hyunok Oh",
@@ -4840,16 +4890,6 @@
    "pdf": "http://arxiv.org/pdf/2512.03791v1",
    "source": "arXiv",
    "date": "2025-12-03T13:41:02Z"
-  },
-  {
-   "id": "arxiv:2511.19902",
-   "title": "Zero-Knowledge Proof Based Verifiable Inference of Models",
-   "authors": "Yunxiao Wang",
-   "abstract": "Recent advances in artificial intelligence (AI), particularly deep learning, have led to widespread adoption across various applications. Yet, a fundamental challenge persists: how can we verify the correctness of AI model inference when model owners cannot (or will not) reveal their parameters? These parameters represent enormous training costs and valuable intellectual property, making transparent verification difficult. In this paper, we introduce a zero-knowledge framework capable of verifying deep learning inference without exposing model internal parameters. Built on recursively composed zero-knowledge proofs and requiring no trusted setup, our framework supports both linear and nonlinear neural network layers, including matrix multiplication, normalization, softmax, and SiLU. Leveraging the Fiat-Shamir heuristic, we obtain a succinct non-interactive argument of knowledge (zkSNARK) with constant-size proofs. To demonstrate the practicality of our approach, we translate the DeepSeek model into a fully SNARK-verifiable version named ZK-DeepSeek and show experimentally that our framework delivers both efficiency and flexibility in real-world AI verification workloads.",
-   "url": "http://arxiv.org/abs/2511.19902v1",
-   "pdf": "http://arxiv.org/pdf/2511.19902v1",
-   "source": "arXiv",
-   "date": "2025-11-25T04:19:16Z"
   }
  ]
 }

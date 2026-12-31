@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-30T23:27:18.293335+00:00",
+ "updated": "2026-12-31T06:14:40.104491+00:00",
  "papers": [
+  {
+   "id": "eprint:2026/3712",
+   "title": "How Symmetric Are the Closest Lattice Points? A Geometric Problem Complete for SZK",
+   "authors": "Chris Peikert",
+   "abstract": "Given a lattice basis and a target, let $S$ be the set of lattice points closest to the target, and assume $|S|$ is even. The objective, previously studied by Larsen as a measure of local symmetry in crystals, is to partition $S$ into pairs so as to minimize the mean squared distance from their midpoints to the target. The Lattice Centrosymmetry problem asks whether this minimum is small or large, with a multiplicative gap $\\gamma$ between the two cases. We exhibit a class of instances on which this problem is complete for statistical zero knowledge (SZK) over a range of gaps from linear to nearly exponential. Specifically, in dimension $n$, this holds for every gap $(1/2 + \\epsilon)n \\le \\gamma(n) \\le 2^{n^\\rho}$, where $\\epsilon > 0$ and $0 0$.",
+   "url": "https://eprint.iacr.org/2026/3712",
+   "pdf": "https://eprint.iacr.org/2026/3712.pdf",
+   "source": "ePrint",
+   "date": "2026-12-30T22:34:12+00:00"
+  },
+  {
+   "id": "eprint:2026/3709",
+   "title": "SoK: Post-Quantum Electronic Voting",
+   "authors": "Diego F. Aranha, Caroline Sandsbr\u00e5ten, Tjerand Silde",
+   "abstract": "Ballots published today may be decrypted by a quantum computer in the future, so electronic voting needs post-quantum privacy long before such a computer exists. While post-quantum cryptography is now being standardized and deployed, post-quantum electronic voting remains a research topic, but it has lately moved from isolated building blocks to complete protocols with prototype implementations. However, the schemes differ in tally method and trust model, report their costs under conditions that cannot be compared, and several have turned out to be flawed. In this work, we systematize post-quantum electronic voting. A systematic literature search yields 55 works, which we classify by hardness assumption, tally method, trust model, and verifiability, and whose costs we compare. For the rest of the work, we focus on lattice-based schemes, which are the most developed: they account for almost all complete protocols and implementations. We take the public code of six representative schemes, covering mix-nets, homomorphic tallying, and homomorphic secret sharing, and make each run a complete election in which every proof is implemented and verified. As is natural for research prototypes, every codebase needed fixes that affect security, and in five of the six a cheating prover could pass verification; we fix these issues and benchmark all six schemes under common conditions. Finally, we update the most promising schemes, namely the re-encryption mix-net of Aranha~et~al. (ACM CCS 2023), the decryption mix-net of Bootle~et~al. (PKC 2025), and the homomorphic tallying scheme of Farzaliyev~et~al. (Journal of Cryptology 2025), with techniques that appeared after their publication: improved lattice-based zero-knowledge proofs, module lattice techniques, and, for the re-encryption mix-net, threshold decryption with adaptive hints. For the re-encryption mix-net of Aranha~et~al., this reduces the cost per ballot by more than an order of magnitude, which makes it cheaper than the decryption mix-net of Bootle~et~al., the most efficient published design. We conclude with open problems in both cryptographic building blocks and engineering practice.",
+   "url": "https://eprint.iacr.org/2026/3709",
+   "pdf": "https://eprint.iacr.org/2026/3709.pdf",
+   "source": "ePrint",
+   "date": "2026-12-30T20:45:34+00:00"
+  },
+  {
+   "id": "eprint:2026/3674",
+   "title": "Atomic Payments for zkSNARKs as a Service",
+   "authors": "Aarushi Goel, Samipa Samanta, Sruthi Sekar, Sri AravindaKrishnan Thyagarajan",
+   "abstract": "Given their widespread applications, recent years have witnessed significant advances in the design, efficiency, and deployment of zkSNARKs. Despite this progress, proof generation in zkSNARKs remains orders of magnitude more expensive than verification and can be prohibitively costly on commodity hardware for many practically relevant relations. A recent line of work on zkSNARKs as a Service (zkSaaS) [USENIX Security '22, '23, '25] addresses this bottleneck by allowing computationally constrained clients to privately outsource proof generation to a collection of powerful external servers, even when some of them may be untrusted. This paradigm is already being commercialized, with proof-delegation networks operating in production. Existing zkSaaS protocols, however, provide no mechanism for atomically exchanging the generated proof for payment. The main challenge is one of fair exchange: if the client pays first, malicious servers may abort after receiving payment; if the servers release the proof first, a malicious client may obtain and use it without paying. In this work, we introduce a framework for zkSaaS with atomic payments between a client and $n$ servers. Our framework provides fairness for the client, ensuring that an honest client pays only if it obtains a valid proof, and fairness for server, ensuring that honest servers are compensated for their work, while preserving the privacy guarantees of the underlying zkSaaS protocol. Since fair exchange is impossible in general without external arbitration, we employ a blockchain as a decentralized arbiter. Importantly, our framework requires only standard signature-authorized payments, as supported by blockchains such as Bitcoin, and does not rely on expressive smart contracts. We present a novel and efficient realization of our framework for the Groth16-based zkSaaS protocol of Ozdemir and Boneh [USENIX Security '22], together with a proof-of-concept implementation demonstrating its practical efficiency.",
+   "url": "https://eprint.iacr.org/2026/3674",
+   "pdf": "https://eprint.iacr.org/2026/3674.pdf",
+   "source": "ePrint",
+   "date": "2026-12-30T05:29:17+00:00"
+  },
+  {
+   "id": "arxiv:2612.47714",
+   "title": "P$^{4}$Bench: Proof-Carrying, Publicly Verifiable, and Privacy-Preserving LLM Evaluation via Zero-Knowledge Proofs",
+   "authors": "Enhan Zhao, Yuanrui Zhang, Zhang Zhang, Wei Wu, Di He",
+   "abstract": "Public mathematical benchmarks often release reusable solutions that risk data contamination, whereas private benchmarks require trusting a central judge with both answers and scores, creating a dilemma between public auditability and answer protection. To handle this, we introduce P$^{4}$Bench, a proof-carrying, publicly verifiable, and privacy-preserving framework that separates checking a construction from publishing it. Each task releases a statement, arithmetic verifier circuit, and scoring rule; solvers publish signed Groth16 proofs (optionally certifying graded bounds) for public auditing, while the harness enforces decoding policies. Across 86 Circom verifier circuits (51 solvable, 35 open-frontier) and seven models, 128k solvable accuracy spans 2.0% to 84.3% (0/35 open), while post-hoc rescoring up to 256k on fixed outputs reverses the top two (46/51 vs. 43/51, under Neon's wider native window). Verification is lightweight: each signed submission is 1,086 B (723 B bare proof) and verifies in 0.25 s, with all 141 model proofs audited in 10.1 s. We release these signed proofs and 86 witness-free encoders for independent reproduction.",
+   "url": "http://arxiv.org/abs/2612.47714v1",
+   "pdf": "http://arxiv.org/pdf/2612.47714v1",
+   "source": "arXiv",
+   "date": "2026-12-30T04:08:17Z"
+  },
+  {
+   "id": "eprint:2026/3667",
+   "title": "Trust, but Verify! Proofs of Authorized Data Lineage in Two-layer Exchange-assisted Data Marketplaces",
+   "authors": "Xinyu He, Yaqing Song, Yuan Zhang, Guomin Yang",
+   "abstract": "Exchange-assisted data marketplaces play a pivotal role in unleashing the economic value of data through a two-layer trading paradigm: in the primary layer, data brokers purchase raw datasets from multiple sellers under the supervision of an exchange; in the secondary layer, brokers process these datasets into value-added data products (e.g., analytics or APIs) for potential buyers. However, a profit-driven broker may derive products from unauthorized datasets or falsify computation results to deceive buyers. Besides, a curious or malicious exchange may pry into confidential contract terms or forge trading records, while buyers may attempt to infer underlying raw data. Existing cryptographic approaches, such as homomorphic signatures, zk-SNARKs, and commit-and-prove SNARKs, either fail to support arbitrary multi-source computations or omit the exchange from the proof pipeline, leaving buyers unable to verify that a broker legally acquired the underlying datasets with commercial derivation rights, while also risking raw data leakage. In this paper, we propose a framework, dubbed PoADL, that binds the computational integrity of derived data products to the authorized origin of their underlying datasets without exposing raw data and confidential contract terms. Then we instantiate PoADL efficiently. Specifically, in the primary layer for dataset trading, we formalize an obliviously-verifiable partially-blind three-party signature (OPTS) primitive and instantiate it without pairings under standard cryptographic assumptions by combining a perfectly hiding Pedersen commitment, a standard digital signature, and two-party ECDSA, enabling a seller, a broker, and the exchange to jointly authorize a contract while keeping private contract terms information-theoretically hidden from the exchange yet publicly verifiable on public terms and auditable upon disputes by revealing the private terms and commitment opening. In the secondary layer for product trading, we construct a multi-party homomorphic signature for NP relations (MP-HSNP) that supports arbitrary computations over inputs authenticated under distinct seller keys, achieving succinct zero-knowledge proofs and batched verification while resisting collusion and mix-and-match attacks. We formally prove the security properties, and demonstrate how PoADL extends to multi-layer data trading. Finally, we implement a prototype of PoADL and conduct a comprehensive performance evaluation, which demonstrates its efficiency and practicality.",
+   "url": "https://eprint.iacr.org/2026/3667",
+   "pdf": "https://eprint.iacr.org/2026/3667.pdf",
+   "source": "ePrint",
+   "date": "2026-12-30T03:44:23+00:00"
+  },
+  {
+   "id": "arxiv:2612.47658",
+   "title": "ZK-PAC Auditing: Learning-Theoretic Guarantees for Zero-Knowledge Model Evaluation",
+   "authors": "Tyler Cody",
+   "abstract": "Zero-knowledge proofs can certify an empirical machine-learning test while hiding both the model and the test data. Cryptographic validity, however, is not population validity. A private model may have been selected after inspecting the hidden test set, and a correctly evaluated dataset may not be an authentic sample from the claimed deployment distribution. We give a source- and selection-aware characterization of zero-knowledge probably approximately correct (ZK-PAC) auditing. Its central quantity is the selection-transfer risk: the worst probability that an allowed sample-dependent private witness satisfies the proved empirical predicate but violates its population analogue. We show that this term is both necessary and sufficient, up to cryptographic soundness, completeness, and provenance errors, for any proof that establishes only the empirical relation. For empirical-score loss certificates, unrestricted private selection reduces exactly to one-sided uniform convergence; two-sided evaluation reduces to the Glivenko-Cantelli property. We derive precommitment, finite-description, approximate max-information, and family-wise holdout-reuse bounds, and prove impossibility under unrestricted hidden selection or unauthenticated sampling. Finally, we specify a ledger protocol that enforces commitment order, random test selection, and cumulative disclosure budgets.",
+   "url": "http://arxiv.org/abs/2612.47658v1",
+   "pdf": "http://arxiv.org/pdf/2612.47658v1",
+   "source": "arXiv",
+   "date": "2026-12-30T03:21:17Z"
+  },
   {
    "id": "arxiv:2612.46995",
    "title": "Quantum polarization in the full natural regime",
@@ -50,6 +110,26 @@
    "pdf": "http://arxiv.org/pdf/2612.44002v1",
    "source": "arXiv",
    "date": "2026-12-27T22:42:23Z"
+  },
+  {
+   "id": "eprint:2026/3660",
+   "title": "ERVoto: How Anonymous Is a Vote on a Public Ledger?",
+   "authors": "Niccol\u00f2 Maria Pagano",
+   "abstract": "Running a verifiable online election means paying for servers, staff and audits, which is costly for associations, schools and small towns. One solution is to share a public network among many organizers, who then split these costs. On such a network every ballot is published so that anyone can recount the votes, and each voter must therefore be hidden among the others. Existing systems do this with cryptography, which hides who signed a ballot, while the network still shows when each ballot was sent. We show that this purely cryptographic protection is weaker than expected: in our simulations, an adversary who sees when each voter sends data links 96% of the ballots to their authors. We propose ERVoto, a shared public network for elections and for the debate that precedes them. To hide when a ballot was sent, ERVoto publishes it only after a random delay of limited length, so that a lost ballot can still be sent again. Whatever probability distribution such a delay follows, an observer can still link some ballots to their voters, and our deadline mixing theorem gives a tight lower bound on the expected number of linkable ballots. Against a simple observer, the rule we propose is near-optimal: in our simulations with 1,000 voters or more it stays within 9% of this bound. To hide who signed a ballot, the organizer chooses between a zero-knowledge proof, which hides the voter among all registered voters, and a ring signature, which hides the voter in a small group. For ring signatures we propose consensus ring mixing: the network forms the groups and mixes them again in successive rounds, which hides each voter among many more people without the need for a larger signature. When ballots carry zero-knowledge proofs, the adversary who linked 96% of them links only 1.7%. We implemented the whole system, from the ledger to the client of the voter, and set it to accept 1.4 million such ballots a day. We estimate that the validators for an election with 10,000 voters cost less than two dollars.",
+   "url": "https://eprint.iacr.org/2026/3660",
+   "pdf": "https://eprint.iacr.org/2026/3660.pdf",
+   "source": "ePrint",
+   "date": "2026-12-27T20:33:03+00:00"
+  },
+  {
+   "id": "eprint:2026/3654",
+   "title": "Near-Capacity List-Decoding and Polynomial Commitment Schemes via Augmented and Projected Reed-Solomon Codes",
+   "authors": "Venkatesan Guruswami, Kai Zhe Zheng",
+   "abstract": "We construct two new classes of efficiently encodable codes that are list-decodable near capacity, called augmented Reed\u2013Solomon codes and projected Reed\u2013Solomon codes. Both codes are obtained through random modifications of Reed\u2013Solomon codes, and their analyses build on the subspace designs of Guruswami and Kopparty and Guruswami, Xing, and Yuan. For any fixed gap $\\varepsilon>0$ to capacity, both constructions yield rate-$R$ codes that are, with high probability, list-decodable up to radius $1-R-\\varepsilon$ and encodable in $O(n\\log n)$ field operations. We give constructions over both prime and binary fields, using multiplicative subgroups and elliptic-curve groups, respectively, to choose the evaluation points. Moreover, for any fixed window width $w$, our projected Reed\u2013Solomon codes are, with high probability, list-decodable with list size $w$ up to radius $$ \\frac{w}{w+1}(1-R)-\\varepsilon, $$ approaching the generalized Singleton bound. To obtain this result, we study a strengthening of the usual subspace design property that bounds the exponential moment of the total rank loss of a random subspace. We obtain concrete list-decoding guarantees at parameters of interest for hash-based SNARKs. For example, at rate $1/4$ and blocklength $2^{16}$ over $\\mathbb{F}_{2^{128}}$, our elliptic-curve augmented Reed\u2013Solomon codes achieve a decoding radius of $73.7\\%$ with list size at most $2^{521}$, while our projected Reed\u2013Solomon codes achieve a decoding radius of $70.8\\%$ with list size at most $24$. We benchmark a Ligerito-based polynomial commitment scheme using our codes and out-of-domain sampling, targeting 100 bits of round-by-round soundness. For messages of $2^{24}$ field elements, we compare our codes at initial rate $1/4$ with standard Reed\u2013Solomon codes at initial rate $1/16$. With elliptic-curve augmented Reed\u2013Solomon codes (ARS), we reduce proof size by $6\\%$ and prover time by $61\\%$. With projected Reed\u2013Solomon codes and an optimized schedule of rates and window widths (PRS$^{*}$), we reduce proof size by $15\\%$ and prover time by $46\\%$. The PRS$^{*}$ verifier runs in polylogarithmic time and takes $1.22$ ms for this message length.",
+   "url": "https://eprint.iacr.org/2026/3654",
+   "pdf": "https://eprint.iacr.org/2026/3654.pdf",
+   "source": "ePrint",
+   "date": "2026-12-26T23:23:28+00:00"
   },
   {
    "id": "eprint:2026/3626",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:34:03.998977+00:00",
+ "updated": "2026-12-31T23:33:41.009955+00:00",
  "papers": [
   {
    "id": "eprint:2026/3712",
@@ -2410,6 +2410,16 @@
    "pdf": "http://arxiv.org/pdf/2610.04480v1",
    "source": "arXiv",
    "date": "2026-10-03T12:29:47Z"
+  },
+  {
+   "id": "eprint:2026/2317",
+   "title": "SPIN: Fast Codes for Correlation Generation and Polynomial Commitments",
+   "authors": "Stanislav Peceny, Rahul Rachuri, Srinivasan Raghuraman, Peter Rindal",
+   "abstract": "We introduce Single-Permutation INterleaved (SPIN) codes, a family of binary linear codes that achieve large minimum distance while limiting both local computation and random memory accesses. The encoder makes two linear passes. The first encodes small blocks independently. A single global permutation brings bits from distant blocks together so the second pass can mix them in a sequential scan. Turbo SPIN permutes four-bit packets. This gives the permutation fewer ways to spread a change but cuts the number of scattered writes by a factor of four. At rate $1/2$ and message length $K=2^{20}$ over $\\mathbb{F}_{2^{128}}$, Turbo SPIN takes about 2 ms in either direction on one core after setup. For transposed encoding at comparable lengths, it is $11.5$\u2013$13.3\\times$ as fast as the two Block\u2013Accumulate\u2013Accumulate encoders we tested. For forward encoding, it is $8.15\\times$ as fast as full-length Reed\u2013Solomon encoding, which offers greater distance. We prove the following guarantees in Lean 4 for two rate-$1/2$ constructions. At each message length $K=2^{14},2^{16},\\ldots,2^{26}$, Turbo SPIN achieves relative distance above $0.10$ except with probability below $2^{-52}$ over ideal random setup. As the native codeword length $N$ grows, Scalable SPIN achieves relative distance above $0.11$ with probability $1-o(1)$, nearly matching the Gilbert\u2013Varshamov bound of approximately $0.110028$. Its encoder and transpose each require at most $272N$ Boolean gates with free wiring. We use the Turbo SPIN transpose for oblivious transfer (OT). In libOTe's regular-noise Silent OT, the sender alone generates 202 million random OTs per second on one core in batches of $2^{18}$. Running both parties on one core, we generate $2^{20}$ OTs in 14.54 ms, achieving $5.79\\times$ the throughput of the fastest Block\u2013Accumulate configuration we tested. Both timings exclude setup, base-correlation generation and network transport. With the forward encoder, our Brakedown-style polynomial commitment scheme commits to 512 MiB and opens once in 268 ms on one core at a 100-bit testing target. Replacing Ligerito with this scheme in Flock increases prover throughput by a factor of $1.74$\u2013$2.49$ at the cost of larger proofs and slower verification.",
+   "url": "https://eprint.iacr.org/2026/2317",
+   "pdf": "https://eprint.iacr.org/2026/2317.pdf",
+   "source": "ePrint",
+   "date": "2026-10-02T23:06:44+00:00"
   },
   {
    "id": "arxiv:2610.03650",
